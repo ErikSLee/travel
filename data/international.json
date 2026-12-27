@@ -1065,20 +1065,22 @@
     "year": 2021,
     "dates": "Nov 13 \u2013 27, 2021",
     "duration": "14 days",
-    "travelStyle": "West Africa",
+    "travelStyle": "Volunteer Build & Community",
     "coordinates": {
       "lat": 5.6088,
       "lng": -0.2082
     },
-    "coverImage": "https://images.unsplash.com/photo-1523805009345-7448845a9e53?auto=format&fit=crop&w=1200&q=80",
-    "summary": "Two weeks in Ghana's energetic Atlantic coastal capital during November 2021.",
+    "coverImage": "media/international/accra-ghana-2021/photos/cover.jpg",
+    "summary": "Two weeks in Ghana with The Fuller Center for Housing \u2014 hauling blocks, laying foundations, visiting local classrooms, and celebrating with village elders in traditional kente.",
     "story": [
-      "Two weeks in Accra, Ghana in November 2021 \u2014 experiencing West African hospitality, coastal breezes, and bustling neighborhood markets."
+      "Two deeply rewarding weeks in Ghana in November 2021 working with The Fuller Center for Housing to build new block homes alongside local masons and families.",
+      "Beyond mixing mortar and hauling blocks under sweeping West African skies, the trip was defined by warmth and joy \u2014 visiting a local village schoolroom, laughing with neighborhood kids, and gathering with village elders in vibrant traditional kente cloth."
     ],
     "highlights": [
-      "Two-week stay in Accra",
-      "West African culture, music, and cuisine",
-      "Atlantic coastline"
+      "Building new concrete-block homes with The Fuller Center for Housing",
+      "Ceremonial gathering with village elders in traditional kente cloth",
+      "Visiting and speaking with students in a local village school",
+      "Unforgettable hospitality and laughter with neighborhood kids"
     ],
     "favoriteSpots": [
       {
@@ -1089,14 +1091,50 @@
     ],
     "tags": [
       "Africa",
-      "City",
-      "Culture"
+      "Volunteer",
+      "Culture",
+      "Community"
     ],
     "photos": [
       {
-        "src": "https://images.unsplash.com/photo-1523805009345-7448845a9e53?auto=format&fit=crop&w=1200&q=80",
-        "caption": "Accra \u2014 replace with your personal photos in media/international/accra-ghana-2021/photos/",
-        "date": "Nov 13 \u2013 27, 2021"
+        "src": "media/international/accra-ghana-2021/photos/cover.jpg",
+        "caption": "Community celebration with village elders in traditional kente cloth and our build team",
+        "date": "Nov 26, 2021"
+      },
+      {
+        "src": "media/international/accra-ghana-2021/photos/mixing-mortar.jpg",
+        "caption": "Mixing mortar by hand beneath dramatic West African storm clouds",
+        "date": "Nov 15, 2021"
+      },
+      {
+        "src": "media/international/accra-ghana-2021/photos/hauling-blocks.jpg",
+        "caption": "Carrying hand-cast concrete blocks across the build site",
+        "date": "Nov 16, 2021"
+      },
+      {
+        "src": "media/international/accra-ghana-2021/photos/laying-foundation.jpg",
+        "caption": "Setting mortar along the new home's block foundation",
+        "date": "Nov 16, 2021"
+      },
+      {
+        "src": "media/international/accra-ghana-2021/photos/walls-rising.jpg",
+        "caption": "New home walls rising behind rich red Ghanaian earth",
+        "date": "Nov 23, 2021"
+      },
+      {
+        "src": "media/international/accra-ghana-2021/photos/village-kids.jpg",
+        "caption": "Big smiles with neighborhood kids after a day on the build site",
+        "date": "Nov 21, 2021"
+      },
+      {
+        "src": "media/international/accra-ghana-2021/photos/school-selfie.jpg",
+        "caption": "Cheering students crowding in for a selfie outside their school",
+        "date": "Nov 25, 2021"
+      },
+      {
+        "src": "media/international/accra-ghana-2021/photos/classroom-visit.jpg",
+        "caption": "Visiting and talking with students inside a local village classroom",
+        "date": "Nov 25, 2021"
       }
     ],
     "movies": [
@@ -1104,7 +1142,7 @@
         "title": "Accra Highlight Reel",
         "type": "template",
         "src": "",
-        "poster": "https://images.unsplash.com/photo-1523805009345-7448845a9e53?auto=format&fit=crop&w=1200&q=80",
+        "poster": "media/international/accra-ghana-2021/photos/cover.jpg",
         "duration": "2:00",
         "description": "Drop a .mp4 in media/international/accra-ghana-2021/movies/ or link a YouTube/Vimeo video in data/international.json."
       }
