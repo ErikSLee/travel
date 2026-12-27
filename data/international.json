@@ -1438,22 +1438,23 @@
     "name": "Santo Domingo",
     "region": "Dominican Republic",
     "year": 2015,
-    "dates": "May 9 \u2013 16, 2015",
-    "duration": "7 days",
-    "travelStyle": "Caribbean",
+    "dates": "Apr 2007 & May 2015",
+    "duration": "2 trips",
+    "travelStyle": "Caribbean Beach & Service Mission",
     "coordinates": {
       "lat": 18.4406,
       "lng": -69.7485
     },
-    "coverImage": "https://images.unsplash.com/photo-1548574505-5e239809ee19?auto=format&fit=crop&w=1200&q=80",
-    "summary": "A week in the Dominican Republic exploring Santo Domingo and the island's interior.",
+    "coverImage": "media/international/dominican-republic-2015/photos/cover.jpg",
+    "summary": "Two trips to the Dominican Republic \u2014 a sunny 2007 family beach getaway and a 2015 medical & community service mission in the central hills.",
     "story": [
-      "Seven days in the Dominican Republic in May 2015, combining coastal Santo Domingo with travel into the central provinces."
+      "Visited the Dominican Republic twice across eight years: first for a bright Caribbean family beach getaway in April 2007, and again in May 2015 with a youth and adult service team.",
+      "During the 2015 trip, our group organized pharmacy supplies and ran outdoor community health clinics for families in the rural hillside communities."
     ],
     "highlights": [
-      "Week-long Caribbean stay",
-      "Historic Santo Domingo",
-      "Island scenery and beaches"
+      "Turquoise Caribbean waters and family beach time (April 2007)",
+      "Community health & pharmacy service mission in the rural hills (May 2015)",
+      "Working alongside local hosts and youth volunteers"
     ],
     "favoriteSpots": [
       {
@@ -1464,14 +1465,41 @@
     ],
     "tags": [
       "Caribbean",
+      "Volunteer",
+      "Family",
       "Coastline",
       "Culture"
     ],
     "photos": [
       {
-        "src": "https://images.unsplash.com/photo-1548574505-5e239809ee19?auto=format&fit=crop&w=1200&q=80",
-        "caption": "Santo Domingo \u2014 replace with your personal photos in media/international/dominican-republic-2015/photos/",
-        "date": "May 9 \u2013 16, 2015"
+        "src": "media/international/dominican-republic-2015/photos/cover.jpg",
+        "caption": "Sunlit pastel facades and swaying palms in the Dominican Republic",
+        "date": "Apr 09, 2007"
+      },
+      {
+        "src": "media/international/dominican-republic-2015/photos/caribbean-beach-2007.jpg",
+        "caption": "Bright turquoise Caribbean waters and white sand beaches (April 2007)",
+        "date": "Apr 13, 2007"
+      },
+      {
+        "src": "media/international/dominican-republic-2015/photos/community-clinic-2015.jpg",
+        "caption": "Serving families at a rural hillside community health clinic (May 2015)",
+        "date": "May 11, 2015"
+      },
+      {
+        "src": "media/international/dominican-republic-2015/photos/packing-pharmacy.jpg",
+        "caption": "Team sorting and preparing clinic supplies under the porch",
+        "date": "May 10, 2015"
+      },
+      {
+        "src": "media/international/dominican-republic-2015/photos/pharmacy-prep.jpg",
+        "caption": "Organizing medications in the clinic pharmacy",
+        "date": "May 10, 2015"
+      },
+      {
+        "src": "media/international/dominican-republic-2015/photos/mission-arrival.jpg",
+        "caption": "Arriving with the service team in the Dominican Republic",
+        "date": "May 10, 2015"
       }
     ],
     "movies": [
@@ -1479,10 +1507,14 @@
         "title": "Santo Domingo Highlight Reel",
         "type": "template",
         "src": "",
-        "poster": "https://images.unsplash.com/photo-1548574505-5e239809ee19?auto=format&fit=crop&w=1200&q=80",
+        "poster": "media/international/dominican-republic-2015/photos/cover.jpg",
         "duration": "2:00",
         "description": "Drop a .mp4 in media/international/dominican-republic-2015/movies/ or link a YouTube/Vimeo video in data/international.json."
       }
+    ],
+    "yearsVisited": [
+      2015,
+      2007
     ]
   },
   {
