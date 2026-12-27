@@ -129,12 +129,16 @@ export class DetailController {
       coverImg.src = FALLBACK_SVG;
     };
 
+    const isUnvisited = dest.visited === false;
     const scopeBadge = document.getElementById('detail-scope-badge');
-    scopeBadge.textContent = SCOPE_LABELS[dest.section] || dest.section;
-    scopeBadge.className = `scope-badge scope-${dest.section}`;
+    scopeBadge.textContent = isUnvisited
+      ? 'Not Yet Visited'
+      : SCOPE_LABELS[dest.section] || dest.section;
+    scopeBadge.className = `scope-badge ${isUnvisited ? 'scope-unvisited' : `scope-${dest.section}`}`;
 
-    const yearsText =
-      dest.yearsVisited && dest.yearsVisited.length > 1
+    const yearsText = isUnvisited
+      ? 'Bucket List'
+      : dest.yearsVisited && dest.yearsVisited.length > 1
         ? dest.yearsVisited.join(', ')
         : String(dest.year);
     document.getElementById('detail-year-badge').textContent = yearsText;

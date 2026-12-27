@@ -108,17 +108,21 @@ export class TravelMap {
     this.markerById.clear();
 
     destinations.forEach((dest) => {
+      const isUnvisited = dest.visited === false;
+      const pinClass = isUnvisited ? 'pin-unvisited' : `pin-${dest.section}`;
+      const size = isUnvisited ? 22 : 28;
       const icon = L.divIcon({
         className: 'atlas-pin-wrapper',
-        html: `<div class="atlas-pin pin-${dest.section}" data-pin-id="${dest.id}"><span class="atlas-pin-inner"></span></div>`,
-        iconSize: [28, 28],
-        iconAnchor: [14, 28],
-        popupAnchor: [0, -28],
+        html: `<div class="atlas-pin ${pinClass}" data-pin-id="${dest.id}"><span class="atlas-pin-inner"></span></div>`,
+        iconSize: [size, size],
+        iconAnchor: [size / 2, size],
+        popupAnchor: [0, -size],
       });
 
       const marker = L.marker([dest.coordinates.lat, dest.coordinates.lng], {
         icon,
-        title: `${dest.name} (${dest.year})`,
+        title: isUnvisited ? `${dest.name} (Not Yet Visited)` : `${dest.name} (${dest.year})`,
+        zIndexOffset: isUnvisited ? 0 : 300,
       });
 
       marker.bindPopup(() => this._buildPopupElement(dest), {
@@ -153,6 +157,14 @@ export class TravelMap {
       const d = this.currentDestinations[0];
       const targetZoom = d.section === 'wisconsin' ? 9 : 6;
       this.map.flyTo([d.coordinates.lat, d.coordinates.lng], targetZoom, { duration: 0.7 });
+      return;
+    }
+
+    if (
+      this.currentSection === 'national-parks' &&
+      this.currentDestinations.length > 15
+    ) {
+      this.map.flyTo([39.5, -98.35], 4, { duration: 0.75 });
       return;
     }
 
@@ -194,10 +206,17 @@ export class TravelMap {
     const items = document.querySelectorAll('.map-legend .legend-item');
     items.forEach((item) => {
       const scope = item.dataset.scope;
-      const show =
-        section === 'all'
-          ? scope !== 'national-parks' && scope !== 'wisconsin-parks'
-          : section === scope;
+      let show = false;
+      if (section === 'all') {
+        show =
+          scope !== 'national-parks' &&
+          scope !== 'national-parks-unvisited' &&
+          scope !== 'wisconsin-parks';
+      } else if (section === 'national-parks') {
+        show = scope === 'national-parks' || scope === 'national-parks-unvisited';
+      } else {
+        show = section === scope;
+      }
       item.style.display = show ? 'inline-flex' : 'none';
     });
   }
@@ -208,27 +227,38 @@ export class TravelMap {
 
     const photoCount = dest.photos?.length || 0;
     const movieCount = dest.movies?.length || 0;
+    const isUnvisited = dest.visited === false;
+    const badgeText = isUnvisited ? 'Not Visited' : String(dest.year);
+    const countsText = isUnvisited
+      ? 'Bucket List Park'
+      : `${photoCount} photos · ${movieCount} ${movieCount === 1 ? 'movie' : 'movies'}`;
 
     wrap.innerHTML = `
-      <div class="popup-img-wrap">
+      ${
+        isUnvisited
+          ? ''
+          : `<div class="popup-img-wrap">
         <img src="${dest.coverImage || FALLBACK_SVG}" alt="${dest.name}" />
-        <span class="popup-year">${dest.year}</span>
-      </div>
+        <span class="popup-year">${badgeText}</span>
+      </div>`
+      }
       <div class="popup-body">
-        <div class="popup-region">${dest.region}</div>
+        <div class="popup-region">${dest.region}${isUnvisited ? ' · <span style="color:#d6362c">Not Yet Visited</span>' : ''}</div>
         <h3 class="popup-title">${dest.name}</h3>
         <p class="popup-summary">${dest.summary}</p>
         <div class="popup-footer">
-          <span class="popup-counts">${photoCount} photos · ${movieCount} ${movieCount === 1 ? 'movie' : 'movies'}</span>
-          <button type="button" class="popup-open-btn">Explore &rarr;</button>
+          <span class="popup-counts">${countsText}</span>
+          <button type="button" class="popup-open-btn">${isUnvisited ? 'Details' : 'Explore'} &rarr;</button>
         </div>
       </div>
     `;
 
     const img = wrap.querySelector('img');
-    img.addEventListener('error', () => {
-      img.src = FALLBACK_SVG;
-    });
+    if (img) {
+      img.addEventListener('error', () => {
+        img.src = FALLBACK_SVG;
+      });
+    }
 
     wrap.querySelector('.popup-open-btn').addEventListener('click', () => {
       this.map.closePopup();

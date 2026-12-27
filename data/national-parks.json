@@ -66,7 +66,8 @@
         "date": "Jul 05, 2012"
       }
     ],
-    "movies": []
+    "movies": [],
+    "visited": true
   },
   {
     "id": "np-theodore-roosevelt",
@@ -111,7 +112,8 @@
         "date": "Sep 04, 2025"
       }
     ],
-    "movies": []
+    "movies": [],
+    "visited": true
   },
   {
     "id": "np-bryce-canyon",
@@ -165,7 +167,8 @@
         "date": "Dec 28, 2014"
       }
     ],
-    "movies": []
+    "movies": [],
+    "visited": true
   },
   {
     "id": "np-zion",
@@ -220,7 +223,8 @@
         "date": "Aug 26, 2015"
       }
     ],
-    "movies": []
+    "movies": [],
+    "visited": true
   },
   {
     "id": "np-grand-canyon",
@@ -263,7 +267,8 @@
         "date": "Oct 03, 2015"
       }
     ],
-    "movies": []
+    "movies": [],
+    "visited": true
   },
   {
     "id": "np-everglades",
@@ -307,7 +312,8 @@
         "date": "Apr 02, 2018"
       }
     ],
-    "movies": []
+    "movies": [],
+    "visited": true
   },
   {
     "id": "np-cuyahoga-valley",
@@ -354,7 +360,8 @@
         "date": "Aug 2024"
       }
     ],
-    "movies": []
+    "movies": [],
+    "visited": true
   },
   {
     "id": "np-gateway-arch",
@@ -419,7 +426,8 @@
         "date": "Apr 22, 2015"
       }
     ],
-    "movies": []
+    "movies": [],
+    "visited": true
   },
   {
     "id": "np-indiana-dunes",
@@ -462,7 +470,8 @@
         "date": "Aug 06, 2022"
       }
     ],
-    "movies": []
+    "movies": [],
+    "visited": true
   },
   {
     "id": "np-yellowstone",
@@ -506,6 +515,1650 @@
         "date": "Dec 25, 2010"
       }
     ],
+    "movies": [],
+    "visited": true
+  },
+  {
+    "id": "np-acadia",
+    "name": "Acadia National Park",
+    "region": "Maine",
+    "year": null,
+    "visited": false,
+    "dates": "Not yet visited",
+    "duration": "Bucket List",
+    "travelStyle": "Future Adventure",
+    "coordinates": {
+      "lat": 44.3386,
+      "lng": -68.2733
+    },
+    "coverImage": "",
+    "summary": "Granite ocean headlands, carriage roads, and Cadillac Mountain sunrises on Mount Desert Island.",
+    "story": [
+      "Granite ocean headlands, carriage roads, and Cadillac Mountain sunrises on Mount Desert Island.",
+      "On the US National Parks bucket list \u2014 flip visited to true in data/national-parks.json once you visit!"
+    ],
+    "highlights": [
+      "Located in Maine",
+      "Part of the 63 US National Parks checklist"
+    ],
+    "favoriteSpots": [],
+    "tags": [
+      "National Park",
+      "Bucket List"
+    ],
+    "photos": [],
+    "movies": []
+  },
+  {
+    "id": "np-american-samoa",
+    "name": "National Park of American Samoa",
+    "region": "American Samoa",
+    "year": null,
+    "visited": false,
+    "dates": "Not yet visited",
+    "duration": "Bucket List",
+    "travelStyle": "Future Adventure",
+    "coordinates": {
+      "lat": -14.2583,
+      "lng": -170.6833
+    },
+    "coverImage": "",
+    "summary": "Paleotropical rainforests, coral reefs, and Samoan coastal villages in the South Pacific.",
+    "story": [
+      "Paleotropical rainforests, coral reefs, and Samoan coastal villages in the South Pacific.",
+      "On the US National Parks bucket list \u2014 flip visited to true in data/national-parks.json once you visit!"
+    ],
+    "highlights": [
+      "Located in American Samoa",
+      "Part of the 63 US National Parks checklist"
+    ],
+    "favoriteSpots": [],
+    "tags": [
+      "National Park",
+      "Bucket List"
+    ],
+    "photos": [],
+    "movies": []
+  },
+  {
+    "id": "np-arches",
+    "name": "Arches National Park",
+    "region": "Utah",
+    "year": null,
+    "visited": false,
+    "dates": "Not yet visited",
+    "duration": "Bucket List",
+    "travelStyle": "Future Adventure",
+    "coordinates": {
+      "lat": 38.7331,
+      "lng": -109.5925
+    },
+    "coverImage": "",
+    "summary": "Over 2,000 natural red-sandstone arches including Delicate Arch and Landscape Arch.",
+    "story": [
+      "Over 2,000 natural red-sandstone arches including Delicate Arch and Landscape Arch.",
+      "On the US National Parks bucket list \u2014 flip visited to true in data/national-parks.json once you visit!"
+    ],
+    "highlights": [
+      "Located in Utah",
+      "Part of the 63 US National Parks checklist"
+    ],
+    "favoriteSpots": [],
+    "tags": [
+      "National Park",
+      "Bucket List"
+    ],
+    "photos": [],
+    "movies": []
+  },
+  {
+    "id": "np-badlands",
+    "name": "Badlands National Park",
+    "region": "South Dakota",
+    "year": null,
+    "visited": false,
+    "dates": "Not yet visited",
+    "duration": "Bucket List",
+    "travelStyle": "Future Adventure",
+    "coordinates": {
+      "lat": 43.8554,
+      "lng": -102.3397
+    },
+    "coverImage": "",
+    "summary": "Dramatically eroded layered buttes, spires, fossil beds, and roaming bison herds.",
+    "story": [
+      "Dramatically eroded layered buttes, spires, fossil beds, and roaming bison herds.",
+      "On the US National Parks bucket list \u2014 flip visited to true in data/national-parks.json once you visit!"
+    ],
+    "highlights": [
+      "Located in South Dakota",
+      "Part of the 63 US National Parks checklist"
+    ],
+    "favoriteSpots": [],
+    "tags": [
+      "National Park",
+      "Bucket List"
+    ],
+    "photos": [],
+    "movies": []
+  },
+  {
+    "id": "np-big-bend",
+    "name": "Big Bend National Park",
+    "region": "Texas",
+    "year": null,
+    "visited": false,
+    "dates": "Not yet visited",
+    "duration": "Bucket List",
+    "travelStyle": "Future Adventure",
+    "coordinates": {
+      "lat": 29.2498,
+      "lng": -103.2502
+    },
+    "coverImage": "",
+    "summary": "Chihuahuan Desert canyons along the Rio Grande and the rugged Chisos Mountains.",
+    "story": [
+      "Chihuahuan Desert canyons along the Rio Grande and the rugged Chisos Mountains.",
+      "On the US National Parks bucket list \u2014 flip visited to true in data/national-parks.json once you visit!"
+    ],
+    "highlights": [
+      "Located in Texas",
+      "Part of the 63 US National Parks checklist"
+    ],
+    "favoriteSpots": [],
+    "tags": [
+      "National Park",
+      "Bucket List"
+    ],
+    "photos": [],
+    "movies": []
+  },
+  {
+    "id": "np-biscayne",
+    "name": "Biscayne National Park",
+    "region": "Florida",
+    "year": null,
+    "visited": false,
+    "dates": "Not yet visited",
+    "duration": "Bucket List",
+    "travelStyle": "Future Adventure",
+    "coordinates": {
+      "lat": 25.49,
+      "lng": -80.21
+    },
+    "coverImage": "",
+    "summary": "95% water \u2014 emerald bay, mangrove shorelines, shipwrecks, and living coral reefs.",
+    "story": [
+      "95% water \u2014 emerald bay, mangrove shorelines, shipwrecks, and living coral reefs.",
+      "On the US National Parks bucket list \u2014 flip visited to true in data/national-parks.json once you visit!"
+    ],
+    "highlights": [
+      "Located in Florida",
+      "Part of the 63 US National Parks checklist"
+    ],
+    "favoriteSpots": [],
+    "tags": [
+      "National Park",
+      "Bucket List"
+    ],
+    "photos": [],
+    "movies": []
+  },
+  {
+    "id": "np-black-canyon",
+    "name": "Black Canyon of the Gunnison National Park",
+    "region": "Colorado",
+    "year": null,
+    "visited": false,
+    "dates": "Not yet visited",
+    "duration": "Bucket List",
+    "travelStyle": "Future Adventure",
+    "coordinates": {
+      "lat": 38.5754,
+      "lng": -107.7416
+    },
+    "coverImage": "",
+    "summary": "Sheer, narrow 2,000-foot dark gneiss cliffs plunged into shadow above the Gunnison River.",
+    "story": [
+      "Sheer, narrow 2,000-foot dark gneiss cliffs plunged into shadow above the Gunnison River.",
+      "On the US National Parks bucket list \u2014 flip visited to true in data/national-parks.json once you visit!"
+    ],
+    "highlights": [
+      "Located in Colorado",
+      "Part of the 63 US National Parks checklist"
+    ],
+    "favoriteSpots": [],
+    "tags": [
+      "National Park",
+      "Bucket List"
+    ],
+    "photos": [],
+    "movies": []
+  },
+  {
+    "id": "np-canyonlands",
+    "name": "Canyonlands National Park",
+    "region": "Utah",
+    "year": null,
+    "visited": false,
+    "dates": "Not yet visited",
+    "duration": "Bucket List",
+    "travelStyle": "Future Adventure",
+    "coordinates": {
+      "lat": 38.3269,
+      "lng": -109.8783
+    },
+    "coverImage": "",
+    "summary": "Vast mesas, Island in the Sky overlooks, and sandstone needles carved by the Colorado and Green Rivers.",
+    "story": [
+      "Vast mesas, Island in the Sky overlooks, and sandstone needles carved by the Colorado and Green Rivers.",
+      "On the US National Parks bucket list \u2014 flip visited to true in data/national-parks.json once you visit!"
+    ],
+    "highlights": [
+      "Located in Utah",
+      "Part of the 63 US National Parks checklist"
+    ],
+    "favoriteSpots": [],
+    "tags": [
+      "National Park",
+      "Bucket List"
+    ],
+    "photos": [],
+    "movies": []
+  },
+  {
+    "id": "np-capitol-reef",
+    "name": "Capitol Reef National Park",
+    "region": "Utah",
+    "year": null,
+    "visited": false,
+    "dates": "Not yet visited",
+    "duration": "Bucket List",
+    "travelStyle": "Future Adventure",
+    "coordinates": {
+      "lat": 38.367,
+      "lng": -111.2615
+    },
+    "coverImage": "",
+    "summary": "The 100-mile Waterpocket Fold monocline, white sandstone domes, and historic Fruita orchards.",
+    "story": [
+      "The 100-mile Waterpocket Fold monocline, white sandstone domes, and historic Fruita orchards.",
+      "On the US National Parks bucket list \u2014 flip visited to true in data/national-parks.json once you visit!"
+    ],
+    "highlights": [
+      "Located in Utah",
+      "Part of the 63 US National Parks checklist"
+    ],
+    "favoriteSpots": [],
+    "tags": [
+      "National Park",
+      "Bucket List"
+    ],
+    "photos": [],
+    "movies": []
+  },
+  {
+    "id": "np-carlsbad-caverns",
+    "name": "Carlsbad Caverns National Park",
+    "region": "New Mexico",
+    "year": null,
+    "visited": false,
+    "dates": "Not yet visited",
+    "duration": "Bucket List",
+    "travelStyle": "Future Adventure",
+    "coordinates": {
+      "lat": 32.1479,
+      "lng": -104.5567
+    },
+    "coverImage": "",
+    "summary": "Immense subterranean limestone chambers and dusk flights of hundreds of thousands of bats.",
+    "story": [
+      "Immense subterranean limestone chambers and dusk flights of hundreds of thousands of bats.",
+      "On the US National Parks bucket list \u2014 flip visited to true in data/national-parks.json once you visit!"
+    ],
+    "highlights": [
+      "Located in New Mexico",
+      "Part of the 63 US National Parks checklist"
+    ],
+    "favoriteSpots": [],
+    "tags": [
+      "National Park",
+      "Bucket List"
+    ],
+    "photos": [],
+    "movies": []
+  },
+  {
+    "id": "np-channel-islands",
+    "name": "Channel Islands National Park",
+    "region": "California",
+    "year": null,
+    "visited": false,
+    "dates": "Not yet visited",
+    "duration": "Bucket List",
+    "travelStyle": "Future Adventure",
+    "coordinates": {
+      "lat": 34.0069,
+      "lng": -119.7785
+    },
+    "coverImage": "",
+    "summary": "Five rugged, isolated Pacific islands with sea caves, kelp forests, and island foxes.",
+    "story": [
+      "Five rugged, isolated Pacific islands with sea caves, kelp forests, and island foxes.",
+      "On the US National Parks bucket list \u2014 flip visited to true in data/national-parks.json once you visit!"
+    ],
+    "highlights": [
+      "Located in California",
+      "Part of the 63 US National Parks checklist"
+    ],
+    "favoriteSpots": [],
+    "tags": [
+      "National Park",
+      "Bucket List"
+    ],
+    "photos": [],
+    "movies": []
+  },
+  {
+    "id": "np-congaree",
+    "name": "Congaree National Park",
+    "region": "South Carolina",
+    "year": null,
+    "visited": false,
+    "dates": "Not yet visited",
+    "duration": "Bucket List",
+    "travelStyle": "Future Adventure",
+    "coordinates": {
+      "lat": 33.7948,
+      "lng": -80.7821
+    },
+    "coverImage": "",
+    "summary": "Old-growth bottomland hardwood forest with towering bald cypresses and elevated boardwalks.",
+    "story": [
+      "Old-growth bottomland hardwood forest with towering bald cypresses and elevated boardwalks.",
+      "On the US National Parks bucket list \u2014 flip visited to true in data/national-parks.json once you visit!"
+    ],
+    "highlights": [
+      "Located in South Carolina",
+      "Part of the 63 US National Parks checklist"
+    ],
+    "favoriteSpots": [],
+    "tags": [
+      "National Park",
+      "Bucket List"
+    ],
+    "photos": [],
+    "movies": []
+  },
+  {
+    "id": "np-crater-lake",
+    "name": "Crater Lake National Park",
+    "region": "Oregon",
+    "year": null,
+    "visited": false,
+    "dates": "Not yet visited",
+    "duration": "Bucket List",
+    "travelStyle": "Future Adventure",
+    "coordinates": {
+      "lat": 42.9446,
+      "lng": -122.109
+    },
+    "coverImage": "",
+    "summary": "America's deepest lake \u2014 dazzling cobalt-blue water filling an ancient volcanic caldera.",
+    "story": [
+      "America's deepest lake \u2014 dazzling cobalt-blue water filling an ancient volcanic caldera.",
+      "On the US National Parks bucket list \u2014 flip visited to true in data/national-parks.json once you visit!"
+    ],
+    "highlights": [
+      "Located in Oregon",
+      "Part of the 63 US National Parks checklist"
+    ],
+    "favoriteSpots": [],
+    "tags": [
+      "National Park",
+      "Bucket List"
+    ],
+    "photos": [],
+    "movies": []
+  },
+  {
+    "id": "np-death-valley",
+    "name": "Death Valley National Park",
+    "region": "California / Nevada",
+    "year": null,
+    "visited": false,
+    "dates": "Not yet visited",
+    "duration": "Bucket List",
+    "travelStyle": "Future Adventure",
+    "coordinates": {
+      "lat": 36.5054,
+      "lng": -117.0794
+    },
+    "coverImage": "",
+    "summary": "North America's lowest point at Badwater Basin, colorful Artist's Palette, and vast sand dunes.",
+    "story": [
+      "North America's lowest point at Badwater Basin, colorful Artist's Palette, and vast sand dunes.",
+      "On the US National Parks bucket list \u2014 flip visited to true in data/national-parks.json once you visit!"
+    ],
+    "highlights": [
+      "Located in California / Nevada",
+      "Part of the 63 US National Parks checklist"
+    ],
+    "favoriteSpots": [],
+    "tags": [
+      "National Park",
+      "Bucket List"
+    ],
+    "photos": [],
+    "movies": []
+  },
+  {
+    "id": "np-denali",
+    "name": "Denali National Park",
+    "region": "Alaska",
+    "year": null,
+    "visited": false,
+    "dates": "Not yet visited",
+    "duration": "Bucket List",
+    "travelStyle": "Future Adventure",
+    "coordinates": {
+      "lat": 63.1148,
+      "lng": -151.1926
+    },
+    "coverImage": "",
+    "summary": "Six million acres of subarctic tundra and wildlife crowned by 20,310-foot Denali.",
+    "story": [
+      "Six million acres of subarctic tundra and wildlife crowned by 20,310-foot Denali.",
+      "On the US National Parks bucket list \u2014 flip visited to true in data/national-parks.json once you visit!"
+    ],
+    "highlights": [
+      "Located in Alaska",
+      "Part of the 63 US National Parks checklist"
+    ],
+    "favoriteSpots": [],
+    "tags": [
+      "National Park",
+      "Bucket List"
+    ],
+    "photos": [],
+    "movies": []
+  },
+  {
+    "id": "np-dry-tortugas",
+    "name": "Dry Tortugas National Park",
+    "region": "Florida",
+    "year": null,
+    "visited": false,
+    "dates": "Not yet visited",
+    "duration": "Bucket List",
+    "travelStyle": "Future Adventure",
+    "coordinates": {
+      "lat": 24.6285,
+      "lng": -82.8732
+    },
+    "coverImage": "",
+    "summary": "Remote 19th-century Fort Jefferson surrounded by turquoise coral reefs 70 miles west of Key West.",
+    "story": [
+      "Remote 19th-century Fort Jefferson surrounded by turquoise coral reefs 70 miles west of Key West.",
+      "On the US National Parks bucket list \u2014 flip visited to true in data/national-parks.json once you visit!"
+    ],
+    "highlights": [
+      "Located in Florida",
+      "Part of the 63 US National Parks checklist"
+    ],
+    "favoriteSpots": [],
+    "tags": [
+      "National Park",
+      "Bucket List"
+    ],
+    "photos": [],
+    "movies": []
+  },
+  {
+    "id": "np-gates-of-the-arctic",
+    "name": "Gates of the Arctic National Park",
+    "region": "Alaska",
+    "year": null,
+    "visited": false,
+    "dates": "Not yet visited",
+    "duration": "Bucket List",
+    "travelStyle": "Future Adventure",
+    "coordinates": {
+      "lat": 67.7833,
+      "lng": -153.3
+    },
+    "coverImage": "",
+    "summary": "Roadless Brooks Range wilderness entirely above the Arctic Circle.",
+    "story": [
+      "Roadless Brooks Range wilderness entirely above the Arctic Circle.",
+      "On the US National Parks bucket list \u2014 flip visited to true in data/national-parks.json once you visit!"
+    ],
+    "highlights": [
+      "Located in Alaska",
+      "Part of the 63 US National Parks checklist"
+    ],
+    "favoriteSpots": [],
+    "tags": [
+      "National Park",
+      "Bucket List"
+    ],
+    "photos": [],
+    "movies": []
+  },
+  {
+    "id": "np-glacier-bay",
+    "name": "Glacier Bay National Park",
+    "region": "Alaska",
+    "year": null,
+    "visited": false,
+    "dates": "Not yet visited",
+    "duration": "Bucket List",
+    "travelStyle": "Future Adventure",
+    "coordinates": {
+      "lat": 58.6658,
+      "lng": -136.9002
+    },
+    "coverImage": "",
+    "summary": "Tidewater glaciers calving into icy fjords alongside humpback whales and sea otters.",
+    "story": [
+      "Tidewater glaciers calving into icy fjords alongside humpback whales and sea otters.",
+      "On the US National Parks bucket list \u2014 flip visited to true in data/national-parks.json once you visit!"
+    ],
+    "highlights": [
+      "Located in Alaska",
+      "Part of the 63 US National Parks checklist"
+    ],
+    "favoriteSpots": [],
+    "tags": [
+      "National Park",
+      "Bucket List"
+    ],
+    "photos": [],
+    "movies": []
+  },
+  {
+    "id": "np-grand-teton",
+    "name": "Grand Teton National Park",
+    "region": "Wyoming",
+    "year": null,
+    "visited": false,
+    "dates": "Not yet visited",
+    "duration": "Bucket List",
+    "travelStyle": "Future Adventure",
+    "coordinates": {
+      "lat": 43.7904,
+      "lng": -110.6818
+    },
+    "coverImage": "",
+    "summary": "Jagged, glacier-carved Teton peaks rising abruptly above Jackson Hole and alpine lakes.",
+    "story": [
+      "Jagged, glacier-carved Teton peaks rising abruptly above Jackson Hole and alpine lakes.",
+      "On the US National Parks bucket list \u2014 flip visited to true in data/national-parks.json once you visit!"
+    ],
+    "highlights": [
+      "Located in Wyoming",
+      "Part of the 63 US National Parks checklist"
+    ],
+    "favoriteSpots": [],
+    "tags": [
+      "National Park",
+      "Bucket List"
+    ],
+    "photos": [],
+    "movies": []
+  },
+  {
+    "id": "np-great-basin",
+    "name": "Great Basin National Park",
+    "region": "Nevada",
+    "year": null,
+    "visited": false,
+    "dates": "Not yet visited",
+    "duration": "Bucket List",
+    "travelStyle": "Future Adventure",
+    "coordinates": {
+      "lat": 38.9833,
+      "lng": -114.3
+    },
+    "coverImage": "",
+    "summary": "Ancient 4,000-year-old bristlecone pines, Wheeler Peak, Lehman Caves, and dark night skies.",
+    "story": [
+      "Ancient 4,000-year-old bristlecone pines, Wheeler Peak, Lehman Caves, and dark night skies.",
+      "On the US National Parks bucket list \u2014 flip visited to true in data/national-parks.json once you visit!"
+    ],
+    "highlights": [
+      "Located in Nevada",
+      "Part of the 63 US National Parks checklist"
+    ],
+    "favoriteSpots": [],
+    "tags": [
+      "National Park",
+      "Bucket List"
+    ],
+    "photos": [],
+    "movies": []
+  },
+  {
+    "id": "np-great-sand-dunes",
+    "name": "Great Sand Dunes National Park",
+    "region": "Colorado",
+    "year": null,
+    "visited": false,
+    "dates": "Not yet visited",
+    "duration": "Bucket List",
+    "travelStyle": "Future Adventure",
+    "coordinates": {
+      "lat": 37.7916,
+      "lng": -105.5943
+    },
+    "coverImage": "",
+    "summary": "North America's tallest sand dunes backed by the snow-dusted Sangre de Cristo Mountains.",
+    "story": [
+      "North America's tallest sand dunes backed by the snow-dusted Sangre de Cristo Mountains.",
+      "On the US National Parks bucket list \u2014 flip visited to true in data/national-parks.json once you visit!"
+    ],
+    "highlights": [
+      "Located in Colorado",
+      "Part of the 63 US National Parks checklist"
+    ],
+    "favoriteSpots": [],
+    "tags": [
+      "National Park",
+      "Bucket List"
+    ],
+    "photos": [],
+    "movies": []
+  },
+  {
+    "id": "np-great-smoky-mountains",
+    "name": "Great Smoky Mountains National Park",
+    "region": "Tennessee / North Carolina",
+    "year": null,
+    "visited": false,
+    "dates": "Not yet visited",
+    "duration": "Bucket List",
+    "travelStyle": "Future Adventure",
+    "coordinates": {
+      "lat": 35.6118,
+      "lng": -83.4895
+    },
+    "coverImage": "",
+    "summary": "Mist-shrouded Appalachian ridges, wildflowers, waterfalls, and historic Cades Cove.",
+    "story": [
+      "Mist-shrouded Appalachian ridges, wildflowers, waterfalls, and historic Cades Cove.",
+      "On the US National Parks bucket list \u2014 flip visited to true in data/national-parks.json once you visit!"
+    ],
+    "highlights": [
+      "Located in Tennessee / North Carolina",
+      "Part of the 63 US National Parks checklist"
+    ],
+    "favoriteSpots": [],
+    "tags": [
+      "National Park",
+      "Bucket List"
+    ],
+    "photos": [],
+    "movies": []
+  },
+  {
+    "id": "np-guadalupe-mountains",
+    "name": "Guadalupe Mountains National Park",
+    "region": "Texas",
+    "year": null,
+    "visited": false,
+    "dates": "Not yet visited",
+    "duration": "Bucket List",
+    "travelStyle": "Future Adventure",
+    "coordinates": {
+      "lat": 31.9231,
+      "lng": -104.8606
+    },
+    "coverImage": "",
+    "summary": "Ancient Permian fossil reef, El Capitan limestone cliff, and McKittrick Canyon autumn color.",
+    "story": [
+      "Ancient Permian fossil reef, El Capitan limestone cliff, and McKittrick Canyon autumn color.",
+      "On the US National Parks bucket list \u2014 flip visited to true in data/national-parks.json once you visit!"
+    ],
+    "highlights": [
+      "Located in Texas",
+      "Part of the 63 US National Parks checklist"
+    ],
+    "favoriteSpots": [],
+    "tags": [
+      "National Park",
+      "Bucket List"
+    ],
+    "photos": [],
+    "movies": []
+  },
+  {
+    "id": "np-haleakala",
+    "name": "Haleakal\u0101 National Park",
+    "region": "Hawaii",
+    "year": null,
+    "visited": false,
+    "dates": "Not yet visited",
+    "duration": "Bucket List",
+    "travelStyle": "Future Adventure",
+    "coordinates": {
+      "lat": 20.7204,
+      "lng": -156.1552
+    },
+    "coverImage": "",
+    "summary": "Otherworldly volcanic summit crater above the clouds and lush coastal pools of Kipahulu on Maui.",
+    "story": [
+      "Otherworldly volcanic summit crater above the clouds and lush coastal pools of Kipahulu on Maui.",
+      "On the US National Parks bucket list \u2014 flip visited to true in data/national-parks.json once you visit!"
+    ],
+    "highlights": [
+      "Located in Hawaii",
+      "Part of the 63 US National Parks checklist"
+    ],
+    "favoriteSpots": [],
+    "tags": [
+      "National Park",
+      "Bucket List"
+    ],
+    "photos": [],
+    "movies": []
+  },
+  {
+    "id": "np-hawaii-volcanoes",
+    "name": "Hawai\u02bbi Volcanoes National Park",
+    "region": "Hawaii",
+    "year": null,
+    "visited": false,
+    "dates": "Not yet visited",
+    "duration": "Bucket List",
+    "travelStyle": "Future Adventure",
+    "coordinates": {
+      "lat": 19.4194,
+      "lng": -155.2885
+    },
+    "coverImage": "",
+    "summary": "Active K\u012blauea and Mauna Loa volcanoes, lava tubes, and dramatic black-lava coastlines.",
+    "story": [
+      "Active K\u012blauea and Mauna Loa volcanoes, lava tubes, and dramatic black-lava coastlines.",
+      "On the US National Parks bucket list \u2014 flip visited to true in data/national-parks.json once you visit!"
+    ],
+    "highlights": [
+      "Located in Hawaii",
+      "Part of the 63 US National Parks checklist"
+    ],
+    "favoriteSpots": [],
+    "tags": [
+      "National Park",
+      "Bucket List"
+    ],
+    "photos": [],
+    "movies": []
+  },
+  {
+    "id": "np-hot-springs",
+    "name": "Hot Springs National Park",
+    "region": "Arkansas",
+    "year": null,
+    "visited": false,
+    "dates": "Not yet visited",
+    "duration": "Bucket List",
+    "travelStyle": "Future Adventure",
+    "coordinates": {
+      "lat": 34.5217,
+      "lng": -93.0424
+    },
+    "coverImage": "",
+    "summary": "Historic Bathhouse Row and naturally heated thermal springs in the Ouachita Mountains.",
+    "story": [
+      "Historic Bathhouse Row and naturally heated thermal springs in the Ouachita Mountains.",
+      "On the US National Parks bucket list \u2014 flip visited to true in data/national-parks.json once you visit!"
+    ],
+    "highlights": [
+      "Located in Arkansas",
+      "Part of the 63 US National Parks checklist"
+    ],
+    "favoriteSpots": [],
+    "tags": [
+      "National Park",
+      "Bucket List"
+    ],
+    "photos": [],
+    "movies": []
+  },
+  {
+    "id": "np-isle-royale",
+    "name": "Isle Royale National Park",
+    "region": "Michigan",
+    "year": null,
+    "visited": false,
+    "dates": "Not yet visited",
+    "duration": "Bucket List",
+    "travelStyle": "Future Adventure",
+    "coordinates": {
+      "lat": 47.9959,
+      "lng": -88.9093
+    },
+    "coverImage": "",
+    "summary": "Remote Lake Superior island wilderness famed for backpacking, kayaking, wolves, and moose.",
+    "story": [
+      "Remote Lake Superior island wilderness famed for backpacking, kayaking, wolves, and moose.",
+      "On the US National Parks bucket list \u2014 flip visited to true in data/national-parks.json once you visit!"
+    ],
+    "highlights": [
+      "Located in Michigan",
+      "Part of the 63 US National Parks checklist"
+    ],
+    "favoriteSpots": [],
+    "tags": [
+      "National Park",
+      "Bucket List"
+    ],
+    "photos": [],
+    "movies": []
+  },
+  {
+    "id": "np-joshua-tree",
+    "name": "Joshua Tree National Park",
+    "region": "California",
+    "year": null,
+    "visited": false,
+    "dates": "Not yet visited",
+    "duration": "Bucket List",
+    "travelStyle": "Future Adventure",
+    "coordinates": {
+      "lat": 33.8734,
+      "lng": -115.901
+    },
+    "coverImage": "",
+    "summary": "Where the Mojave and Colorado Deserts meet \u2014 twisted Joshua trees, monzogranite boulders, and starry skies.",
+    "story": [
+      "Where the Mojave and Colorado Deserts meet \u2014 twisted Joshua trees, monzogranite boulders, and starry skies.",
+      "On the US National Parks bucket list \u2014 flip visited to true in data/national-parks.json once you visit!"
+    ],
+    "highlights": [
+      "Located in California",
+      "Part of the 63 US National Parks checklist"
+    ],
+    "favoriteSpots": [],
+    "tags": [
+      "National Park",
+      "Bucket List"
+    ],
+    "photos": [],
+    "movies": []
+  },
+  {
+    "id": "np-katmai",
+    "name": "Katmai National Park",
+    "region": "Alaska",
+    "year": null,
+    "visited": false,
+    "dates": "Not yet visited",
+    "duration": "Bucket List",
+    "travelStyle": "Future Adventure",
+    "coordinates": {
+      "lat": 58.5975,
+      "lng": -154.6938
+    },
+    "coverImage": "",
+    "summary": "Brooks Falls brown bears fishing for salmon and the volcanic Valley of Ten Thousand Smokes.",
+    "story": [
+      "Brooks Falls brown bears fishing for salmon and the volcanic Valley of Ten Thousand Smokes.",
+      "On the US National Parks bucket list \u2014 flip visited to true in data/national-parks.json once you visit!"
+    ],
+    "highlights": [
+      "Located in Alaska",
+      "Part of the 63 US National Parks checklist"
+    ],
+    "favoriteSpots": [],
+    "tags": [
+      "National Park",
+      "Bucket List"
+    ],
+    "photos": [],
+    "movies": []
+  },
+  {
+    "id": "np-kenai-fjords",
+    "name": "Kenai Fjords National Park",
+    "region": "Alaska",
+    "year": null,
+    "visited": false,
+    "dates": "Not yet visited",
+    "duration": "Bucket List",
+    "travelStyle": "Future Adventure",
+    "coordinates": {
+      "lat": 59.92,
+      "lng": -149.65
+    },
+    "coverImage": "",
+    "summary": "Harding Icefield, Exit Glacier, and wildlife-rich glacial fjords along the Gulf of Alaska.",
+    "story": [
+      "Harding Icefield, Exit Glacier, and wildlife-rich glacial fjords along the Gulf of Alaska.",
+      "On the US National Parks bucket list \u2014 flip visited to true in data/national-parks.json once you visit!"
+    ],
+    "highlights": [
+      "Located in Alaska",
+      "Part of the 63 US National Parks checklist"
+    ],
+    "favoriteSpots": [],
+    "tags": [
+      "National Park",
+      "Bucket List"
+    ],
+    "photos": [],
+    "movies": []
+  },
+  {
+    "id": "np-kings-canyon",
+    "name": "Kings Canyon National Park",
+    "region": "California",
+    "year": null,
+    "visited": false,
+    "dates": "Not yet visited",
+    "duration": "Bucket List",
+    "travelStyle": "Future Adventure",
+    "coordinates": {
+      "lat": 36.8879,
+      "lng": -118.5551
+    },
+    "coverImage": "",
+    "summary": "One of North America's deepest glacially carved canyons and towering giant sequoia groves.",
+    "story": [
+      "One of North America's deepest glacially carved canyons and towering giant sequoia groves.",
+      "On the US National Parks bucket list \u2014 flip visited to true in data/national-parks.json once you visit!"
+    ],
+    "highlights": [
+      "Located in California",
+      "Part of the 63 US National Parks checklist"
+    ],
+    "favoriteSpots": [],
+    "tags": [
+      "National Park",
+      "Bucket List"
+    ],
+    "photos": [],
+    "movies": []
+  },
+  {
+    "id": "np-kobuk-valley",
+    "name": "Kobuk Valley National Park",
+    "region": "Alaska",
+    "year": null,
+    "visited": false,
+    "dates": "Not yet visited",
+    "duration": "Bucket List",
+    "travelStyle": "Future Adventure",
+    "coordinates": {
+      "lat": 67.3356,
+      "lng": -159.1243
+    },
+    "coverImage": "",
+    "summary": "Subarctic sand dunes and vast caribou migration routes in northwestern Alaska.",
+    "story": [
+      "Subarctic sand dunes and vast caribou migration routes in northwestern Alaska.",
+      "On the US National Parks bucket list \u2014 flip visited to true in data/national-parks.json once you visit!"
+    ],
+    "highlights": [
+      "Located in Alaska",
+      "Part of the 63 US National Parks checklist"
+    ],
+    "favoriteSpots": [],
+    "tags": [
+      "National Park",
+      "Bucket List"
+    ],
+    "photos": [],
+    "movies": []
+  },
+  {
+    "id": "np-lake-clark",
+    "name": "Lake Clark National Park",
+    "region": "Alaska",
+    "year": null,
+    "visited": false,
+    "dates": "Not yet visited",
+    "duration": "Bucket List",
+    "travelStyle": "Future Adventure",
+    "coordinates": {
+      "lat": 60.4127,
+      "lng": -154.3235
+    },
+    "coverImage": "",
+    "summary": "Volcanoes, turquoise glacier-fed lakes, coastal bears, and untouched Alaskan wilderness.",
+    "story": [
+      "Volcanoes, turquoise glacier-fed lakes, coastal bears, and untouched Alaskan wilderness.",
+      "On the US National Parks bucket list \u2014 flip visited to true in data/national-parks.json once you visit!"
+    ],
+    "highlights": [
+      "Located in Alaska",
+      "Part of the 63 US National Parks checklist"
+    ],
+    "favoriteSpots": [],
+    "tags": [
+      "National Park",
+      "Bucket List"
+    ],
+    "photos": [],
+    "movies": []
+  },
+  {
+    "id": "np-lassen-volcanic",
+    "name": "Lassen Volcanic National Park",
+    "region": "California",
+    "year": null,
+    "visited": false,
+    "dates": "Not yet visited",
+    "duration": "Bucket List",
+    "travelStyle": "Future Adventure",
+    "coordinates": {
+      "lat": 40.4977,
+      "lng": -121.4207
+    },
+    "coverImage": "",
+    "summary": "All four volcano types, steaming Bumpass Hell hydrothermal basin, and alpine lakes.",
+    "story": [
+      "All four volcano types, steaming Bumpass Hell hydrothermal basin, and alpine lakes.",
+      "On the US National Parks bucket list \u2014 flip visited to true in data/national-parks.json once you visit!"
+    ],
+    "highlights": [
+      "Located in California",
+      "Part of the 63 US National Parks checklist"
+    ],
+    "favoriteSpots": [],
+    "tags": [
+      "National Park",
+      "Bucket List"
+    ],
+    "photos": [],
+    "movies": []
+  },
+  {
+    "id": "np-mammoth-cave",
+    "name": "Mammoth Cave National Park",
+    "region": "Kentucky",
+    "year": null,
+    "visited": false,
+    "dates": "Not yet visited",
+    "duration": "Bucket List",
+    "travelStyle": "Future Adventure",
+    "coordinates": {
+      "lat": 37.187,
+      "lng": -86.1005
+    },
+    "coverImage": "",
+    "summary": "The world's longest known cave system beneath rolling Green River hardwood forests.",
+    "story": [
+      "The world's longest known cave system beneath rolling Green River hardwood forests.",
+      "On the US National Parks bucket list \u2014 flip visited to true in data/national-parks.json once you visit!"
+    ],
+    "highlights": [
+      "Located in Kentucky",
+      "Part of the 63 US National Parks checklist"
+    ],
+    "favoriteSpots": [],
+    "tags": [
+      "National Park",
+      "Bucket List"
+    ],
+    "photos": [],
+    "movies": []
+  },
+  {
+    "id": "np-mesa-verde",
+    "name": "Mesa Verde National Park",
+    "region": "Colorado",
+    "year": null,
+    "visited": false,
+    "dates": "Not yet visited",
+    "duration": "Bucket List",
+    "travelStyle": "Future Adventure",
+    "coordinates": {
+      "lat": 37.2309,
+      "lng": -108.4618
+    },
+    "coverImage": "",
+    "summary": "Remarkably preserved Ancestral Puebloan cliff dwellings tucked into sandstone alcoves.",
+    "story": [
+      "Remarkably preserved Ancestral Puebloan cliff dwellings tucked into sandstone alcoves.",
+      "On the US National Parks bucket list \u2014 flip visited to true in data/national-parks.json once you visit!"
+    ],
+    "highlights": [
+      "Located in Colorado",
+      "Part of the 63 US National Parks checklist"
+    ],
+    "favoriteSpots": [],
+    "tags": [
+      "National Park",
+      "Bucket List"
+    ],
+    "photos": [],
+    "movies": []
+  },
+  {
+    "id": "np-mount-rainier",
+    "name": "Mount Rainier National Park",
+    "region": "Washington",
+    "year": null,
+    "visited": false,
+    "dates": "Not yet visited",
+    "duration": "Bucket List",
+    "travelStyle": "Future Adventure",
+    "coordinates": {
+      "lat": 46.88,
+      "lng": -121.7269
+    },
+    "coverImage": "",
+    "summary": "14,410-foot glaciated volcano ringed by wildflower meadows and old-growth Pacific Northwest forests.",
+    "story": [
+      "14,410-foot glaciated volcano ringed by wildflower meadows and old-growth Pacific Northwest forests.",
+      "On the US National Parks bucket list \u2014 flip visited to true in data/national-parks.json once you visit!"
+    ],
+    "highlights": [
+      "Located in Washington",
+      "Part of the 63 US National Parks checklist"
+    ],
+    "favoriteSpots": [],
+    "tags": [
+      "National Park",
+      "Bucket List"
+    ],
+    "photos": [],
+    "movies": []
+  },
+  {
+    "id": "np-new-river-gorge",
+    "name": "New River Gorge National Park",
+    "region": "West Virginia",
+    "year": null,
+    "visited": false,
+    "dates": "Not yet visited",
+    "duration": "Bucket List",
+    "travelStyle": "Future Adventure",
+    "coordinates": {
+      "lat": 37.8777,
+      "lng": -81.0189
+    },
+    "coverImage": "",
+    "summary": "America's newest national park \u2014 rugged sandstone cliffs, whitewater rapids, and iconic steel arch bridge.",
+    "story": [
+      "America's newest national park \u2014 rugged sandstone cliffs, whitewater rapids, and iconic steel arch bridge.",
+      "On the US National Parks bucket list \u2014 flip visited to true in data/national-parks.json once you visit!"
+    ],
+    "highlights": [
+      "Located in West Virginia",
+      "Part of the 63 US National Parks checklist"
+    ],
+    "favoriteSpots": [],
+    "tags": [
+      "National Park",
+      "Bucket List"
+    ],
+    "photos": [],
+    "movies": []
+  },
+  {
+    "id": "np-north-cascades",
+    "name": "North Cascades National Park",
+    "region": "Washington",
+    "year": null,
+    "visited": false,
+    "dates": "Not yet visited",
+    "duration": "Bucket List",
+    "travelStyle": "Future Adventure",
+    "coordinates": {
+      "lat": 48.7718,
+      "lng": -121.2985
+    },
+    "coverImage": "",
+    "summary": "Jagged alpine spires, over 300 glaciers, and vivid turquoise Diablo Lake.",
+    "story": [
+      "Jagged alpine spires, over 300 glaciers, and vivid turquoise Diablo Lake.",
+      "On the US National Parks bucket list \u2014 flip visited to true in data/national-parks.json once you visit!"
+    ],
+    "highlights": [
+      "Located in Washington",
+      "Part of the 63 US National Parks checklist"
+    ],
+    "favoriteSpots": [],
+    "tags": [
+      "National Park",
+      "Bucket List"
+    ],
+    "photos": [],
+    "movies": []
+  },
+  {
+    "id": "np-olympic",
+    "name": "Olympic National Park",
+    "region": "Washington",
+    "year": null,
+    "visited": false,
+    "dates": "Not yet visited",
+    "duration": "Bucket List",
+    "travelStyle": "Future Adventure",
+    "coordinates": {
+      "lat": 47.8021,
+      "lng": -123.6044
+    },
+    "coverImage": "",
+    "summary": "Moss-draped Hoh Rain Forest, glaciated Hurricane Ridge peaks, and wild sea-stack Pacific beaches.",
+    "story": [
+      "Moss-draped Hoh Rain Forest, glaciated Hurricane Ridge peaks, and wild sea-stack Pacific beaches.",
+      "On the US National Parks bucket list \u2014 flip visited to true in data/national-parks.json once you visit!"
+    ],
+    "highlights": [
+      "Located in Washington",
+      "Part of the 63 US National Parks checklist"
+    ],
+    "favoriteSpots": [],
+    "tags": [
+      "National Park",
+      "Bucket List"
+    ],
+    "photos": [],
+    "movies": []
+  },
+  {
+    "id": "np-petrified-forest",
+    "name": "Petrified Forest National Park",
+    "region": "Arizona",
+    "year": null,
+    "visited": false,
+    "dates": "Not yet visited",
+    "duration": "Bucket List",
+    "travelStyle": "Future Adventure",
+    "coordinates": {
+      "lat": 34.91,
+      "lng": -109.8068
+    },
+    "coverImage": "",
+    "summary": "Rainbow-hued Triassic petrified logs, Painted Desert badlands, and ancient petroglyphs.",
+    "story": [
+      "Rainbow-hued Triassic petrified logs, Painted Desert badlands, and ancient petroglyphs.",
+      "On the US National Parks bucket list \u2014 flip visited to true in data/national-parks.json once you visit!"
+    ],
+    "highlights": [
+      "Located in Arizona",
+      "Part of the 63 US National Parks checklist"
+    ],
+    "favoriteSpots": [],
+    "tags": [
+      "National Park",
+      "Bucket List"
+    ],
+    "photos": [],
+    "movies": []
+  },
+  {
+    "id": "np-pinnacles",
+    "name": "Pinnacles National Park",
+    "region": "California",
+    "year": null,
+    "visited": false,
+    "dates": "Not yet visited",
+    "duration": "Bucket List",
+    "travelStyle": "Future Adventure",
+    "coordinates": {
+      "lat": 36.4906,
+      "lng": -121.1825
+    },
+    "coverImage": "",
+    "summary": "Volcanic spire formations, talus caves, and endangered California condors soaring overhead.",
+    "story": [
+      "Volcanic spire formations, talus caves, and endangered California condors soaring overhead.",
+      "On the US National Parks bucket list \u2014 flip visited to true in data/national-parks.json once you visit!"
+    ],
+    "highlights": [
+      "Located in California",
+      "Part of the 63 US National Parks checklist"
+    ],
+    "favoriteSpots": [],
+    "tags": [
+      "National Park",
+      "Bucket List"
+    ],
+    "photos": [],
+    "movies": []
+  },
+  {
+    "id": "np-redwood",
+    "name": "Redwood National Park",
+    "region": "California",
+    "year": null,
+    "visited": false,
+    "dates": "Not yet visited",
+    "duration": "Bucket List",
+    "travelStyle": "Future Adventure",
+    "coordinates": {
+      "lat": 41.2132,
+      "lng": -124.0046
+    },
+    "coverImage": "",
+    "summary": "The tallest trees on Earth towering above fern-lined canyons and misty Pacific bluffs.",
+    "story": [
+      "The tallest trees on Earth towering above fern-lined canyons and misty Pacific bluffs.",
+      "On the US National Parks bucket list \u2014 flip visited to true in data/national-parks.json once you visit!"
+    ],
+    "highlights": [
+      "Located in California",
+      "Part of the 63 US National Parks checklist"
+    ],
+    "favoriteSpots": [],
+    "tags": [
+      "National Park",
+      "Bucket List"
+    ],
+    "photos": [],
+    "movies": []
+  },
+  {
+    "id": "np-rocky-mountain",
+    "name": "Rocky Mountain National Park",
+    "region": "Colorado",
+    "year": null,
+    "visited": false,
+    "dates": "Not yet visited",
+    "duration": "Bucket List",
+    "travelStyle": "Future Adventure",
+    "coordinates": {
+      "lat": 40.3428,
+      "lng": -105.6836
+    },
+    "coverImage": "",
+    "summary": "Trail Ridge Road above 12,000 feet, alpine tundra, bugling elk, and glacial tarn hikes.",
+    "story": [
+      "Trail Ridge Road above 12,000 feet, alpine tundra, bugling elk, and glacial tarn hikes.",
+      "On the US National Parks bucket list \u2014 flip visited to true in data/national-parks.json once you visit!"
+    ],
+    "highlights": [
+      "Located in Colorado",
+      "Part of the 63 US National Parks checklist"
+    ],
+    "favoriteSpots": [],
+    "tags": [
+      "National Park",
+      "Bucket List"
+    ],
+    "photos": [],
+    "movies": []
+  },
+  {
+    "id": "np-saguaro",
+    "name": "Saguaro National Park",
+    "region": "Arizona",
+    "year": null,
+    "visited": false,
+    "dates": "Not yet visited",
+    "duration": "Bucket List",
+    "travelStyle": "Future Adventure",
+    "coordinates": {
+      "lat": 32.2967,
+      "lng": -111.1666
+    },
+    "coverImage": "",
+    "summary": "Forests of towering giant saguaro cacti framing glowing Sonoran Desert sunsets near Tucson.",
+    "story": [
+      "Forests of towering giant saguaro cacti framing glowing Sonoran Desert sunsets near Tucson.",
+      "On the US National Parks bucket list \u2014 flip visited to true in data/national-parks.json once you visit!"
+    ],
+    "highlights": [
+      "Located in Arizona",
+      "Part of the 63 US National Parks checklist"
+    ],
+    "favoriteSpots": [],
+    "tags": [
+      "National Park",
+      "Bucket List"
+    ],
+    "photos": [],
+    "movies": []
+  },
+  {
+    "id": "np-sequoia",
+    "name": "Sequoia National Park",
+    "region": "California",
+    "year": null,
+    "visited": false,
+    "dates": "Not yet visited",
+    "duration": "Bucket List",
+    "travelStyle": "Future Adventure",
+    "coordinates": {
+      "lat": 36.4864,
+      "lng": -118.5658
+    },
+    "coverImage": "",
+    "summary": "Home to General Sherman \u2014 the largest tree on Earth \u2014 plus Moro Rock and High Sierra peaks.",
+    "story": [
+      "Home to General Sherman \u2014 the largest tree on Earth \u2014 plus Moro Rock and High Sierra peaks.",
+      "On the US National Parks bucket list \u2014 flip visited to true in data/national-parks.json once you visit!"
+    ],
+    "highlights": [
+      "Located in California",
+      "Part of the 63 US National Parks checklist"
+    ],
+    "favoriteSpots": [],
+    "tags": [
+      "National Park",
+      "Bucket List"
+    ],
+    "photos": [],
+    "movies": []
+  },
+  {
+    "id": "np-shenandoah",
+    "name": "Shenandoah National Park",
+    "region": "Virginia",
+    "year": null,
+    "visited": false,
+    "dates": "Not yet visited",
+    "duration": "Bucket List",
+    "travelStyle": "Future Adventure",
+    "coordinates": {
+      "lat": 38.2928,
+      "lng": -78.6796
+    },
+    "coverImage": "",
+    "summary": "105-mile Skyline Drive winding along Blue Ridge crests, waterfalls, and fiery autumn foliage.",
+    "story": [
+      "105-mile Skyline Drive winding along Blue Ridge crests, waterfalls, and fiery autumn foliage.",
+      "On the US National Parks bucket list \u2014 flip visited to true in data/national-parks.json once you visit!"
+    ],
+    "highlights": [
+      "Located in Virginia",
+      "Part of the 63 US National Parks checklist"
+    ],
+    "favoriteSpots": [],
+    "tags": [
+      "National Park",
+      "Bucket List"
+    ],
+    "photos": [],
+    "movies": []
+  },
+  {
+    "id": "np-virgin-islands",
+    "name": "Virgin Islands National Park",
+    "region": "US Virgin Islands",
+    "year": null,
+    "visited": false,
+    "dates": "Not yet visited",
+    "duration": "Bucket List",
+    "travelStyle": "Future Adventure",
+    "coordinates": {
+      "lat": 18.3428,
+      "lng": -64.7486
+    },
+    "coverImage": "",
+    "summary": "White-sand beaches like Trunk Bay, coral reef snorkeling, and lush hills on St. John.",
+    "story": [
+      "White-sand beaches like Trunk Bay, coral reef snorkeling, and lush hills on St. John.",
+      "On the US National Parks bucket list \u2014 flip visited to true in data/national-parks.json once you visit!"
+    ],
+    "highlights": [
+      "Located in US Virgin Islands",
+      "Part of the 63 US National Parks checklist"
+    ],
+    "favoriteSpots": [],
+    "tags": [
+      "National Park",
+      "Bucket List"
+    ],
+    "photos": [],
+    "movies": []
+  },
+  {
+    "id": "np-voyageurs",
+    "name": "Voyageurs National Park",
+    "region": "Minnesota",
+    "year": null,
+    "visited": false,
+    "dates": "Not yet visited",
+    "duration": "Bucket List",
+    "travelStyle": "Future Adventure",
+    "coordinates": {
+      "lat": 48.4841,
+      "lng": -92.8271
+    },
+    "coverImage": "",
+    "summary": "Interconnected Northwoods waterways, granite islands, houseboating, and northern lights.",
+    "story": [
+      "Interconnected Northwoods waterways, granite islands, houseboating, and northern lights.",
+      "On the US National Parks bucket list \u2014 flip visited to true in data/national-parks.json once you visit!"
+    ],
+    "highlights": [
+      "Located in Minnesota",
+      "Part of the 63 US National Parks checklist"
+    ],
+    "favoriteSpots": [],
+    "tags": [
+      "National Park",
+      "Bucket List"
+    ],
+    "photos": [],
+    "movies": []
+  },
+  {
+    "id": "np-white-sands",
+    "name": "White Sands National Park",
+    "region": "New Mexico",
+    "year": null,
+    "visited": false,
+    "dates": "Not yet visited",
+    "duration": "Bucket List",
+    "travelStyle": "Future Adventure",
+    "coordinates": {
+      "lat": 32.7872,
+      "lng": -106.3257
+    },
+    "coverImage": "",
+    "summary": "275 square miles of gleaming white gypsum sand dunes in the Tularosa Basin.",
+    "story": [
+      "275 square miles of gleaming white gypsum sand dunes in the Tularosa Basin.",
+      "On the US National Parks bucket list \u2014 flip visited to true in data/national-parks.json once you visit!"
+    ],
+    "highlights": [
+      "Located in New Mexico",
+      "Part of the 63 US National Parks checklist"
+    ],
+    "favoriteSpots": [],
+    "tags": [
+      "National Park",
+      "Bucket List"
+    ],
+    "photos": [],
+    "movies": []
+  },
+  {
+    "id": "np-wind-cave",
+    "name": "Wind Cave National Park",
+    "region": "South Dakota",
+    "year": null,
+    "visited": false,
+    "dates": "Not yet visited",
+    "duration": "Bucket List",
+    "travelStyle": "Future Adventure",
+    "coordinates": {
+      "lat": 43.5724,
+      "lng": -103.4395
+    },
+    "coverImage": "",
+    "summary": "Rare boxwork cave formations beneath rolling Black Hills prairies with bison and prairie dogs.",
+    "story": [
+      "Rare boxwork cave formations beneath rolling Black Hills prairies with bison and prairie dogs.",
+      "On the US National Parks bucket list \u2014 flip visited to true in data/national-parks.json once you visit!"
+    ],
+    "highlights": [
+      "Located in South Dakota",
+      "Part of the 63 US National Parks checklist"
+    ],
+    "favoriteSpots": [],
+    "tags": [
+      "National Park",
+      "Bucket List"
+    ],
+    "photos": [],
+    "movies": []
+  },
+  {
+    "id": "np-wrangell-st-elias",
+    "name": "Wrangell\u2013St. Elias National Park",
+    "region": "Alaska",
+    "year": null,
+    "visited": false,
+    "dates": "Not yet visited",
+    "duration": "Bucket List",
+    "travelStyle": "Future Adventure",
+    "coordinates": {
+      "lat": 61.7104,
+      "lng": -142.9857
+    },
+    "coverImage": "",
+    "summary": "America's largest national park \u2014 towering glaciers, historic Kennecott copper mines, and 16,000-foot peaks.",
+    "story": [
+      "America's largest national park \u2014 towering glaciers, historic Kennecott copper mines, and 16,000-foot peaks.",
+      "On the US National Parks bucket list \u2014 flip visited to true in data/national-parks.json once you visit!"
+    ],
+    "highlights": [
+      "Located in Alaska",
+      "Part of the 63 US National Parks checklist"
+    ],
+    "favoriteSpots": [],
+    "tags": [
+      "National Park",
+      "Bucket List"
+    ],
+    "photos": [],
+    "movies": []
+  },
+  {
+    "id": "np-yosemite",
+    "name": "Yosemite National Park",
+    "region": "California",
+    "year": null,
+    "visited": false,
+    "dates": "Not yet visited",
+    "duration": "Bucket List",
+    "travelStyle": "Future Adventure",
+    "coordinates": {
+      "lat": 37.8651,
+      "lng": -119.5383
+    },
+    "coverImage": "",
+    "summary": "Iconic granite monoliths of El Capitan and Half Dome, roaring waterfalls, and giant sequoias.",
+    "story": [
+      "Iconic granite monoliths of El Capitan and Half Dome, roaring waterfalls, and giant sequoias.",
+      "On the US National Parks bucket list \u2014 flip visited to true in data/national-parks.json once you visit!"
+    ],
+    "highlights": [
+      "Located in California",
+      "Part of the 63 US National Parks checklist"
+    ],
+    "favoriteSpots": [],
+    "tags": [
+      "National Park",
+      "Bucket List"
+    ],
+    "photos": [],
     "movies": []
   }
 ]

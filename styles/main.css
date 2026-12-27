@@ -27,6 +27,7 @@
   --accent-wisconsin-soft: #e7f3ec;
   --accent-wi-parks: #4d7c3f;
   --accent-wi-parks-soft: #ecf4e8;
+  --accent-unvisited: #d6362c;
   --accent-gold: #c8923b;
 
   --active-accent: var(--accent-all);
@@ -198,6 +199,7 @@ textarea {
 .dot-national-parks { background: var(--accent-parks); }
 .dot-wisconsin { background: var(--accent-wisconsin); }
 .dot-wisconsin-parks { background: var(--accent-wi-parks); }
+.dot-unvisited { background: var(--accent-unvisited); }
 
 .btn-primary,
 .btn-secondary {
@@ -489,6 +491,16 @@ textarea {
 .atlas-pin.pin-national-parks { background: var(--accent-parks); }
 .atlas-pin.pin-wisconsin { background: var(--accent-wisconsin); }
 .atlas-pin.pin-wisconsin-parks { background: var(--accent-wi-parks); }
+.atlas-pin.pin-unvisited {
+  background: var(--accent-unvisited);
+  width: 22px;
+  height: 22px;
+  opacity: 0.9;
+}
+.atlas-pin.pin-unvisited .atlas-pin-inner {
+  width: 6px;
+  height: 6px;
+}
 
 .atlas-pin.is-highlighted {
   transform: rotate(-45deg) scale(1.25);
@@ -827,6 +839,11 @@ textarea {
 .scope-national-parks { background: var(--accent-parks); }
 .scope-wisconsin { background: var(--accent-wisconsin); }
 .scope-wisconsin-parks { background: var(--accent-wi-parks); }
+.scope-unvisited { background: var(--accent-unvisited); }
+
+.dest-card.is-unvisited .dest-card-media {
+  background: linear-gradient(135deg, #2b2623 0%, #5a2520 100%);
+}
 
 .year-badge {
   font-family: var(--font-mono);

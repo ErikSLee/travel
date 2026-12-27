@@ -88,10 +88,15 @@ async function loadData() {
     })
   );
 
-  // Sort newest year first, then alphabetically
+  // Sort visited first, newest year first, then alphabetically
   state.allDestinations = results
     .flat()
-    .sort((a, b) => b.year - a.year || a.name.localeCompare(b.name));
+    .sort((a, b) => {
+      const av = a.visited === false ? 0 : 1;
+      const bv = b.visited === false ? 0 : 1;
+      if (av !== bv) return bv - av;
+      return (b.year || 0) - (a.year || 0) || a.name.localeCompare(b.name);
+    });
 }
 
 function getSectionDestinations() {
@@ -106,8 +111,12 @@ function getSectionDestinations() {
 function getFilteredDestinations() {
   const q = state.search.trim().toLowerCase();
   return getSectionDestinations().filter((d) => {
-    if (state.year !== 'all') {
-      const years = d.yearsVisited?.length ? d.yearsVisited : [d.year];
+    if (state.year === 'visited') {
+      if (d.visited === false) return false;
+    } else if (state.year === 'unvisited') {
+      if (d.visited !== false) return false;
+    } else if (state.year !== 'all') {
+      const years = d.yearsVisited?.length ? d.yearsVisited : d.year ? [d.year] : [];
       if (!years.includes(Number(state.year))) return false;
     }
     if (state.tag !== 'all' && !(d.tags || []).includes(state.tag)) {
@@ -140,11 +149,15 @@ function renderHeroAndStats() {
   document.getElementById('stat-regions-label').textContent = meta.regionLabel;
 
   const sectionItems = getSectionDestinations();
-  const uniqueRegions = new Set(sectionItems.map((d) => d.region));
+  const visitedItems = sectionItems.filter((d) => d.visited !== false);
+  const hasUnvisited = visitedItems.length < sectionItems.length;
+  const uniqueRegions = new Set(visitedItems.map((d) => d.region));
   const totalPhotos = sectionItems.reduce((sum, d) => sum + (d.photos?.length || 0), 0);
   const totalMovies = sectionItems.reduce((sum, d) => sum + (d.movies?.length || 0), 0);
 
-  document.getElementById('stat-destinations').textContent = sectionItems.length;
+  document.getElementById('stat-destinations').textContent = hasUnvisited
+    ? `${visitedItems.length} / ${sectionItems.length}`
+    : sectionItems.length;
   document.getElementById('stat-regions').textContent = uniqueRegions.size;
   document.getElementById('stat-photos').textContent = totalPhotos;
   document.getElementById('stat-movies').textContent = totalMovies;
@@ -156,12 +169,18 @@ function renderFilterOptions() {
   // Years
   const yearSet = new Set();
   sectionItems.forEach((d) => {
-    const years = d.yearsVisited?.length ? d.yearsVisited : [d.year];
+    const years = d.yearsVisited?.length ? d.yearsVisited : d.year ? [d.year] : [];
     years.forEach((y) => yearSet.add(y));
   });
   const years = Array.from(yearSet).sort((a, b) => b - a);
+  const hasUnvisited = sectionItems.some((d) => d.visited === false);
 
-  if (state.year !== 'all' && !years.includes(Number(state.year))) {
+  if (
+    state.year !== 'all' &&
+    state.year !== 'visited' &&
+    state.year !== 'unvisited' &&
+    !years.includes(Number(state.year))
+  ) {
     state.year = 'all';
   }
 
@@ -171,12 +190,31 @@ function renderFilterOptions() {
   const allPill = document.createElement('button');
   allPill.type = 'button';
   allPill.className = `year-pill ${state.year === 'all' ? 'active' : ''}`;
-  allPill.textContent = 'All Years';
+  allPill.textContent = hasUnvisited ? `All (${sectionItems.length})` : 'All Years';
   allPill.addEventListener('click', () => {
     state.year = 'all';
     renderAll({ fitMap: true });
   });
   pillsEl.appendChild(allPill);
+
+  if (hasUnvisited) {
+    const visitedCount = sectionItems.filter((d) => d.visited !== false).length;
+    const unvisitedCount = sectionItems.length - visitedCount;
+    [
+      ['visited', `Visited (${visitedCount})`],
+      ['unvisited', `Not Visited (${unvisitedCount})`],
+    ].forEach(([key, label]) => {
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = `year-pill ${state.year === key ? 'active' : ''}`;
+      btn.textContent = label;
+      btn.addEventListener('click', () => {
+        state.year = key;
+        renderAll({ fitMap: true });
+      });
+      pillsEl.appendChild(btn);
+    });
+  }
 
   years.forEach((y) => {
     const btn = document.createElement('button');
@@ -233,21 +271,25 @@ function renderFilterOptions() {
 }
 
 function createDestinationCard(dest) {
+  const isUnvisited = dest.visited === false;
   const card = document.createElement('article');
-  card.className = 'dest-card';
+  card.className = `dest-card ${isUnvisited ? 'is-unvisited' : ''}`;
   card.tabIndex = 0;
   card.setAttribute('role', 'button');
   card.setAttribute('aria-label', `Open ${dest.name}`);
 
   const photoCount = dest.photos?.length || 0;
   const movieCount = dest.movies?.length || 0;
+  const scopeClass = isUnvisited ? 'scope-unvisited' : `scope-${dest.section}`;
+  const scopeText = isUnvisited ? 'Not Yet Visited' : SCOPE_LABELS[dest.section];
+  const yearText = isUnvisited ? 'Bucket List' : dest.year;
 
   card.innerHTML = `
     <div class="dest-card-media">
       <img src="${dest.coverImage || FALLBACK_SVG}" alt="${dest.name}" loading="lazy" />
       <div class="dest-card-badges">
-        <span class="scope-badge scope-${dest.section}">${SCOPE_LABELS[dest.section]}</span>
-        <span class="year-badge">${dest.year}</span>
+        <span class="scope-badge ${scopeClass}">${scopeText}</span>
+        <span class="year-badge">${yearText}</span>
       </div>
     </div>
     <div class="dest-card-body">
@@ -316,18 +358,20 @@ function renderDestinations(filtered) {
   container.className = 'destinations-timeline';
   const grouped = new Map();
   filtered.forEach((dest) => {
-    if (!grouped.has(dest.year)) grouped.set(dest.year, []);
-    grouped.get(dest.year).push(dest);
+    const key = dest.visited === false ? 0 : dest.year || 0;
+    if (!grouped.has(key)) grouped.set(key, []);
+    grouped.get(key).push(dest);
   });
 
   Array.from(grouped.entries())
     .sort((a, b) => b[0] - a[0])
-    .forEach(([year, items]) => {
+    .forEach(([yearKey, items]) => {
+      const yearLabel = yearKey === 0 ? 'Bucket List' : String(yearKey);
       const group = document.createElement('div');
       group.className = 'timeline-year-group';
       group.innerHTML = `
         <div class="timeline-year-marker">
-          <span class="timeline-year-num">${year}</span>
+          <span class="timeline-year-num">${yearLabel}</span>
           <span class="timeline-year-count">${items.length} ${items.length === 1 ? 'trip' : 'trips'}</span>
         </div>
         <div class="timeline-items"></div>
