@@ -479,15 +479,16 @@
       "lat": 41.7058,
       "lng": 44.7977
     },
-    "coverImage": "https://images.unsplash.com/photo-1565008576549-57569a49371d?auto=format&fit=crop&w=1200&q=80",
-    "summary": "Winding old-town balconies, Georgian hospitality, and day trips into Kakheti and Gori.",
+    "coverImage": "media/international/tbilisi-georgia-2024/photos/cover.jpg",
+    "summary": "Evening walks along the Kura River beneath Sameba Cathedral, traditional Georgian wine cellars, and warm hospitality.",
     "story": [
       "Exploring Tbilisi's historic sulfur-bath quarter, hilltop fortresses, and surrounding wine valleys in Kakheti during our September 2024 Caucasus journey."
     ],
     "highlights": [
-      "Tbilisi Old Town and riverfront",
-      "Day trip east into Kakheti wine country",
-      "Stops through Gori and central Georgia"
+      "Evening walk along the Kura River with Holy Trinity (Sameba) Cathedral lit up",
+      "Traditional Georgian wine cellar tasting and chacha distillation",
+      "Strolling Tbilisi's historic avenues, sculptures, and caf\u00e9s",
+      "Gateway to our Greater Caucasus trek in Svaneti"
     ],
     "favoriteSpots": [
       {
@@ -504,9 +505,24 @@
     ],
     "photos": [
       {
-        "src": "https://images.unsplash.com/photo-1565008576549-57569a49371d?auto=format&fit=crop&w=1200&q=80",
-        "caption": "Tbilisi & Kakheti \u2014 replace with your personal photos in media/international/tbilisi-georgia-2024/photos/",
-        "date": "Sep 9 \u2013 18, 2024"
+        "src": "media/international/tbilisi-georgia-2024/photos/cover.jpg",
+        "caption": "Evening along the Kura River in Tbilisi with Sameba Cathedral illuminated on the hill",
+        "date": "Sep 10, 2024"
+      },
+      {
+        "src": "media/international/tbilisi-georgia-2024/photos/wine-cellar.jpg",
+        "caption": "Traditional Georgian wine cellar tasting and route briefing",
+        "date": "Sep 11, 2024"
+      },
+      {
+        "src": "media/international/tbilisi-georgia-2024/photos/chacha-still.jpg",
+        "caption": "Watching traditional Georgian chacha distillation in the courtyard",
+        "date": "Sep 11, 2024"
+      },
+      {
+        "src": "media/international/tbilisi-georgia-2024/photos/tbilisi-sculptures.jpg",
+        "caption": "Bronze street sculptures in central Tbilisi",
+        "date": "Sep 10, 2024"
       }
     ],
     "movies": [
@@ -514,7 +530,7 @@
         "title": "Tbilisi & Kakheti Highlight Reel",
         "type": "template",
         "src": "",
-        "poster": "https://images.unsplash.com/photo-1565008576549-57569a49371d?auto=format&fit=crop&w=1200&q=80",
+        "poster": "media/international/tbilisi-georgia-2024/photos/cover.jpg",
         "duration": "2:00",
         "description": "Drop a .mp4 in media/international/tbilisi-georgia-2024/movies/ or link a YouTube/Vimeo video in data/international.json."
       }
@@ -525,22 +541,24 @@
     "name": "Mestia & Svaneti",
     "region": "Georgia",
     "year": 2024,
-    "dates": "Sep 12 \u2013 15, 2024",
-    "duration": "4 days",
+    "dates": "Sep 12 \u2013 16, 2024",
+    "duration": "5 days",
     "travelStyle": "High Caucasus Mountains",
     "coordinates": {
       "lat": 43.044,
       "lng": 42.733
     },
-    "coverImage": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1200&q=80",
-    "summary": "Stone watchtowers and glacier-carved valleys high in Georgia's Greater Caucasus.",
+    "coverImage": "media/international/svaneti-georgia-2024/photos/cover.jpg",
+    "summary": "Trekking through the Greater Caucasus \u2014 medieval Svan stone watchtowers in Ushguli, roaring waterfalls, and massive alpine glaciers.",
     "story": [
-      "Traveling northwest through Kutaisi up into the dramatic mountain valleys of Svaneti, spending four days surrounded by medieval stone towers and alpine peaks in Mestia."
+      "Traveling northwest into Georgia's Greater Caucasus brought us to Mestia and Ushguli \u2014 surrounded by medieval stone defense towers, steep green valleys, and towering glaciated peaks.",
+      "Over five days of mountain hiking with our crew, we trekked to alpine waterfalls, crossed high ridges with panoramic views of the Caucasus, and stood right beneath a massive hanging glacier."
     ],
     "highlights": [
-      "Four days in Mestia in the High Caucasus",
-      "Medieval Svan stone defense towers",
-      "Overland journey via Kutaisi"
+      "Medieval Svan stone watchtowers and mountain views in Ushguli",
+      "Glacier trek right up to the icefall in the Greater Caucasus",
+      "High-alpine ridge hike overlooking the Svaneti valley",
+      "Hiking to Shdugra Waterfall and exploring Mestia"
     ],
     "favoriteSpots": [
       {
@@ -557,9 +575,34 @@
     ],
     "photos": [
       {
-        "src": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1200&q=80",
-        "caption": "Mestia & Svaneti \u2014 replace with your personal photos in media/international/svaneti-georgia-2024/photos/",
-        "date": "Sep 12 \u2013 15, 2024"
+        "src": "media/international/svaneti-georgia-2024/photos/cover.jpg",
+        "caption": "Medieval Svan stone watchtowers, Georgian flag, and snow-capped Caucasus peaks in Ushguli",
+        "date": "Sep 16, 2024"
+      },
+      {
+        "src": "media/international/svaneti-georgia-2024/photos/caucasus-glacier.jpg",
+        "caption": "Hiking crew beneath the towering glacier wall in the Greater Caucasus",
+        "date": "Sep 15, 2024"
+      },
+      {
+        "src": "media/international/svaneti-georgia-2024/photos/alpine-ridge.jpg",
+        "caption": "Sweeping high-alpine valley vista along the Svaneti ridge trail",
+        "date": "Sep 15, 2024"
+      },
+      {
+        "src": "media/international/svaneti-georgia-2024/photos/shdugra-waterfall.jpg",
+        "caption": "Trekking up to the cascading alpine waterfall above Mazeri",
+        "date": "Sep 14, 2024"
+      },
+      {
+        "src": "media/international/svaneti-georgia-2024/photos/mestia-trailhead.jpg",
+        "caption": "Mountain viewpoint and trail signs above Mestia",
+        "date": "Sep 13, 2024"
+      },
+      {
+        "src": "media/international/svaneti-georgia-2024/photos/mestia-street.jpg",
+        "caption": "Timber-and-stone mountain lodges in Mestia beneath the green peaks",
+        "date": "Sep 12, 2024"
       }
     ],
     "movies": [
@@ -567,7 +610,7 @@
         "title": "Mestia & Svaneti Highlight Reel",
         "type": "template",
         "src": "",
-        "poster": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1200&q=80",
+        "poster": "media/international/svaneti-georgia-2024/photos/cover.jpg",
         "duration": "2:00",
         "description": "Drop a .mp4 in media/international/svaneti-georgia-2024/movies/ or link a YouTube/Vimeo video in data/international.json."
       }
