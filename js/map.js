@@ -178,10 +178,12 @@ export class TravelMap {
     }
 
     if (
-      this.currentSection === 'national-parks' &&
+      (this.currentSection === 'national-parks' ||
+        this.currentSection === 'wisconsin-parks') &&
       this.currentDestinations.length > 15
     ) {
-      this.map.flyTo([39.5, -98.35], 4, { duration: 0.75 });
+      const view = SECTION_VIEWS[this.currentSection];
+      this.map.flyTo(view.center, view.zoom, { duration: 0.75 });
       return;
     }
 
@@ -231,6 +233,8 @@ export class TravelMap {
           scope !== 'wisconsin-parks';
       } else if (section === 'national-parks') {
         show = scope === 'national-parks' || scope === 'national-parks-unvisited';
+      } else if (section === 'wisconsin-parks') {
+        show = scope === 'wisconsin-parks' || scope === 'national-parks-unvisited';
       } else {
         show = section === scope;
       }

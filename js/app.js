@@ -44,7 +44,7 @@ const SECTION_META = {
     eyebrow: 'Wisconsin State Parks',
     title: 'Wisconsin State Parks & Forests',
     description:
-      'Tracking Wisconsin State Parks and State Forests explored across the state — quartzite bluffs, Lake Michigan dunes, sandstone gorges, glacial moraines, and river valleys.',
+      'Tracking Wisconsin State Parks & State Forests across the state — emerald markers show parks visited over the years, and red markers indicate parks not yet visited.',
     regionLabel: 'WI Regions',
   },
 };

@@ -189,12 +189,15 @@ export class DetailController {
 
   _renderExperiences(dest) {
     const isUnvisited = dest.visited === false;
+    const isWiPark = dest.section === 'wisconsin-parks';
+    const parkCategory = isWiPark ? 'Wisconsin State Park' : 'US National Park';
+    const mapName = isWiPark ? 'Wisconsin State Parks map' : 'National Parks map';
     const metaStrip = document.getElementById('detail-meta-strip');
     const metaItems = isUnvisited
       ? [
           { label: 'Status', value: 'Not Visited Yet' },
-          { label: 'State / Territory', value: dest.region },
-          { label: 'Category', value: 'US National Park' },
+          { label: isWiPark ? 'Wisconsin Region' : 'State / Territory', value: dest.region },
+          { label: 'Category', value: parkCategory },
         ]
       : [
           { label: 'When', value: dest.dates || String(dest.year) },
@@ -218,7 +221,7 @@ export class DetailController {
     const storyEl = document.getElementById('detail-story');
     const paragraphs = Array.isArray(dest.story) ? dest.story : [dest.story || dest.summary];
     const noticeHtml = isUnvisited
-      ? `<div class="unvisited-notice"><strong>Not Visited Yet:</strong> I have not visited ${dest.name} yet. It is marked in red on the National Parks map.</div>`
+      ? `<div class="unvisited-notice"><strong>Not Visited Yet:</strong> I have not visited ${dest.name} yet. It is marked in red on the ${mapName}.</div>`
       : '';
     storyEl.innerHTML = noticeHtml + paragraphs.map((p) => `<p>${p}</p>`).join('');
 

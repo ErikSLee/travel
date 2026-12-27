@@ -7,11 +7,14 @@
     "dates": "May 2026",
     "duration": "Overnight",
     "travelStyle": "Island Camping & Rivers",
-    "coordinates": { "lat": 45.1822, "lng": -91.1583 },
+    "coordinates": {
+      "lat": 45.1822,
+      "lng": -91.1583
+    },
     "coverImage": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1200&q=80",
     "summary": "Timbered island where the Fisher and Chippewa Rivers meet, with quiet lagoons, hemlock trails, and pine-shaded campsites.",
     "story": [
-      "Visited Brunet Island State Park near Cornell in May 2026 — exploring the peaceful wooded island trails and calm river lagoons at the confluence of the Chippewa and Fisher Rivers."
+      "Visited Brunet Island State Park near Cornell in May 2026 \u2014 exploring the peaceful wooded island trails and calm river lagoons at the confluence of the Chippewa and Fisher Rivers."
     ],
     "highlights": [
       "Island trails beneath tall hemlocks and pines",
@@ -19,17 +22,27 @@
       "Spring 2026 Northwest Wisconsin state park trip"
     ],
     "favoriteSpots": [
-      { "name": "Jean Brunet Nature Trail", "type": "Hike", "note": "Scenic loop winding along the island shoreline." }
+      {
+        "name": "Jean Brunet Nature Trail",
+        "type": "Hike",
+        "note": "Scenic loop winding along the island shoreline."
+      }
     ],
-    "tags": ["State Park", "Northwoods", "River", "Camping"],
+    "tags": [
+      "State Park",
+      "Northwoods",
+      "River",
+      "Camping"
+    ],
     "photos": [
       {
         "src": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1200&q=80",
-        "caption": "Brunet Island State Park — add your own photos anytime",
+        "caption": "Brunet Island State Park \u2014 add your own photos anytime",
         "date": "May 2026"
       }
     ],
-    "movies": []
+    "movies": [],
+    "visited": true
   },
   {
     "id": "wisp-interstate",
@@ -39,11 +52,14 @@
     "dates": "May 2026",
     "duration": "Day trip",
     "travelStyle": "Gorge Bluffs & Ice Age Trail",
-    "coordinates": { "lat": 45.3944, "lng": -92.6486 },
+    "coordinates": {
+      "lat": 45.3944,
+      "lng": -92.6486
+    },
     "coverImage": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1200&q=80",
-    "summary": "Wisconsin's oldest state park — dramatic basalt cliffs of the St. Croix Dalles and the western terminus of the Ice Age Trail.",
+    "summary": "Wisconsin's oldest state park \u2014 dramatic basalt cliffs of the St. Croix Dalles and the western terminus of the Ice Age Trail.",
     "story": [
-      "Explored Interstate State Park at St. Croix Falls in May 2026 — gazing down into the deep basalt gorge carved by glacial meltwaters along the St. Croix National Scenic Riverway."
+      "Explored Interstate State Park at St. Croix Falls in May 2026 \u2014 gazing down into the deep basalt gorge carved by glacial meltwaters along the St. Croix National Scenic Riverway."
     ],
     "highlights": [
       "Wisconsin's oldest state park (established 1900)",
@@ -51,17 +67,27 @@
       "Western terminus of the 1,200-mile Ice Age National Scenic Trail"
     ],
     "favoriteSpots": [
-      { "name": "Pothole Trail", "type": "Hike", "note": "Clifftop trail above ancient glacial potholes and river narrows." }
+      {
+        "name": "Pothole Trail",
+        "type": "Hike",
+        "note": "Clifftop trail above ancient glacial potholes and river narrows."
+      }
     ],
-    "tags": ["State Park", "Ice Age Trail", "Hiking", "River"],
+    "tags": [
+      "State Park",
+      "Ice Age Trail",
+      "Hiking",
+      "River"
+    ],
     "photos": [
       {
         "src": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1200&q=80",
-        "caption": "Interstate State Park — add your own photos anytime",
+        "caption": "Interstate State Park \u2014 add your own photos anytime",
         "date": "May 2026"
       }
     ],
-    "movies": []
+    "movies": [],
+    "visited": true
   },
   {
     "id": "wisp-devils-lake",
@@ -71,11 +97,14 @@
     "dates": "2026",
     "duration": "Day / Weekend",
     "travelStyle": "Quartzite Bluffs & Hiking",
-    "coordinates": { "lat": 43.4214, "lng": -89.7311 },
+    "coordinates": {
+      "lat": 43.4214,
+      "lng": -89.7311
+    },
     "coverImage": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1200&q=80",
     "summary": "500-foot purple Baraboo quartzite bluffs towering above a spring-fed glacial lake along the Ice Age Trail.",
     "story": [
-      "Wisconsin's most iconic state park — climbing stone staircases up the East and West Bluffs past Balanced Rock and Devil's Doorway for sweeping views across the lake and Baraboo Hills."
+      "Wisconsin's most iconic state park \u2014 climbing stone staircases up the East and West Bluffs past Balanced Rock and Devil's Doorway for sweeping views across the lake and Baraboo Hills."
     ],
     "highlights": [
       "East Bluff Trail past Balanced Rock and Devil's Doorway",
@@ -83,32 +112,60 @@
       "Segment of the Ice Age National Scenic Trail"
     ],
     "favoriteSpots": [
-      { "name": "Devil's Doorway", "type": "Overlook", "note": "Natural quartzite arch framing the lake 500 feet below." }
+      {
+        "name": "Devil's Doorway",
+        "type": "Overlook",
+        "note": "Natural quartzite arch framing the lake 500 feet below."
+      }
     ],
-    "tags": ["State Park", "Hiking", "Ice Age Trail", "Bluffs"],
+    "tags": [
+      "State Park",
+      "Hiking",
+      "Ice Age Trail",
+      "Bluffs"
+    ],
     "photos": [
       {
         "src": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1200&q=80",
-        "caption": "Devil's Lake State Park — add your own photos anytime",
+        "caption": "Devil's Lake State Park \u2014 add your own photos anytime",
         "date": "2026"
       }
     ],
-    "movies": []
+    "movies": [],
+    "visited": true
   },
   {
     "id": "wisp-lakeshore",
     "name": "Lakeshore State Park",
     "region": "Southeast Wisconsin / Milwaukee",
     "year": 2026,
-    "yearsVisited": [2026, 2025, 2024, 2023, 2022, 2021, 2020, 2019, 2018, 2017, 2016, 2015, 2014, 2013],
-    "dates": "2013 – 2026 (Every year)",
+    "yearsVisited": [
+      2026,
+      2025,
+      2024,
+      2023,
+      2022,
+      2021,
+      2020,
+      2019,
+      2018,
+      2017,
+      2016,
+      2015,
+      2014,
+      2013
+    ],
+    "dates": "2013 \u2013 2026 (Every year)",
     "duration": "Frequent visits",
     "travelStyle": "Urban Prairie & Lakefront",
-    "coordinates": { "lat": 43.0339, "lng": -87.8944 },
+    "coordinates": {
+      "lat": 43.0339,
+      "lng": -87.8944
+    },
     "coverImage": "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=1200&q=80",
-    "summary": "Wisconsin's only urban state park — a prairie-covered island right on Lake Michigan with unbeatable Milwaukee skyline views.",
+    "summary": "Wisconsin's only urban state park \u2014 a prairie-covered island right on Lake Michigan with unbeatable Milwaukee skyline views.",
     "story": [
-      "Right in our backyard on the Milwaukee lakefront — visited every single year since 2013 for breezy bike rides, lakeside walks, and watching sailboats glide past the Art Museum."
+      "Right in our backyard on the Milwaukee lakefront \u2014 visited every single year since 2013 for breezy bike rides, lakeside walks, and watching sailboats glide past the Art Museum."
     ],
     "highlights": [
       "Visited every year from 2013 through 2026",
@@ -116,65 +173,103 @@
       "Panoramic views of the Milwaukee skyline and Lake Michigan"
     ],
     "favoriteSpots": [
-      { "name": "South Island Overlook", "type": "Viewpoint", "note": "Unobstructed skyline views across the harbor." }
+      {
+        "name": "South Island Overlook",
+        "type": "Viewpoint",
+        "note": "Unobstructed skyline views across the harbor."
+      }
     ],
-    "tags": ["State Park", "Great Lakes", "Biking", "City"],
+    "tags": [
+      "State Park",
+      "Great Lakes",
+      "Biking",
+      "City"
+    ],
     "photos": [
       {
         "src": "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=1200&q=80",
-        "caption": "Lakeshore State Park — add your own photos anytime",
+        "caption": "Lakeshore State Park \u2014 add your own photos anytime",
         "date": "2026"
       }
     ],
-    "movies": []
+    "movies": [],
+    "visited": true
   },
   {
     "id": "wisp-point-beach",
     "name": "Point Beach State Forest",
     "region": "Lake Michigan Shore",
     "year": 2026,
-    "yearsVisited": [2026, 2025, 2024, 2023, 2021, 2019, 2018, 2017],
-    "dates": "2017 – 2026 (8 years)",
+    "yearsVisited": [
+      2026,
+      2025,
+      2024,
+      2023,
+      2021,
+      2019,
+      2018,
+      2017
+    ],
+    "dates": "2017 \u2013 2026 (8 years)",
     "duration": "Frequent visits",
     "travelStyle": "Lighthouse & Sandy Shoreline",
-    "coordinates": { "lat": 44.2128, "lng": -87.5094 },
+    "coordinates": {
+      "lat": 44.2128,
+      "lng": -87.5094
+    },
     "coverImage": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1200&q=80",
     "summary": "Six miles of sandy Lake Michigan shoreline, ancient ridge-and-swale forest, and the historic Rawley Point Lighthouse.",
     "story": [
-      "A favorite Lake Michigan escape near Two Rivers visited across eight years — combining sandy beach walks with shaded forest trails and views of Rawley Point Lighthouse."
+      "A favorite Lake Michigan escape near Two Rivers visited across eight years \u2014 combining sandy beach walks with shaded forest trails and views of Rawley Point Lighthouse."
     ],
     "highlights": [
-      "Visited across 8 years (2017–2026)",
+      "Visited across 8 years (2017\u20132026)",
       "Historic 1894 Rawley Point Lighthouse on the peninsula",
       "Six miles of wide sandy Lake Michigan beach"
     ],
     "favoriteSpots": [
-      { "name": "Rawley Point Lighthouse", "type": "Lighthouse", "note": "Iconic white skeletal tower standing watch over Lake Michigan." }
+      {
+        "name": "Rawley Point Lighthouse",
+        "type": "Lighthouse",
+        "note": "Iconic white skeletal tower standing watch over Lake Michigan."
+      }
     ],
-    "tags": ["State Park", "Great Lakes", "Coastline", "Ice Age Trail"],
+    "tags": [
+      "State Park",
+      "Great Lakes",
+      "Coastline",
+      "Ice Age Trail"
+    ],
     "photos": [
       {
         "src": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1200&q=80",
-        "caption": "Point Beach State Forest — add your own photos anytime",
+        "caption": "Point Beach State Forest \u2014 add your own photos anytime",
         "date": "2026"
       }
     ],
-    "movies": []
+    "movies": [],
+    "visited": true
   },
   {
     "id": "wisp-kohler-andrae",
     "name": "Kohler-Andrae State Park",
     "region": "Lake Michigan Shore",
     "year": 2024,
-    "yearsVisited": [2024, 2016],
+    "yearsVisited": [
+      2024,
+      2016
+    ],
     "dates": "2016 & 2024",
     "duration": "2 visits",
     "travelStyle": "Coastal Dunes & Boardwalks",
-    "coordinates": { "lat": 43.6647, "lng": -87.7178 },
+    "coordinates": {
+      "lat": 43.6647,
+      "lng": -87.7178
+    },
     "coverImage": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=80",
     "summary": "Golden Lake Michigan beaches, rolling sand dunes, and the scenic elevated Dunes Cordwalk.",
     "story": [
-      "Visited in both 2016 and 2024 — strolling the winding wooden cordwalk across fragile Lake Michigan sand dunes framed by beach grass and pine forest."
+      "Visited in both 2016 and 2024 \u2014 strolling the winding wooden cordwalk across fragile Lake Michigan sand dunes framed by beach grass and pine forest."
     ],
     "highlights": [
       "Dunes Cordwalk winding over Lake Michigan coastal dunes",
@@ -182,65 +277,116 @@
       "Visited in 2016 and 2024"
     ],
     "favoriteSpots": [
-      { "name": "Dunes Cordwalk", "type": "Boardwalk", "note": "Elevated timber walkway across rare Great Lakes dunes." }
+      {
+        "name": "Dunes Cordwalk",
+        "type": "Boardwalk",
+        "note": "Elevated timber walkway across rare Great Lakes dunes."
+      }
     ],
-    "tags": ["State Park", "Great Lakes", "Coastline", "Hiking"],
+    "tags": [
+      "State Park",
+      "Great Lakes",
+      "Coastline",
+      "Hiking"
+    ],
     "photos": [
       {
         "src": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=80",
-        "caption": "Kohler-Andrae State Park — add your own photos anytime",
+        "caption": "Kohler-Andrae State Park \u2014 add your own photos anytime",
         "date": "2024"
       }
     ],
-    "movies": []
+    "movies": [],
+    "visited": true
   },
   {
     "id": "wisp-mirror-lake",
     "name": "Mirror Lake State Park",
     "region": "South Central Wisconsin",
     "year": 2026,
-    "yearsVisited": [2026, 2025, 2024, 2023, 2022, 2021, 2020, 2019, 2018, 2017, 2014, 2013],
-    "dates": "2013 – 2026 (12 years)",
+    "yearsVisited": [
+      2026,
+      2025,
+      2024,
+      2023,
+      2022,
+      2021,
+      2020,
+      2019,
+      2018,
+      2017,
+      2014,
+      2013
+    ],
+    "dates": "2013 \u2013 2026 (12 years)",
     "duration": "Frequent visits",
     "travelStyle": "Sandstone Gorge & Paddling",
-    "coordinates": { "lat": 43.5681, "lng": -89.8114 },
+    "coordinates": {
+      "lat": 43.5681,
+      "lng": -89.8114
+    },
     "coverImage": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1200&q=80",
     "summary": "Glass-calm water nestled between 50-foot wooded sandstone cliffs just south of Wisconsin Dells.",
     "story": [
-      "Visited across twelve years — Mirror Lake lives up to its name with sheltered, mirror-still water reflecting pine-topped sandstone gorges and the Frank Lloyd Wright Seth Peterson Cottage."
+      "Visited across twelve years \u2014 Mirror Lake lives up to its name with sheltered, mirror-still water reflecting pine-topped sandstone gorges and the Frank Lloyd Wright Seth Peterson Cottage."
     ],
     "highlights": [
-      "Visited across 12 years (2013–2026)",
+      "Visited across 12 years (2013\u20132026)",
       "No-wake paddling between 50-foot sandstone cliffs",
       "Home to Frank Lloyd Wright's Seth Peterson Cottage"
     ],
     "favoriteSpots": [
-      { "name": "Echo Rock Trail", "type": "Hike", "note": "Overlooks above the narrow sandstone gorge." }
+      {
+        "name": "Echo Rock Trail",
+        "type": "Hike",
+        "note": "Overlooks above the narrow sandstone gorge."
+      }
     ],
-    "tags": ["State Park", "Lakes", "Kayaking", "Hiking"],
+    "tags": [
+      "State Park",
+      "Lakes",
+      "Kayaking",
+      "Hiking"
+    ],
     "photos": [
       {
         "src": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1200&q=80",
-        "caption": "Mirror Lake State Park — add your own photos anytime",
+        "caption": "Mirror Lake State Park \u2014 add your own photos anytime",
         "date": "2026"
       }
     ],
-    "movies": []
+    "movies": [],
+    "visited": true
   },
   {
     "id": "wisp-rocky-arbor",
     "name": "Rocky Arbor State Park",
     "region": "South Central Wisconsin",
     "year": 2026,
-    "yearsVisited": [2026, 2025, 2024, 2023, 2022, 2021, 2020, 2019, 2018, 2017, 2013],
-    "dates": "2013 – 2026 (11 years)",
+    "yearsVisited": [
+      2026,
+      2025,
+      2024,
+      2023,
+      2022,
+      2021,
+      2020,
+      2019,
+      2018,
+      2017,
+      2013
+    ],
+    "dates": "2013 \u2013 2026 (11 years)",
     "duration": "Frequent stops",
     "travelStyle": "Sandstone Ledges & Pines",
-    "coordinates": { "lat": 43.6431, "lng": -89.8058 },
+    "coordinates": {
+      "lat": 43.6431,
+      "lng": -89.8058
+    },
     "coverImage": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1200&q=80",
     "summary": "Quiet pine-shaded gorge with dramatic weathered sandstone ledges just north of Wisconsin Dells.",
     "story": [
-      "A peaceful sandstone canyon tucked right off the Dells corridor — shaded by tall white pines and moss-draped rock walls."
+      "A peaceful sandstone canyon tucked right off the Dells corridor \u2014 shaded by tall white pines and moss-draped rock walls."
     ],
     "highlights": [
       "Weathered Cambrian sandstone gorge walls",
@@ -248,17 +394,26 @@
       "Visited across 11 years along the central Wisconsin corridor"
     ],
     "favoriteSpots": [
-      { "name": "Sandstone Gorge Loop", "type": "Hike", "note": "Short, serene walk beneath towering rock ledges." }
+      {
+        "name": "Sandstone Gorge Loop",
+        "type": "Hike",
+        "note": "Short, serene walk beneath towering rock ledges."
+      }
     ],
-    "tags": ["State Park", "Nature", "Hiking"],
+    "tags": [
+      "State Park",
+      "Nature",
+      "Hiking"
+    ],
     "photos": [
       {
         "src": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1200&q=80",
-        "caption": "Rocky Arbor State Park — add your own photos anytime",
+        "caption": "Rocky Arbor State Park \u2014 add your own photos anytime",
         "date": "2026"
       }
     ],
-    "movies": []
+    "movies": [],
+    "visited": true
   },
   {
     "id": "wisp-high-cliff",
@@ -268,11 +423,14 @@
     "dates": "2021",
     "duration": "Day trip",
     "travelStyle": "Niagara Escarpment Bluffs",
-    "coordinates": { "lat": 44.1614, "lng": -88.2947 },
+    "coordinates": {
+      "lat": 44.1614,
+      "lng": -88.2947
+    },
     "coverImage": "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=1200&q=80",
     "summary": "Limestone cliffs of the Niagara Escarpment overlooking Lake Winnebago, effigy mounds, and observation tower.",
     "story": [
-      "Visited High Cliff State Park on the northeast shore of Lake Winnebago in 2021 — enjoying panoramic views from the limestone escarpment and walking the historic lime kiln trails."
+      "Visited High Cliff State Park on the northeast shore of Lake Winnebago in 2021 \u2014 enjoying panoramic views from the limestone escarpment and walking the historic lime kiln trails."
     ],
     "highlights": [
       "Limestone cliffs of the Niagara Escarpment",
@@ -280,32 +438,48 @@
       "Ancient effigy mounds and historic lime kiln ruins"
     ],
     "favoriteSpots": [
-      { "name": "Red Bird Trail", "type": "Hike", "note": "Scenic ridge walk right along the limestone bluff edge." }
+      {
+        "name": "Red Bird Trail",
+        "type": "Hike",
+        "note": "Scenic ridge walk right along the limestone bluff edge."
+      }
     ],
-    "tags": ["State Park", "Lakes", "Bluffs", "History"],
+    "tags": [
+      "State Park",
+      "Lakes",
+      "Bluffs",
+      "History"
+    ],
     "photos": [
       {
         "src": "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=1200&q=80",
-        "caption": "High Cliff State Park — add your own photos anytime",
+        "caption": "High Cliff State Park \u2014 add your own photos anytime",
         "date": "2021"
       }
     ],
-    "movies": []
+    "movies": [],
+    "visited": true
   },
   {
     "id": "wisp-rib-mountain",
     "name": "Rib Mountain State Park",
     "region": "Central Wisconsin",
     "year": 2017,
-    "yearsVisited": [2017, 2014],
+    "yearsVisited": [
+      2017,
+      2014
+    ],
     "dates": "2014 & 2017",
     "duration": "2 visits",
     "travelStyle": "Summit Overlooks",
-    "coordinates": { "lat": 44.9206, "lng": -89.6939 },
+    "coordinates": {
+      "lat": 44.9206,
+      "lng": -89.6939
+    },
     "coverImage": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1200&q=80",
     "summary": "Billion-year-old quartzite summit rising 700 feet above Wausau with a 60-foot observation tower.",
     "story": [
-      "Visited in both 2014 and 2017 — climbing the observation tower atop one of Wisconsin's highest points for 360-degree views across the Wisconsin River valley."
+      "Visited in both 2014 and 2017 \u2014 climbing the observation tower atop one of Wisconsin's highest points for 360-degree views across the Wisconsin River valley."
     ],
     "highlights": [
       "60-foot observation tower at the 1,924-foot summit",
@@ -313,32 +487,47 @@
       "Panoramic views over Wausau and the Wisconsin River"
     ],
     "favoriteSpots": [
-      { "name": "Summit Observation Tower", "type": "Overlook", "note": "Sweeping central Wisconsin panorama." }
+      {
+        "name": "Summit Observation Tower",
+        "type": "Overlook",
+        "note": "Sweeping central Wisconsin panorama."
+      }
     ],
-    "tags": ["State Park", "Hiking", "Bluffs"],
+    "tags": [
+      "State Park",
+      "Hiking",
+      "Bluffs"
+    ],
     "photos": [
       {
         "src": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1200&q=80",
-        "caption": "Rib Mountain State Park — add your own photos anytime",
+        "caption": "Rib Mountain State Park \u2014 add your own photos anytime",
         "date": "2017"
       }
     ],
-    "movies": []
+    "movies": [],
+    "visited": true
   },
   {
     "id": "wisp-kettle-moraine-south",
-    "name": "Kettle Moraine State Forest — Southern Unit",
+    "name": "Kettle Moraine State Forest \u2014 Southern Unit",
     "region": "Southeast Wisconsin",
     "year": 2025,
-    "yearsVisited": [2025, 2020],
+    "yearsVisited": [
+      2025,
+      2020
+    ],
     "dates": "2020 & 2025",
     "duration": "2 visits",
     "travelStyle": "Glacial Ridges & Trails",
-    "coordinates": { "lat": 42.845, "lng": -88.555 },
+    "coordinates": {
+      "lat": 42.845,
+      "lng": -88.555
+    },
     "coverImage": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=80",
     "summary": "Glacial kames, rolling oak savannas, Scuppernong trails, and mountain biking close to home.",
     "story": [
-      "Visited in 2020 and 2025 — exploring the rolling glacial topography, pine plantations, and Ice Age Trail loops of the Southern Kettle Moraine."
+      "Visited in 2020 and 2025 \u2014 exploring the rolling glacial topography, pine plantations, and Ice Age Trail loops of the Southern Kettle Moraine."
     ],
     "highlights": [
       "Ice Age Trail winding across glacial moraines and kettles",
@@ -346,31 +535,44 @@
       "Easy outdoor escape from Milwaukee"
     ],
     "favoriteSpots": [
-      { "name": "Scuppernong Trails", "type": "Hike", "note": "Rolling glacial ridge loops through pine and oak woods." }
+      {
+        "name": "Scuppernong Trails",
+        "type": "Hike",
+        "note": "Rolling glacial ridge loops through pine and oak woods."
+      }
     ],
-    "tags": ["State Park", "Ice Age Trail", "Hiking", "Biking"],
+    "tags": [
+      "State Park",
+      "Ice Age Trail",
+      "Hiking",
+      "Biking"
+    ],
     "photos": [
       {
         "src": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=80",
-        "caption": "Kettle Moraine Southern Unit — add your own photos anytime",
+        "caption": "Kettle Moraine Southern Unit \u2014 add your own photos anytime",
         "date": "2025"
       }
     ],
-    "movies": []
+    "movies": [],
+    "visited": true
   },
   {
     "id": "wisp-kettle-moraine-north",
-    "name": "Kettle Moraine State Forest — Northern Unit",
+    "name": "Kettle Moraine State Forest \u2014 Northern Unit",
     "region": "Southeast Wisconsin",
     "year": 2016,
     "dates": "2016",
     "duration": "Day trip",
     "travelStyle": "Glacial Geology & Lakes",
-    "coordinates": { "lat": 43.635, "lng": -88.165 },
+    "coordinates": {
+      "lat": 43.635,
+      "lng": -88.165
+    },
     "coverImage": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=80",
-    "summary": "World-famous glacial landforms — Parnell Tower, Mauthe Lake, and Dundee Mountain along the Ice Age Trail.",
+    "summary": "World-famous glacial landforms \u2014 Parnell Tower, Mauthe Lake, and Dundee Mountain along the Ice Age Trail.",
     "story": [
-      "Explored the Northern Unit of the Kettle Moraine State Forest — home to textbook glacial kames, eskers, and wooded kettle lakes."
+      "Explored the Northern Unit of the Kettle Moraine State Forest \u2014 home to textbook glacial kames, eskers, and wooded kettle lakes."
     ],
     "highlights": [
       "Parnell Observation Tower views over the glacial hills",
@@ -378,50 +580,76 @@
       "Classic Ice Age National Scientific Reserve"
     ],
     "favoriteSpots": [
-      { "name": "Parnell Tower", "type": "Overlook", "note": "60-foot wooden tower perched on the highest point in the forest." }
+      {
+        "name": "Parnell Tower",
+        "type": "Overlook",
+        "note": "60-foot wooden tower perched on the highest point in the forest."
+      }
     ],
-    "tags": ["State Park", "Ice Age Trail", "Nature"],
+    "tags": [
+      "State Park",
+      "Ice Age Trail",
+      "Nature"
+    ],
     "photos": [
       {
         "src": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=80",
-        "caption": "Kettle Moraine Northern Unit — add your own photos anytime",
+        "caption": "Kettle Moraine Northern Unit \u2014 add your own photos anytime",
         "date": "2016"
       }
     ],
-    "movies": []
+    "movies": [],
+    "visited": true
   },
   {
     "id": "wisp-pike-lake",
-    "name": "Pike Lake Unit — Kettle Moraine",
+    "name": "Pike Lake Unit \u2014 Kettle Moraine",
     "region": "Southeast Wisconsin",
     "year": 2018,
-    "yearsVisited": [2018, 2017, 2016, 2015],
-    "dates": "2015 – 2018 (4 years)",
+    "yearsVisited": [
+      2018,
+      2017,
+      2016,
+      2015
+    ],
+    "dates": "2015 \u2013 2018 (4 years)",
     "duration": "4 visits",
     "travelStyle": "Glacial Lake & Observation Tower",
-    "coordinates": { "lat": 43.3097, "lng": -88.3347 },
+    "coordinates": {
+      "lat": 43.3097,
+      "lng": -88.3347
+    },
     "coverImage": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1200&q=80",
-    "summary": "Spring-fed kettle lake and Powder Hill — one of the highest points in southeastern Wisconsin.",
+    "summary": "Spring-fed kettle lake and Powder Hill \u2014 one of the highest points in southeastern Wisconsin.",
     "story": [
-      "Visited across four consecutive years (2015–2018) for walks up Powder Hill observation tower and lakeside time on Pike Lake."
+      "Visited across four consecutive years (2015\u20132018) for walks up Powder Hill observation tower and lakeside time on Pike Lake."
     ],
     "highlights": [
       "Powder Hill 60-foot observation tower",
-      "Visited four consecutive years (2015–2018)",
+      "Visited four consecutive years (2015\u20132018)",
       "Spring-fed swimming beach and Ice Age Trail segment"
     ],
     "favoriteSpots": [
-      { "name": "Powder Hill Tower", "type": "Overlook", "note": "Views stretching all the way to Holy Hill." }
+      {
+        "name": "Powder Hill Tower",
+        "type": "Overlook",
+        "note": "Views stretching all the way to Holy Hill."
+      }
     ],
-    "tags": ["State Park", "Lakes", "Ice Age Trail"],
+    "tags": [
+      "State Park",
+      "Lakes",
+      "Ice Age Trail"
+    ],
     "photos": [
       {
         "src": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1200&q=80",
-        "caption": "Pike Lake Unit — add your own photos anytime",
+        "caption": "Pike Lake Unit \u2014 add your own photos anytime",
         "date": "2018"
       }
     ],
-    "movies": []
+    "movies": [],
+    "visited": true
   },
   {
     "id": "wisp-perrot",
@@ -431,11 +659,14 @@
     "dates": "2019",
     "duration": "Day trip",
     "travelStyle": "Mississippi River Bluffs",
-    "coordinates": { "lat": 44.0119, "lng": -91.4714 },
+    "coordinates": {
+      "lat": 44.0119,
+      "lng": -91.4714
+    },
     "coverImage": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1200&q=80",
     "summary": "Towering Brady's Bluff overlooking Trempealeau Mountain and the wide Mississippi River valley.",
     "story": [
-      "Visited Perrot State Park near Trempealeau in 2019 — taking in dramatic Driftless river bluffs where the Trempealeau and Mississippi Rivers converge."
+      "Visited Perrot State Park near Trempealeau in 2019 \u2014 taking in dramatic Driftless river bluffs where the Trempealeau and Mississippi Rivers converge."
     ],
     "highlights": [
       "Brady's Bluff overlook 520 feet above the Mississippi",
@@ -443,50 +674,75 @@
       "Access to the Great River State Trail"
     ],
     "favoriteSpots": [
-      { "name": "Brady's Bluff Trail", "type": "Hike", "note": "Steep climb rewarded with one of Wisconsin's best river panoramas." }
+      {
+        "name": "Brady's Bluff Trail",
+        "type": "Hike",
+        "note": "Steep climb rewarded with one of Wisconsin's best river panoramas."
+      }
     ],
-    "tags": ["State Park", "Driftless", "Bluffs", "River"],
+    "tags": [
+      "State Park",
+      "Driftless",
+      "Bluffs",
+      "River"
+    ],
     "photos": [
       {
         "src": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1200&q=80",
-        "caption": "Perrot State Park — add your own photos anytime",
+        "caption": "Perrot State Park \u2014 add your own photos anytime",
         "date": "2019"
       }
     ],
-    "movies": []
+    "movies": [],
+    "visited": true
   },
   {
     "id": "wisp-aztalan",
     "name": "Aztalan State Park",
     "region": "Southeast Wisconsin",
     "year": 2026,
-    "yearsVisited": [2026, 2017],
+    "yearsVisited": [
+      2026,
+      2017
+    ],
     "dates": "2017 & 2026",
     "duration": "2 visits",
     "travelStyle": "Ancient Heritage & River",
-    "coordinates": { "lat": 43.0669, "lng": -88.8617 },
+    "coordinates": {
+      "lat": 43.0669,
+      "lng": -88.8617
+    },
     "coverImage": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=80",
     "summary": "National Historic Landmark preserving an ancient Mississippian platform-mound village along the Crawfish River.",
     "story": [
-      "Visited in 2017 and 2026 — walking among the reconstructed stockade walls and flat-topped platform mounds of Wisconsin's most significant archaeological site."
+      "Visited in 2017 and 2026 \u2014 walking among the reconstructed stockade walls and flat-topped platform mounds of Wisconsin's most significant archaeological site."
     ],
     "highlights": [
-      "Ancient Mississippian platform mounds (c. AD 1000–1300)",
+      "Ancient Mississippian platform mounds (c. AD 1000\u20131300)",
       "Peaceful Crawfish River shoreline and prairie trails",
       "National Historic Landmark between Milwaukee and Madison"
     ],
     "favoriteSpots": [
-      { "name": "Platform Mounds Overlook", "type": "History", "note": "Views across the ancient stockaded village site." }
+      {
+        "name": "Platform Mounds Overlook",
+        "type": "History",
+        "note": "Views across the ancient stockaded village site."
+      }
     ],
-    "tags": ["State Park", "History", "Nature"],
+    "tags": [
+      "State Park",
+      "History",
+      "Nature"
+    ],
     "photos": [
       {
         "src": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=80",
-        "caption": "Aztalan State Park — add your own photos anytime",
+        "caption": "Aztalan State Park \u2014 add your own photos anytime",
         "date": "2026"
       }
     ],
-    "movies": []
+    "movies": [],
+    "visited": true
   },
   {
     "id": "wisp-mill-bluff",
@@ -496,11 +752,14 @@
     "dates": "2024",
     "duration": "Stopover",
     "travelStyle": "Glacial Sea Stacks",
-    "coordinates": { "lat": 43.9633, "lng": -90.3039 },
+    "coordinates": {
+      "lat": 43.9633,
+      "lng": -90.3039
+    },
     "coverImage": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1200&q=80",
     "summary": "Dramatic flat-topped sandstone mesas that once stood as islands in ancient Glacial Lake Wisconsin.",
     "story": [
-      "Stopped at Mill Bluff State Park in 2024 — a striking unit of the Ice Age National Scientific Reserve where sandstone buttes rise straight out of the flat central sands."
+      "Stopped at Mill Bluff State Park in 2024 \u2014 a striking unit of the Ice Age National Scientific Reserve where sandstone buttes rise straight out of the flat central sands."
     ],
     "highlights": [
       "200+ stone steps climbing straight up Mill Bluff",
@@ -508,49 +767,1288 @@
       "Ice Age National Scientific Reserve unit"
     ],
     "favoriteSpots": [
-      { "name": "Mill Bluff Summit", "type": "Overlook", "note": "360-degree view of surrounding sandstone buttes." }
+      {
+        "name": "Mill Bluff Summit",
+        "type": "Overlook",
+        "note": "360-degree view of surrounding sandstone buttes."
+      }
     ],
-    "tags": ["State Park", "Bluffs", "Ice Age Trail"],
+    "tags": [
+      "State Park",
+      "Bluffs",
+      "Ice Age Trail"
+    ],
     "photos": [
       {
         "src": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1200&q=80",
-        "caption": "Mill Bluff State Park — add your own photos anytime",
+        "caption": "Mill Bluff State Park \u2014 add your own photos anytime",
         "date": "2024"
       }
     ],
-    "movies": []
+    "movies": [],
+    "visited": true
   },
   {
     "id": "wisp-heritage-hill",
     "name": "Heritage Hill State Historical Park",
     "region": "Northeast Wisconsin",
     "year": 2026,
-    "yearsVisited": [2026, 2025, 2024, 2021, 2019, 2018, 2016, 2014],
-    "dates": "2014 – 2026 (8 years)",
+    "yearsVisited": [
+      2026,
+      2025,
+      2024,
+      2021,
+      2019,
+      2018,
+      2016,
+      2014
+    ],
+    "dates": "2014 \u2013 2026 (8 years)",
     "duration": "Frequent visits",
     "travelStyle": "Living History & Fox River",
-    "coordinates": { "lat": 44.4778, "lng": -88.0369 },
+    "coordinates": {
+      "lat": 44.4778,
+      "lng": -88.0369
+    },
     "coverImage": "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=1200&q=80",
     "summary": "56-acre living history state park overlooking the Fox River in Green Bay with 26 historic Wisconsin buildings.",
     "story": [
-      "Visited across eight years along the Fox River in Green Bay — stepping back through Wisconsin's fur-trade, frontier, and small-town heritage."
+      "Visited across eight years along the Fox River in Green Bay \u2014 stepping back through Wisconsin's fur-trade, frontier, and small-town heritage."
     ],
     "highlights": [
       "26 historic buildings spanning 1672 to 1905",
       "Scenic hillside overlooking the Fox River in Green Bay",
-      "Visited across 8 years (2014–2026)"
+      "Visited across 8 years (2014\u20132026)"
     ],
     "favoriteSpots": [
-      { "name": "Fort Howard Grounds", "type": "History", "note": "Historic frontier buildings overlooking the river." }
+      {
+        "name": "Fort Howard Grounds",
+        "type": "History",
+        "note": "Historic frontier buildings overlooking the river."
+      }
     ],
-    "tags": ["State Park", "History", "River"],
+    "tags": [
+      "State Park",
+      "History",
+      "River"
+    ],
     "photos": [
       {
         "src": "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=1200&q=80",
-        "caption": "Heritage Hill State Historical Park — add your own photos anytime",
+        "caption": "Heritage Hill State Historical Park \u2014 add your own photos anytime",
         "date": "2026"
       }
     ],
+    "movies": [],
+    "visited": true
+  },
+  {
+    "id": "wisp-amnicon-falls",
+    "name": "Amnicon Falls State Park",
+    "region": "Northwest Wisconsin",
+    "year": null,
+    "visited": false,
+    "dates": "Not yet visited",
+    "duration": "Not Visited",
+    "travelStyle": "Future Adventure",
+    "coordinates": {
+      "lat": 46.6094,
+      "lng": -91.8919
+    },
+    "coverImage": "",
+    "summary": "Series of dramatic dark-water waterfalls and rapids cascading over the Douglas Fault beneath a covered footbridge.",
+    "story": [
+      "Series of dramatic dark-water waterfalls and rapids cascading over the Douglas Fault beneath a covered footbridge.",
+      "Marked in red on the Wisconsin State Parks map \u2014 flip visited to true in data/wisconsin-parks.json once you visit!"
+    ],
+    "highlights": [
+      "Located in Northwest Wisconsin",
+      "Part of the Wisconsin State Park System checklist"
+    ],
+    "favoriteSpots": [],
+    "tags": [
+      "State Park",
+      "Not Visited"
+    ],
+    "photos": [],
+    "movies": []
+  },
+  {
+    "id": "wisp-belmont-mound",
+    "name": "Belmont Mound State Park",
+    "region": "Driftless Area",
+    "year": null,
+    "visited": false,
+    "dates": "Not yet visited",
+    "duration": "Not Visited",
+    "travelStyle": "Future Adventure",
+    "coordinates": {
+      "lat": 42.7658,
+      "lng": -90.3339
+    },
+    "coverImage": "",
+    "summary": "Wooded Driftless mound rising 400 feet above the surrounding prairie near Wisconsin's first territorial capitol.",
+    "story": [
+      "Wooded Driftless mound rising 400 feet above the surrounding prairie near Wisconsin's first territorial capitol.",
+      "Marked in red on the Wisconsin State Parks map \u2014 flip visited to true in data/wisconsin-parks.json once you visit!"
+    ],
+    "highlights": [
+      "Located in Driftless Area",
+      "Part of the Wisconsin State Park System checklist"
+    ],
+    "favoriteSpots": [],
+    "tags": [
+      "State Park",
+      "Not Visited"
+    ],
+    "photos": [],
+    "movies": []
+  },
+  {
+    "id": "wisp-big-bay",
+    "name": "Big Bay State Park",
+    "region": "Lake Superior / Apostle Islands",
+    "year": null,
+    "visited": false,
+    "dates": "Not yet visited",
+    "duration": "Not Visited",
+    "travelStyle": "Future Adventure",
+    "coordinates": {
+      "lat": 46.8058,
+      "lng": -90.6694
+    },
+    "coverImage": "",
+    "summary": "Sandstone sea caves, barrier beach lagoon, and scenic boardwalks on Madeline Island in Lake Superior.",
+    "story": [
+      "Sandstone sea caves, barrier beach lagoon, and scenic boardwalks on Madeline Island in Lake Superior.",
+      "Marked in red on the Wisconsin State Parks map \u2014 flip visited to true in data/wisconsin-parks.json once you visit!"
+    ],
+    "highlights": [
+      "Located in Lake Superior / Apostle Islands",
+      "Part of the Wisconsin State Park System checklist"
+    ],
+    "favoriteSpots": [],
+    "tags": [
+      "State Park",
+      "Not Visited"
+    ],
+    "photos": [],
+    "movies": []
+  },
+  {
+    "id": "wisp-big-foot-beach",
+    "name": "Big Foot Beach State Park",
+    "region": "Southeast Wisconsin",
+    "year": null,
+    "visited": false,
+    "dates": "Not yet visited",
+    "duration": "Not Visited",
+    "travelStyle": "Future Adventure",
+    "coordinates": {
+      "lat": 42.5675,
+      "lng": -88.4239
+    },
+    "coverImage": "",
+    "summary": "Sandy swimming beach, wooded picnic areas, and trails along the eastern shore of Geneva Lake.",
+    "story": [
+      "Sandy swimming beach, wooded picnic areas, and trails along the eastern shore of Geneva Lake.",
+      "Marked in red on the Wisconsin State Parks map \u2014 flip visited to true in data/wisconsin-parks.json once you visit!"
+    ],
+    "highlights": [
+      "Located in Southeast Wisconsin",
+      "Part of the Wisconsin State Park System checklist"
+    ],
+    "favoriteSpots": [],
+    "tags": [
+      "State Park",
+      "Not Visited"
+    ],
+    "photos": [],
+    "movies": []
+  },
+  {
+    "id": "wisp-blue-mound",
+    "name": "Blue Mound State Park",
+    "region": "Driftless Area",
+    "year": null,
+    "visited": false,
+    "dates": "Not yet visited",
+    "duration": "Not Visited",
+    "travelStyle": "Future Adventure",
+    "coordinates": {
+      "lat": 43.0256,
+      "lng": -89.8406
+    },
+    "coverImage": "",
+    "summary": "Highest point in southern Wisconsin with twin 40-foot observation towers and 360-degree Driftless vistas.",
+    "story": [
+      "Highest point in southern Wisconsin with twin 40-foot observation towers and 360-degree Driftless vistas.",
+      "Marked in red on the Wisconsin State Parks map \u2014 flip visited to true in data/wisconsin-parks.json once you visit!"
+    ],
+    "highlights": [
+      "Located in Driftless Area",
+      "Part of the Wisconsin State Park System checklist"
+    ],
+    "favoriteSpots": [],
+    "tags": [
+      "State Park",
+      "Not Visited"
+    ],
+    "photos": [],
+    "movies": []
+  },
+  {
+    "id": "wisp-buckhorn",
+    "name": "Buckhorn State Park",
+    "region": "Central Wisconsin",
+    "year": null,
+    "visited": false,
+    "dates": "Not yet visited",
+    "duration": "Not Visited",
+    "travelStyle": "Future Adventure",
+    "coordinates": {
+      "lat": 43.9383,
+      "lng": -90.0025
+    },
+    "coverImage": "",
+    "summary": "Peninsula jutting into the Castle Rock Flowage with quiet paddling sloughs, sandy beaches, and wildlife marshes.",
+    "story": [
+      "Peninsula jutting into the Castle Rock Flowage with quiet paddling sloughs, sandy beaches, and wildlife marshes.",
+      "Marked in red on the Wisconsin State Parks map \u2014 flip visited to true in data/wisconsin-parks.json once you visit!"
+    ],
+    "highlights": [
+      "Located in Central Wisconsin",
+      "Part of the Wisconsin State Park System checklist"
+    ],
+    "favoriteSpots": [],
+    "tags": [
+      "State Park",
+      "Not Visited"
+    ],
+    "photos": [],
+    "movies": []
+  },
+  {
+    "id": "wisp-campbellsport-drumlins",
+    "name": "Campbellsport Drumlins State Park",
+    "region": "Southeast Wisconsin",
+    "year": null,
+    "visited": false,
+    "dates": "Not yet visited",
+    "duration": "Not Visited",
+    "travelStyle": "Future Adventure",
+    "coordinates": {
+      "lat": 43.5992,
+      "lng": -88.2844
+    },
+    "coverImage": "",
+    "summary": "Ice Age National Scientific Reserve unit showcasing textbook glacial drumlins in Fond du Lac County.",
+    "story": [
+      "Ice Age National Scientific Reserve unit showcasing textbook glacial drumlins in Fond du Lac County.",
+      "Marked in red on the Wisconsin State Parks map \u2014 flip visited to true in data/wisconsin-parks.json once you visit!"
+    ],
+    "highlights": [
+      "Located in Southeast Wisconsin",
+      "Part of the Wisconsin State Park System checklist"
+    ],
+    "favoriteSpots": [],
+    "tags": [
+      "State Park",
+      "Not Visited"
+    ],
+    "photos": [],
+    "movies": []
+  },
+  {
+    "id": "wisp-copper-culture",
+    "name": "Copper Culture State Park",
+    "region": "Northeast Wisconsin",
+    "year": null,
+    "visited": false,
+    "dates": "Not yet visited",
+    "duration": "Not Visited",
+    "travelStyle": "Future Adventure",
+    "coordinates": {
+      "lat": 44.8886,
+      "lng": -87.8936
+    },
+    "coverImage": "",
+    "summary": "Ancient Native American burial and copper-working site along the Oconto River dating back over 5,000 years.",
+    "story": [
+      "Ancient Native American burial and copper-working site along the Oconto River dating back over 5,000 years.",
+      "Marked in red on the Wisconsin State Parks map \u2014 flip visited to true in data/wisconsin-parks.json once you visit!"
+    ],
+    "highlights": [
+      "Located in Northeast Wisconsin",
+      "Part of the Wisconsin State Park System checklist"
+    ],
+    "favoriteSpots": [],
+    "tags": [
+      "State Park",
+      "Not Visited"
+    ],
+    "photos": [],
+    "movies": []
+  },
+  {
+    "id": "wisp-copper-falls",
+    "name": "Copper Falls State Park",
+    "region": "Lake Superior / Northwoods",
+    "year": null,
+    "visited": false,
+    "dates": "Not yet visited",
+    "duration": "Not Visited",
+    "travelStyle": "Future Adventure",
+    "coordinates": {
+      "lat": 46.3736,
+      "lng": -90.6406
+    },
+    "coverImage": "",
+    "summary": "Ancient lava flows, deep red-rock gorges, and thundering waterfalls along the Bad River and Tyler Forks.",
+    "story": [
+      "Ancient lava flows, deep red-rock gorges, and thundering waterfalls along the Bad River and Tyler Forks.",
+      "Marked in red on the Wisconsin State Parks map \u2014 flip visited to true in data/wisconsin-parks.json once you visit!"
+    ],
+    "highlights": [
+      "Located in Lake Superior / Northwoods",
+      "Part of the Wisconsin State Park System checklist"
+    ],
+    "favoriteSpots": [],
+    "tags": [
+      "State Park",
+      "Not Visited"
+    ],
+    "photos": [],
+    "movies": []
+  },
+  {
+    "id": "wisp-council-grounds",
+    "name": "Council Grounds State Park",
+    "region": "Northwoods",
+    "year": null,
+    "visited": false,
+    "dates": "Not yet visited",
+    "duration": "Not Visited",
+    "travelStyle": "Future Adventure",
+    "coordinates": {
+      "lat": 45.1886,
+      "lng": -89.7406
+    },
+    "coverImage": "",
+    "summary": "Old-growth white pine groves and quiet shoreline along the Wisconsin River just west of Merrill.",
+    "story": [
+      "Old-growth white pine groves and quiet shoreline along the Wisconsin River just west of Merrill.",
+      "Marked in red on the Wisconsin State Parks map \u2014 flip visited to true in data/wisconsin-parks.json once you visit!"
+    ],
+    "highlights": [
+      "Located in Northwoods",
+      "Part of the Wisconsin State Park System checklist"
+    ],
+    "favoriteSpots": [],
+    "tags": [
+      "State Park",
+      "Not Visited"
+    ],
+    "photos": [],
+    "movies": []
+  },
+  {
+    "id": "wisp-cross-plains",
+    "name": "Cross Plains State Park",
+    "region": "South Central Wisconsin",
+    "year": null,
+    "visited": false,
+    "dates": "Not yet visited",
+    "duration": "Not Visited",
+    "travelStyle": "Future Adventure",
+    "coordinates": {
+      "lat": 43.1094,
+      "lng": -89.6228
+    },
+    "coverImage": "",
+    "summary": "Glacial meltwater gorge and restored oak savanna along the Ice Age Trail just west of Madison.",
+    "story": [
+      "Glacial meltwater gorge and restored oak savanna along the Ice Age Trail just west of Madison.",
+      "Marked in red on the Wisconsin State Parks map \u2014 flip visited to true in data/wisconsin-parks.json once you visit!"
+    ],
+    "highlights": [
+      "Located in South Central Wisconsin",
+      "Part of the Wisconsin State Park System checklist"
+    ],
+    "favoriteSpots": [],
+    "tags": [
+      "State Park",
+      "Not Visited"
+    ],
+    "photos": [],
+    "movies": []
+  },
+  {
+    "id": "wisp-governor-dodge",
+    "name": "Governor Dodge State Park",
+    "region": "Driftless Area",
+    "year": null,
+    "visited": false,
+    "dates": "Not yet visited",
+    "duration": "Not Visited",
+    "travelStyle": "Future Adventure",
+    "coordinates": {
+      "lat": 43.0169,
+      "lng": -90.1119
+    },
+    "coverImage": "",
+    "summary": "One of Wisconsin's largest state parks \u2014 steep Driftless hills, sandstone bluffs, Stephens Falls, and two lakes.",
+    "story": [
+      "One of Wisconsin's largest state parks \u2014 steep Driftless hills, sandstone bluffs, Stephens Falls, and two lakes.",
+      "Marked in red on the Wisconsin State Parks map \u2014 flip visited to true in data/wisconsin-parks.json once you visit!"
+    ],
+    "highlights": [
+      "Located in Driftless Area",
+      "Part of the Wisconsin State Park System checklist"
+    ],
+    "favoriteSpots": [],
+    "tags": [
+      "State Park",
+      "Not Visited"
+    ],
+    "photos": [],
+    "movies": []
+  },
+  {
+    "id": "wisp-governor-nelson",
+    "name": "Governor Nelson State Park",
+    "region": "South Central Wisconsin",
+    "year": null,
+    "visited": false,
+    "dates": "Not yet visited",
+    "duration": "Not Visited",
+    "travelStyle": "Future Adventure",
+    "coordinates": {
+      "lat": 43.1394,
+      "lng": -89.4358
+    },
+    "coverImage": "",
+    "summary": "North shore of Lake Mendota featuring restored prairies, effigy mounds, and panoramic views of the Madison capitol.",
+    "story": [
+      "North shore of Lake Mendota featuring restored prairies, effigy mounds, and panoramic views of the Madison capitol.",
+      "Marked in red on the Wisconsin State Parks map \u2014 flip visited to true in data/wisconsin-parks.json once you visit!"
+    ],
+    "highlights": [
+      "Located in South Central Wisconsin",
+      "Part of the Wisconsin State Park System checklist"
+    ],
+    "favoriteSpots": [],
+    "tags": [
+      "State Park",
+      "Not Visited"
+    ],
+    "photos": [],
+    "movies": []
+  },
+  {
+    "id": "wisp-governor-thompson",
+    "name": "Governor Thompson State Park",
+    "region": "Northeast Wisconsin",
+    "year": null,
+    "visited": false,
+    "dates": "Not yet visited",
+    "duration": "Not Visited",
+    "travelStyle": "Future Adventure",
+    "coordinates": {
+      "lat": 45.2808,
+      "lng": -88.2108
+    },
+    "coverImage": "",
+    "summary": "2,800 acres of quiet Northwoods forest, granite outcrops, and six miles of Caldron Falls Flowage shoreline.",
+    "story": [
+      "2,800 acres of quiet Northwoods forest, granite outcrops, and six miles of Caldron Falls Flowage shoreline.",
+      "Marked in red on the Wisconsin State Parks map \u2014 flip visited to true in data/wisconsin-parks.json once you visit!"
+    ],
+    "highlights": [
+      "Located in Northeast Wisconsin",
+      "Part of the Wisconsin State Park System checklist"
+    ],
+    "favoriteSpots": [],
+    "tags": [
+      "State Park",
+      "Not Visited"
+    ],
+    "photos": [],
+    "movies": []
+  },
+  {
+    "id": "wisp-grand-traverse-island",
+    "name": "Grand Traverse Island State Park",
+    "region": "Door County",
+    "year": null,
+    "visited": false,
+    "dates": "Not yet visited",
+    "duration": "Not Visited",
+    "travelStyle": "Future Adventure",
+    "coordinates": {
+      "lat": 45.285,
+      "lng": -86.955
+    },
+    "coverImage": "",
+    "summary": "Remote, undeveloped Lake Michigan island chain off the tip of Door County preserving pristine coastal habitat.",
+    "story": [
+      "Remote, undeveloped Lake Michigan island chain off the tip of Door County preserving pristine coastal habitat.",
+      "Marked in red on the Wisconsin State Parks map \u2014 flip visited to true in data/wisconsin-parks.json once you visit!"
+    ],
+    "highlights": [
+      "Located in Door County",
+      "Part of the Wisconsin State Park System checklist"
+    ],
+    "favoriteSpots": [],
+    "tags": [
+      "State Park",
+      "Not Visited"
+    ],
+    "photos": [],
+    "movies": []
+  },
+  {
+    "id": "wisp-harrington-beach",
+    "name": "Harrington Beach State Park",
+    "region": "Lake Michigan Shore",
+    "year": null,
+    "visited": false,
+    "dates": "Not yet visited",
+    "duration": "Not Visited",
+    "travelStyle": "Future Adventure",
+    "coordinates": {
+      "lat": 43.4956,
+      "lng": -87.8017
+    },
+    "coverImage": "",
+    "summary": "Over a mile of Lake Michigan beach, Puckett's Pond, and a scenic spring-fed limestone quarry lake.",
+    "story": [
+      "Over a mile of Lake Michigan beach, Puckett's Pond, and a scenic spring-fed limestone quarry lake.",
+      "Marked in red on the Wisconsin State Parks map \u2014 flip visited to true in data/wisconsin-parks.json once you visit!"
+    ],
+    "highlights": [
+      "Located in Lake Michigan Shore",
+      "Part of the Wisconsin State Park System checklist"
+    ],
+    "favoriteSpots": [],
+    "tags": [
+      "State Park",
+      "Not Visited"
+    ],
+    "photos": [],
+    "movies": []
+  },
+  {
+    "id": "wisp-hartman-creek",
+    "name": "Hartman Creek State Park",
+    "region": "Central Wisconsin",
+    "year": null,
+    "visited": false,
+    "dates": "Not yet visited",
+    "duration": "Not Visited",
+    "travelStyle": "Future Adventure",
+    "coordinates": {
+      "lat": 44.3269,
+      "lng": -89.2167
+    },
+    "coverImage": "",
+    "summary": "Crystal-clear spring-fed lakes, quiet pine woods, and an Ice Age Trail segment in the Waupaca Chain O' Lakes area.",
+    "story": [
+      "Crystal-clear spring-fed lakes, quiet pine woods, and an Ice Age Trail segment in the Waupaca Chain O' Lakes area.",
+      "Marked in red on the Wisconsin State Parks map \u2014 flip visited to true in data/wisconsin-parks.json once you visit!"
+    ],
+    "highlights": [
+      "Located in Central Wisconsin",
+      "Part of the Wisconsin State Park System checklist"
+    ],
+    "favoriteSpots": [],
+    "tags": [
+      "State Park",
+      "Not Visited"
+    ],
+    "photos": [],
+    "movies": []
+  },
+  {
+    "id": "wisp-kinnickinnic",
+    "name": "Kinnickinnic State Park",
+    "region": "Northwest Wisconsin",
+    "year": null,
+    "visited": false,
+    "dates": "Not yet visited",
+    "duration": "Not Visited",
+    "travelStyle": "Future Adventure",
+    "coordinates": {
+      "lat": 44.8286,
+      "lng": -92.7689
+    },
+    "coverImage": "",
+    "summary": "Large sandy delta where the cold-water Kinnickinnic River meets the St. Croix National Scenic Riverway.",
+    "story": [
+      "Large sandy delta where the cold-water Kinnickinnic River meets the St. Croix National Scenic Riverway.",
+      "Marked in red on the Wisconsin State Parks map \u2014 flip visited to true in data/wisconsin-parks.json once you visit!"
+    ],
+    "highlights": [
+      "Located in Northwest Wisconsin",
+      "Part of the Wisconsin State Park System checklist"
+    ],
+    "favoriteSpots": [],
+    "tags": [
+      "State Park",
+      "Not Visited"
+    ],
+    "photos": [],
+    "movies": []
+  },
+  {
+    "id": "wisp-lake-kegonsa",
+    "name": "Lake Kegonsa State Park",
+    "region": "South Central Wisconsin",
+    "year": null,
+    "visited": false,
+    "dates": "Not yet visited",
+    "duration": "Not Visited",
+    "travelStyle": "Future Adventure",
+    "coordinates": {
+      "lat": 42.9636,
+      "lng": -89.2289
+    },
+    "coverImage": "",
+    "summary": "Glacial lake shoreline, white oak woodlands, and restored prairie trails just south of Madison.",
+    "story": [
+      "Glacial lake shoreline, white oak woodlands, and restored prairie trails just south of Madison.",
+      "Marked in red on the Wisconsin State Parks map \u2014 flip visited to true in data/wisconsin-parks.json once you visit!"
+    ],
+    "highlights": [
+      "Located in South Central Wisconsin",
+      "Part of the Wisconsin State Park System checklist"
+    ],
+    "favoriteSpots": [],
+    "tags": [
+      "State Park",
+      "Not Visited"
+    ],
+    "photos": [],
+    "movies": []
+  },
+  {
+    "id": "wisp-lake-wissota",
+    "name": "Lake Wissota State Park",
+    "region": "Northwest Wisconsin",
+    "year": null,
+    "visited": false,
+    "dates": "Not yet visited",
+    "duration": "Not Visited",
+    "travelStyle": "Future Adventure",
+    "coordinates": {
+      "lat": 44.9717,
+      "lng": -91.3094
+    },
+    "coverImage": "",
+    "summary": "6,300-acre man-made lake surrounded by oak forest, prairie, and marshes northeast of Chippewa Falls.",
+    "story": [
+      "6,300-acre man-made lake surrounded by oak forest, prairie, and marshes northeast of Chippewa Falls.",
+      "Marked in red on the Wisconsin State Parks map \u2014 flip visited to true in data/wisconsin-parks.json once you visit!"
+    ],
+    "highlights": [
+      "Located in Northwest Wisconsin",
+      "Part of the Wisconsin State Park System checklist"
+    ],
+    "favoriteSpots": [],
+    "tags": [
+      "State Park",
+      "Not Visited"
+    ],
+    "photos": [],
+    "movies": []
+  },
+  {
+    "id": "wisp-lizard-mound",
+    "name": "Lizard Mound State Park",
+    "region": "Southeast Wisconsin",
+    "year": null,
+    "visited": false,
+    "dates": "Not yet visited",
+    "duration": "Not Visited",
+    "travelStyle": "Future Adventure",
+    "coordinates": {
+      "lat": 43.4694,
+      "lng": -88.1336
+    },
+    "coverImage": "",
+    "summary": "Well-preserved group of 28 ancient bird, panther, and lizard effigy mounds in Washington County.",
+    "story": [
+      "Well-preserved group of 28 ancient bird, panther, and lizard effigy mounds in Washington County.",
+      "Marked in red on the Wisconsin State Parks map \u2014 flip visited to true in data/wisconsin-parks.json once you visit!"
+    ],
+    "highlights": [
+      "Located in Southeast Wisconsin",
+      "Part of the Wisconsin State Park System checklist"
+    ],
+    "favoriteSpots": [],
+    "tags": [
+      "State Park",
+      "Not Visited"
+    ],
+    "photos": [],
+    "movies": []
+  },
+  {
+    "id": "wisp-menominee-river",
+    "name": "Menominee River State Park and Recreation Area",
+    "region": "Northeast Wisconsin",
+    "year": null,
+    "visited": false,
+    "dates": "Not yet visited",
+    "duration": "Not Visited",
+    "travelStyle": "Future Adventure",
+    "coordinates": {
+      "lat": 45.6542,
+      "lng": -87.8264
+    },
+    "coverImage": "",
+    "summary": "Wild whitewater piers gorge, granite bluffs, and 17 miles of undeveloped Menominee River shoreline.",
+    "story": [
+      "Wild whitewater piers gorge, granite bluffs, and 17 miles of undeveloped Menominee River shoreline.",
+      "Marked in red on the Wisconsin State Parks map \u2014 flip visited to true in data/wisconsin-parks.json once you visit!"
+    ],
+    "highlights": [
+      "Located in Northeast Wisconsin",
+      "Part of the Wisconsin State Park System checklist"
+    ],
+    "favoriteSpots": [],
+    "tags": [
+      "State Park",
+      "Not Visited"
+    ],
+    "photos": [],
+    "movies": []
+  },
+  {
+    "id": "wisp-merrick",
+    "name": "Merrick State Park",
+    "region": "Driftless Area / Mississippi",
+    "year": null,
+    "visited": false,
+    "dates": "Not yet visited",
+    "duration": "Not Visited",
+    "travelStyle": "Future Adventure",
+    "coordinates": {
+      "lat": 44.1656,
+      "lng": -91.7706
+    },
+    "coverImage": "",
+    "summary": "Quiet Mississippi River backwater sloughs, marshes, and wildlife viewing tucked beneath tall river bluffs.",
+    "story": [
+      "Quiet Mississippi River backwater sloughs, marshes, and wildlife viewing tucked beneath tall river bluffs.",
+      "Marked in red on the Wisconsin State Parks map \u2014 flip visited to true in data/wisconsin-parks.json once you visit!"
+    ],
+    "highlights": [
+      "Located in Driftless Area / Mississippi",
+      "Part of the Wisconsin State Park System checklist"
+    ],
+    "favoriteSpots": [],
+    "tags": [
+      "State Park",
+      "Not Visited"
+    ],
+    "photos": [],
+    "movies": []
+  },
+  {
+    "id": "wisp-natural-bridge",
+    "name": "Natural Bridge State Park",
+    "region": "South Central Wisconsin",
+    "year": null,
+    "visited": false,
+    "dates": "Not yet visited",
+    "duration": "Not Visited",
+    "travelStyle": "Future Adventure",
+    "coordinates": {
+      "lat": 43.3478,
+      "lng": -89.9336
+    },
+    "coverImage": "",
+    "summary": "Wisconsin's largest natural sandstone arch and a prehistoric rockshelter inhabited over 11,000 years ago.",
+    "story": [
+      "Wisconsin's largest natural sandstone arch and a prehistoric rockshelter inhabited over 11,000 years ago.",
+      "Marked in red on the Wisconsin State Parks map \u2014 flip visited to true in data/wisconsin-parks.json once you visit!"
+    ],
+    "highlights": [
+      "Located in South Central Wisconsin",
+      "Part of the Wisconsin State Park System checklist"
+    ],
+    "favoriteSpots": [],
+    "tags": [
+      "State Park",
+      "Not Visited"
+    ],
+    "photos": [],
+    "movies": []
+  },
+  {
+    "id": "wisp-nelson-dewey",
+    "name": "Nelson Dewey State Park",
+    "region": "Driftless Area / Mississippi",
+    "year": null,
+    "visited": false,
+    "dates": "Not yet visited",
+    "duration": "Not Visited",
+    "travelStyle": "Future Adventure",
+    "coordinates": {
+      "lat": 42.735,
+      "lng": -91.0033
+    },
+    "coverImage": "",
+    "summary": "500-foot Mississippi River bluffs, effigy mounds, and the historic estate of Wisconsin's first governor.",
+    "story": [
+      "500-foot Mississippi River bluffs, effigy mounds, and the historic estate of Wisconsin's first governor.",
+      "Marked in red on the Wisconsin State Parks map \u2014 flip visited to true in data/wisconsin-parks.json once you visit!"
+    ],
+    "highlights": [
+      "Located in Driftless Area / Mississippi",
+      "Part of the Wisconsin State Park System checklist"
+    ],
+    "favoriteSpots": [],
+    "tags": [
+      "State Park",
+      "Not Visited"
+    ],
+    "photos": [],
+    "movies": []
+  },
+  {
+    "id": "wisp-new-glarus-woods",
+    "name": "New Glarus Woods State Park",
+    "region": "South Central Wisconsin",
+    "year": null,
+    "visited": false,
+    "dates": "Not yet visited",
+    "duration": "Not Visited",
+    "travelStyle": "Future Adventure",
+    "coordinates": {
+      "lat": 42.785,
+      "lng": -89.6317
+    },
+    "coverImage": "",
+    "summary": "Quiet basswood and oak forest connected directly to the Sugar River State Trail in Green County.",
+    "story": [
+      "Quiet basswood and oak forest connected directly to the Sugar River State Trail in Green County.",
+      "Marked in red on the Wisconsin State Parks map \u2014 flip visited to true in data/wisconsin-parks.json once you visit!"
+    ],
+    "highlights": [
+      "Located in South Central Wisconsin",
+      "Part of the Wisconsin State Park System checklist"
+    ],
+    "favoriteSpots": [],
+    "tags": [
+      "State Park",
+      "Not Visited"
+    ],
+    "photos": [],
+    "movies": []
+  },
+  {
+    "id": "wisp-newport",
+    "name": "Newport State Park",
+    "region": "Door County",
+    "year": null,
+    "visited": false,
+    "dates": "Not yet visited",
+    "duration": "Not Visited",
+    "travelStyle": "Future Adventure",
+    "coordinates": {
+      "lat": 45.2369,
+      "lng": -86.9942
+    },
+    "coverImage": "",
+    "summary": "Wisconsin's only formally designated wilderness park and an International Dark Sky Park on Lake Michigan.",
+    "story": [
+      "Wisconsin's only formally designated wilderness park and an International Dark Sky Park on Lake Michigan.",
+      "Marked in red on the Wisconsin State Parks map \u2014 flip visited to true in data/wisconsin-parks.json once you visit!"
+    ],
+    "highlights": [
+      "Located in Door County",
+      "Part of the Wisconsin State Park System checklist"
+    ],
+    "favoriteSpots": [],
+    "tags": [
+      "State Park",
+      "Not Visited"
+    ],
+    "photos": [],
+    "movies": []
+  },
+  {
+    "id": "wisp-pattison",
+    "name": "Pattison State Park",
+    "region": "Lake Superior / Northwoods",
+    "year": null,
+    "visited": false,
+    "dates": "Not yet visited",
+    "duration": "Not Visited",
+    "travelStyle": "Future Adventure",
+    "coordinates": {
+      "lat": 46.5356,
+      "lng": -92.1219
+    },
+    "coverImage": "",
+    "summary": "Home to 165-foot Big Manitou Falls \u2014 Wisconsin's highest waterfall \u2014 plus Little Manitou Falls in a basalt gorge.",
+    "story": [
+      "Home to 165-foot Big Manitou Falls \u2014 Wisconsin's highest waterfall \u2014 plus Little Manitou Falls in a basalt gorge.",
+      "Marked in red on the Wisconsin State Parks map \u2014 flip visited to true in data/wisconsin-parks.json once you visit!"
+    ],
+    "highlights": [
+      "Located in Lake Superior / Northwoods",
+      "Part of the Wisconsin State Park System checklist"
+    ],
+    "favoriteSpots": [],
+    "tags": [
+      "State Park",
+      "Not Visited"
+    ],
+    "photos": [],
+    "movies": []
+  },
+  {
+    "id": "wisp-peninsula",
+    "name": "Peninsula State Park",
+    "region": "Door County",
+    "year": null,
+    "visited": false,
+    "dates": "Not yet visited",
+    "duration": "Not Visited",
+    "travelStyle": "Future Adventure",
+    "coordinates": {
+      "lat": 45.1489,
+      "lng": -87.2244
+    },
+    "coverImage": "",
+    "summary": "Door County's flagship park with 8 miles of Green Bay shoreline, Eagle Tower, Nicolet Beach, and Eagle Bluff Lighthouse.",
+    "story": [
+      "Door County's flagship park with 8 miles of Green Bay shoreline, Eagle Tower, Nicolet Beach, and Eagle Bluff Lighthouse.",
+      "Marked in red on the Wisconsin State Parks map \u2014 flip visited to true in data/wisconsin-parks.json once you visit!"
+    ],
+    "highlights": [
+      "Located in Door County",
+      "Part of the Wisconsin State Park System checklist"
+    ],
+    "favoriteSpots": [],
+    "tags": [
+      "State Park",
+      "Not Visited"
+    ],
+    "photos": [],
+    "movies": []
+  },
+  {
+    "id": "wisp-potawatomi",
+    "name": "Potawatomi State Park",
+    "region": "Door County",
+    "year": null,
+    "visited": false,
+    "dates": "Not yet visited",
+    "duration": "Not Visited",
+    "travelStyle": "Future Adventure",
+    "coordinates": {
+      "lat": 44.8725,
+      "lng": -87.4106
+    },
+    "coverImage": "",
+    "summary": "Limestone cliffs along Sturgeon Bay, wooded trails, and the eastern terminus of the Ice Age National Scenic Trail.",
+    "story": [
+      "Limestone cliffs along Sturgeon Bay, wooded trails, and the eastern terminus of the Ice Age National Scenic Trail.",
+      "Marked in red on the Wisconsin State Parks map \u2014 flip visited to true in data/wisconsin-parks.json once you visit!"
+    ],
+    "highlights": [
+      "Located in Door County",
+      "Part of the Wisconsin State Park System checklist"
+    ],
+    "favoriteSpots": [],
+    "tags": [
+      "State Park",
+      "Not Visited"
+    ],
+    "photos": [],
+    "movies": []
+  },
+  {
+    "id": "wisp-roche-a-cri",
+    "name": "Roche-a-Cri State Park",
+    "region": "Central Wisconsin",
+    "year": null,
+    "visited": false,
+    "dates": "Not yet visited",
+    "duration": "Not Visited",
+    "travelStyle": "Future Adventure",
+    "coordinates": {
+      "lat": 43.9975,
+      "lng": -89.8192
+    },
+    "coverImage": "",
+    "summary": "300-foot-tall sandstone mound with a 303-step summit stairway and ancient Native American petroglyphs.",
+    "story": [
+      "300-foot-tall sandstone mound with a 303-step summit stairway and ancient Native American petroglyphs.",
+      "Marked in red on the Wisconsin State Parks map \u2014 flip visited to true in data/wisconsin-parks.json once you visit!"
+    ],
+    "highlights": [
+      "Located in Central Wisconsin",
+      "Part of the Wisconsin State Park System checklist"
+    ],
+    "favoriteSpots": [],
+    "tags": [
+      "State Park",
+      "Not Visited"
+    ],
+    "photos": [],
+    "movies": []
+  },
+  {
+    "id": "wisp-rock-island",
+    "name": "Rock Island State Park",
+    "region": "Door County",
+    "year": null,
+    "visited": false,
+    "dates": "Not yet visited",
+    "duration": "Not Visited",
+    "travelStyle": "Future Adventure",
+    "coordinates": {
+      "lat": 45.4158,
+      "lng": -86.8197
+    },
+    "coverImage": "",
+    "summary": "Car-free Lake Michigan island reached by two ferries, featuring historic Viking Boathouse and Pottawatomie Lighthouse.",
+    "story": [
+      "Car-free Lake Michigan island reached by two ferries, featuring historic Viking Boathouse and Pottawatomie Lighthouse.",
+      "Marked in red on the Wisconsin State Parks map \u2014 flip visited to true in data/wisconsin-parks.json once you visit!"
+    ],
+    "highlights": [
+      "Located in Door County",
+      "Part of the Wisconsin State Park System checklist"
+    ],
+    "favoriteSpots": [],
+    "tags": [
+      "State Park",
+      "Not Visited"
+    ],
+    "photos": [],
+    "movies": []
+  },
+  {
+    "id": "wisp-straight-lake",
+    "name": "Straight Lake State Park",
+    "region": "Northwest Wisconsin",
+    "year": null,
+    "visited": false,
+    "dates": "Not yet visited",
+    "duration": "Not Visited",
+    "travelStyle": "Future Adventure",
+    "coordinates": {
+      "lat": 45.6228,
+      "lng": -92.4264
+    },
+    "coverImage": "",
+    "summary": "Wild, undeveloped glacial tunnel-channel lake and quiet northwoods solitude along the Ice Age Trail.",
+    "story": [
+      "Wild, undeveloped glacial tunnel-channel lake and quiet northwoods solitude along the Ice Age Trail.",
+      "Marked in red on the Wisconsin State Parks map \u2014 flip visited to true in data/wisconsin-parks.json once you visit!"
+    ],
+    "highlights": [
+      "Located in Northwest Wisconsin",
+      "Part of the Wisconsin State Park System checklist"
+    ],
+    "favoriteSpots": [],
+    "tags": [
+      "State Park",
+      "Not Visited"
+    ],
+    "photos": [],
+    "movies": []
+  },
+  {
+    "id": "wisp-tower-hill",
+    "name": "Tower Hill State Park",
+    "region": "Driftless Area",
+    "year": null,
+    "visited": false,
+    "dates": "Not yet visited",
+    "duration": "Not Visited",
+    "travelStyle": "Future Adventure",
+    "coordinates": {
+      "lat": 43.1517,
+      "lng": -90.045
+    },
+    "coverImage": "",
+    "summary": "Historic 1830s lead shot tower carved into a sandstone bluff overlooking the Lower Wisconsin River.",
+    "story": [
+      "Historic 1830s lead shot tower carved into a sandstone bluff overlooking the Lower Wisconsin River.",
+      "Marked in red on the Wisconsin State Parks map \u2014 flip visited to true in data/wisconsin-parks.json once you visit!"
+    ],
+    "highlights": [
+      "Located in Driftless Area",
+      "Part of the Wisconsin State Park System checklist"
+    ],
+    "favoriteSpots": [],
+    "tags": [
+      "State Park",
+      "Not Visited"
+    ],
+    "photos": [],
+    "movies": []
+  },
+  {
+    "id": "wisp-whitefish-dunes",
+    "name": "Whitefish Dunes State Park",
+    "region": "Door County",
+    "year": null,
+    "visited": false,
+    "dates": "Not yet visited",
+    "duration": "Not Visited",
+    "travelStyle": "Future Adventure",
+    "coordinates": {
+      "lat": 44.9228,
+      "lng": -87.1856
+    },
+    "coverImage": "",
+    "summary": "Highest sand dunes on the western shore of Lake Michigan, Old Baldy overlook, and rugged Cave Point cliffs nearby.",
+    "story": [
+      "Highest sand dunes on the western shore of Lake Michigan, Old Baldy overlook, and rugged Cave Point cliffs nearby.",
+      "Marked in red on the Wisconsin State Parks map \u2014 flip visited to true in data/wisconsin-parks.json once you visit!"
+    ],
+    "highlights": [
+      "Located in Door County",
+      "Part of the Wisconsin State Park System checklist"
+    ],
+    "favoriteSpots": [],
+    "tags": [
+      "State Park",
+      "Not Visited"
+    ],
+    "photos": [],
+    "movies": []
+  },
+  {
+    "id": "wisp-wildcat-mountain",
+    "name": "Wildcat Mountain State Park",
+    "region": "Driftless Area",
+    "year": null,
+    "visited": false,
+    "dates": "Not yet visited",
+    "duration": "Not Visited",
+    "travelStyle": "Future Adventure",
+    "coordinates": {
+      "lat": 43.7022,
+      "lng": -90.5683
+    },
+    "coverImage": "",
+    "summary": "Sweeping ridges overlooking the winding Kickapoo River valley and prime Driftless autumn foliage views.",
+    "story": [
+      "Sweeping ridges overlooking the winding Kickapoo River valley and prime Driftless autumn foliage views.",
+      "Marked in red on the Wisconsin State Parks map \u2014 flip visited to true in data/wisconsin-parks.json once you visit!"
+    ],
+    "highlights": [
+      "Located in Driftless Area",
+      "Part of the Wisconsin State Park System checklist"
+    ],
+    "favoriteSpots": [],
+    "tags": [
+      "State Park",
+      "Not Visited"
+    ],
+    "photos": [],
+    "movies": []
+  },
+  {
+    "id": "wisp-willow-river",
+    "name": "Willow River State Park",
+    "region": "Northwest Wisconsin",
+    "year": null,
+    "visited": false,
+    "dates": "Not yet visited",
+    "duration": "Not Visited",
+    "travelStyle": "Future Adventure",
+    "coordinates": {
+      "lat": 45.0169,
+      "lng": -92.6906
+    },
+    "coverImage": "",
+    "summary": "Dramatic 200-foot limestone gorge and multi-tiered Willow Falls just outside Hudson.",
+    "story": [
+      "Dramatic 200-foot limestone gorge and multi-tiered Willow Falls just outside Hudson.",
+      "Marked in red on the Wisconsin State Parks map \u2014 flip visited to true in data/wisconsin-parks.json once you visit!"
+    ],
+    "highlights": [
+      "Located in Northwest Wisconsin",
+      "Part of the Wisconsin State Park System checklist"
+    ],
+    "favoriteSpots": [],
+    "tags": [
+      "State Park",
+      "Not Visited"
+    ],
+    "photos": [],
+    "movies": []
+  },
+  {
+    "id": "wisp-wyalusing",
+    "name": "Wyalusing State Park",
+    "region": "Driftless Area / Mississippi",
+    "year": null,
+    "visited": false,
+    "dates": "Not yet visited",
+    "duration": "Not Visited",
+    "travelStyle": "Future Adventure",
+    "coordinates": {
+      "lat": 42.9817,
+      "lng": -91.1244
+    },
+    "coverImage": "",
+    "summary": "Towering 500-foot bluffs overlooking the dramatic confluence of the Wisconsin and Mississippi Rivers.",
+    "story": [
+      "Towering 500-foot bluffs overlooking the dramatic confluence of the Wisconsin and Mississippi Rivers.",
+      "Marked in red on the Wisconsin State Parks map \u2014 flip visited to true in data/wisconsin-parks.json once you visit!"
+    ],
+    "highlights": [
+      "Located in Driftless Area / Mississippi",
+      "Part of the Wisconsin State Park System checklist"
+    ],
+    "favoriteSpots": [],
+    "tags": [
+      "State Park",
+      "Not Visited"
+    ],
+    "photos": [],
+    "movies": []
+  },
+  {
+    "id": "wisp-yellowstone-lake",
+    "name": "Yellowstone Lake State Park",
+    "region": "Driftless Area",
+    "year": null,
+    "visited": false,
+    "dates": "Not yet visited",
+    "duration": "Not Visited",
+    "travelStyle": "Future Adventure",
+    "coordinates": {
+      "lat": 42.7556,
+      "lng": -89.9922
+    },
+    "coverImage": "",
+    "summary": "450-acre lake nestled in the rolling Driftless valleys of Lafayette County with boating, camping, and trails.",
+    "story": [
+      "450-acre lake nestled in the rolling Driftless valleys of Lafayette County with boating, camping, and trails.",
+      "Marked in red on the Wisconsin State Parks map \u2014 flip visited to true in data/wisconsin-parks.json once you visit!"
+    ],
+    "highlights": [
+      "Located in Driftless Area",
+      "Part of the Wisconsin State Park System checklist"
+    ],
+    "favoriteSpots": [],
+    "tags": [
+      "State Park",
+      "Not Visited"
+    ],
+    "photos": [],
     "movies": []
   }
 ]
