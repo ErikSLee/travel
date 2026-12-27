@@ -346,15 +346,17 @@
       "lat": 48.1466,
       "lng": 17.1055
     },
-    "coverImage": "https://images.unsplash.com/photo-1565008576549-57569a49371d?auto=format&fit=crop&w=1200&q=80",
-    "summary": "December day excursion up the Danube from Budapest to Slovakia's charming capital.",
+    "coverImage": "media/international/bratislava-slovakia-2025/photos/cover.jpg",
+    "summary": "Festive December day excursion up the Danube from Budapest \u2014 hot holiday punch at the Old Town Christmas market and the Presidential Palace Changing of the Guard.",
     "story": [
-      "A crisp winter day trip from Budapest to Bratislava's pedestrian Old Town and hilltop castle overlooking the Danube."
+      "A crisp winter day trip from Budapest to Bratislava's charming pedestrian Old Town, where red-and-white wooden stalls filled the main square with the aroma of spiced punch and Slovak pastries.",
+      "We wandered the cobbled streets under the Slovak flags and caught the ceremonial Changing of the Guard outside Grassalkovich Palace."
     ],
     "highlights": [
-      "Walkable Old Town squares",
-      "Views along the Danube",
-      "Cross-border rail trip from Hungary"
+      "Hot holiday punch (viano\u010dn\u00fd pun\u010d) at Bratislava's Old Town Christmas Market",
+      "Watching the Changing of the Guard at the Presidential Palace",
+      "Walking the historic cobbled squares of Old Town",
+      "Cross-border rail day trip up the Danube from Budapest"
     ],
     "favoriteSpots": [
       {
@@ -370,8 +372,18 @@
     ],
     "photos": [
       {
-        "src": "https://images.unsplash.com/photo-1565008576549-57569a49371d?auto=format&fit=crop&w=1200&q=80",
-        "caption": "Bratislava \u2014 replace with your personal photos in media/international/bratislava-slovakia-2025/photos/",
+        "src": "media/international/bratislava-slovakia-2025/photos/cover.jpg",
+        "caption": "Warming up with hot holiday punch at Bratislava's Old Town Christmas Market",
+        "date": "Dec 18, 2025"
+      },
+      {
+        "src": "media/international/bratislava-slovakia-2025/photos/old-town-market.jpg",
+        "caption": "Strolling past the festive red-and-white stalls in Bratislava's Main Square",
+        "date": "Dec 18, 2025"
+      },
+      {
+        "src": "media/international/bratislava-slovakia-2025/photos/slovak-flags.jpg",
+        "caption": "Beneath the Slovak and EU flags along Bratislava's historic cobbled streets",
         "date": "Dec 18, 2025"
       }
     ],
@@ -380,7 +392,7 @@
         "title": "Bratislava Highlight Reel",
         "type": "template",
         "src": "",
-        "poster": "https://images.unsplash.com/photo-1565008576549-57569a49371d?auto=format&fit=crop&w=1200&q=80",
+        "poster": "media/international/bratislava-slovakia-2025/photos/cover.jpg",
         "duration": "2:00",
         "description": "Drop a .mp4 in media/international/bratislava-slovakia-2025/movies/ or link a YouTube/Vimeo video in data/international.json."
       }
