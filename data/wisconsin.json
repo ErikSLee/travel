@@ -1,0 +1,830 @@
+[
+  {
+    "id": "hayward-northwoods-wi",
+    "name": "Hayward & Sawyer County Northwoods",
+    "region": "Northwest Wisconsin",
+    "year": 2026,
+    "dates": "2014 \u2013 2026 (12 years)",
+    "duration": "Annual Retreat",
+    "travelStyle": "Northwoods & Lakes",
+    "coordinates": {
+      "lat": 46.0562,
+      "lng": -91.4893
+    },
+    "coverImage": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1200&q=80",
+    "summary": "Over 3,000 hours across twelve years in Wisconsin's beloved Northwoods \u2014 pine forests, clear lakes, and quiet summers.",
+    "story": [
+      "The undisputed heart of Wisconsin travel in the archive: visited nearly every single year from 2014 through 2026, totaling more than 550 logged stops and 3,000+ hours among the lakes and pine woods of Sawyer County."
+    ],
+    "highlights": [
+      "Visited 12 different years (2014\u20132026)",
+      "Northwoods lakes, boating, and trails",
+      "Classic Wisconsin Up North tradition"
+    ],
+    "favoriteSpots": [
+      {
+        "name": "Add Favorite Spot",
+        "type": "Memory",
+        "note": "Edit data/wisconsin.json to record your favorite places in Hayward & Sawyer County Northwoods."
+      }
+    ],
+    "tags": [
+      "Northwoods",
+      "Lakes",
+      "Annual Trip",
+      "Nature"
+    ],
+    "photos": [
+      {
+        "src": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Hayward & Sawyer County Northwoods \u2014 replace with your personal photos in media/wisconsin/hayward-northwoods-wi/photos/",
+        "date": "2014 \u2013 2026 (12 years)"
+      }
+    ],
+    "movies": [
+      {
+        "title": "Hayward & Sawyer County Northwoods Highlight Reel",
+        "type": "template",
+        "src": "",
+        "poster": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1200&q=80",
+        "duration": "2:00",
+        "description": "Drop a .mp4 in media/wisconsin/hayward-northwoods-wi/movies/ or link a YouTube/Vimeo video in data/wisconsin.json."
+      }
+    ],
+    "yearsVisited": [
+      2026,
+      2025,
+      2024,
+      2023,
+      2022,
+      2021,
+      2020,
+      2019,
+      2018,
+      2017,
+      2015,
+      2014
+    ]
+  },
+  {
+    "id": "apostle-islands-bayfield-wi",
+    "name": "Apostle Islands & Bayfield",
+    "region": "Lake Superior",
+    "year": 2020,
+    "dates": "Jul 2017 & Aug 2020",
+    "duration": "2 trips",
+    "travelStyle": "Lake Superior Coast",
+    "coordinates": {
+      "lat": 46.8121,
+      "lng": -90.8328
+    },
+    "coverImage": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1200&q=80",
+    "summary": "Sandstone sea caves, Bayfield's harbor charm, and crystal-clear Lake Superior waters at Wisconsin's northern tip.",
+    "story": [
+      "Two summer journeys up to Bayfield and the Apostle Islands National Lakeshore in July 2017 and August 2020."
+    ],
+    "highlights": [
+      "Bayfield Harbor and Madeline Island",
+      "Lake Superior sandstone shoreline",
+      "Two summer Northwoods trips (2017 & 2020)"
+    ],
+    "favoriteSpots": [
+      {
+        "name": "Add Favorite Spot",
+        "type": "Memory",
+        "note": "Edit data/wisconsin.json to record your favorite places in Apostle Islands & Bayfield."
+      }
+    ],
+    "tags": [
+      "Lake Superior",
+      "Northwoods",
+      "Coastline",
+      "Nature"
+    ],
+    "photos": [
+      {
+        "src": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Apostle Islands & Bayfield \u2014 replace with your personal photos in media/wisconsin/apostle-islands-bayfield-wi/photos/",
+        "date": "Jul 2017 & Aug 2020"
+      }
+    ],
+    "movies": [
+      {
+        "title": "Apostle Islands & Bayfield Highlight Reel",
+        "type": "template",
+        "src": "",
+        "poster": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1200&q=80",
+        "duration": "2:00",
+        "description": "Drop a .mp4 in media/wisconsin/apostle-islands-bayfield-wi/movies/ or link a YouTube/Vimeo video in data/wisconsin.json."
+      }
+    ],
+    "yearsVisited": [
+      2020,
+      2017
+    ]
+  },
+  {
+    "id": "hurley-iron-county-wi",
+    "name": "Hurley & Iron County Waterfalls",
+    "region": "Far North Wisconsin",
+    "year": 2026,
+    "dates": "2017, 2024 & May 2026",
+    "duration": "3 trips",
+    "travelStyle": "Northwoods & Waterfalls",
+    "coordinates": {
+      "lat": 46.4852,
+      "lng": -90.1207
+    },
+    "coverImage": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1200&q=80",
+    "summary": "Deep-woods trails, winter snow country, and waterfalls near the Michigan border.",
+    "story": [
+      "Visited in winter 2017, 2024, and May 2026 \u2014 exploring Iron County's rugged Northwoods rivers and trails."
+    ],
+    "highlights": [
+      "Iron County waterfalls and forest roads",
+      "Visited in 2017, 2024, and 2026",
+      "Gateway to Lake Superior's south shore"
+    ],
+    "favoriteSpots": [
+      {
+        "name": "Add Favorite Spot",
+        "type": "Memory",
+        "note": "Edit data/wisconsin.json to record your favorite places in Hurley & Iron County Waterfalls."
+      }
+    ],
+    "tags": [
+      "Northwoods",
+      "Nature",
+      "Road Trip"
+    ],
+    "photos": [
+      {
+        "src": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Hurley & Iron County Waterfalls \u2014 replace with your personal photos in media/wisconsin/hurley-iron-county-wi/photos/",
+        "date": "2017, 2024 & May 2026"
+      }
+    ],
+    "movies": [
+      {
+        "title": "Hurley & Iron County Waterfalls Highlight Reel",
+        "type": "template",
+        "src": "",
+        "poster": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1200&q=80",
+        "duration": "2:00",
+        "description": "Drop a .mp4 in media/wisconsin/hurley-iron-county-wi/movies/ or link a YouTube/Vimeo video in data/wisconsin.json."
+      }
+    ],
+    "yearsVisited": [
+      2026,
+      2024,
+      2017
+    ]
+  },
+  {
+    "id": "la-crosse-driftless-wi",
+    "name": "La Crosse & Mississippi River Bluffs",
+    "region": "Driftless Area",
+    "year": 2026,
+    "dates": "2013 \u2013 2026 (13 years)",
+    "duration": "Frequent trips",
+    "travelStyle": "River Valley & Bluffs",
+    "coordinates": {
+      "lat": 43.9379,
+      "lng": -91.203
+    },
+    "coverImage": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1200&q=80",
+    "summary": "Over 600 hours across thirteen years along the towering Driftless bluffs and Mississippi riverfront.",
+    "story": [
+      "One of the most frequently revisited corners of Wisconsin \u2014 13 years of trips to La Crosse, Grandad Bluff, and the winding Driftless valleys overlooking the Mississippi River."
+    ],
+    "highlights": [
+      "Visited 13 years (2013\u20132026)",
+      "Grandad Bluff and Mississippi River valley views",
+      "Heart of Wisconsin's Driftless Area"
+    ],
+    "favoriteSpots": [
+      {
+        "name": "Add Favorite Spot",
+        "type": "Memory",
+        "note": "Edit data/wisconsin.json to record your favorite places in La Crosse & Mississippi River Bluffs."
+      }
+    ],
+    "tags": [
+      "Driftless",
+      "Bluffs",
+      "River",
+      "Road Trip"
+    ],
+    "photos": [
+      {
+        "src": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1200&q=80",
+        "caption": "La Crosse & Mississippi River Bluffs \u2014 replace with your personal photos in media/wisconsin/la-crosse-driftless-wi/photos/",
+        "date": "2013 \u2013 2026 (13 years)"
+      }
+    ],
+    "movies": [
+      {
+        "title": "La Crosse & Mississippi River Bluffs Highlight Reel",
+        "type": "template",
+        "src": "",
+        "poster": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1200&q=80",
+        "duration": "2:00",
+        "description": "Drop a .mp4 in media/wisconsin/la-crosse-driftless-wi/movies/ or link a YouTube/Vimeo video in data/wisconsin.json."
+      }
+    ],
+    "yearsVisited": [
+      2026,
+      2025,
+      2024,
+      2023,
+      2021,
+      2020,
+      2019,
+      2018,
+      2017,
+      2016,
+      2015,
+      2014,
+      2013
+    ]
+  },
+  {
+    "id": "wisconsin-dells-baraboo-wi",
+    "name": "Wisconsin Dells, Baraboo & Devil's Lake",
+    "region": "South Central Wisconsin",
+    "year": 2026,
+    "dates": "2013 \u2013 2026 (13 years)",
+    "duration": "Frequent trips",
+    "travelStyle": "Bluffs & River Gorge",
+    "coordinates": {
+      "lat": 43.595,
+      "lng": -89.6785
+    },
+    "coverImage": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1200&q=80",
+    "summary": "Quartzite bluffs, sandstone river dells, and classic central Wisconsin getaways across thirteen years.",
+    "story": [
+      "From hiking the Baraboo Hills and Devil's Lake to exploring the sandstone gorges of the Wisconsin River, this corridor has been a favorite stop nearly every year since 2013."
+    ],
+    "highlights": [
+      "Visited 13 years (2013\u20132026)",
+      "Baraboo Hills and quartzite bluffs",
+      "Wisconsin River sandstone canyons"
+    ],
+    "favoriteSpots": [
+      {
+        "name": "Add Favorite Spot",
+        "type": "Memory",
+        "note": "Edit data/wisconsin.json to record your favorite places in Wisconsin Dells, Baraboo & Devil's Lake."
+      }
+    ],
+    "tags": [
+      "State Park",
+      "Hiking",
+      "Nature"
+    ],
+    "photos": [
+      {
+        "src": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Wisconsin Dells, Baraboo & Devil's Lake \u2014 replace with your personal photos in media/wisconsin/wisconsin-dells-baraboo-wi/photos/",
+        "date": "2013 \u2013 2026 (13 years)"
+      }
+    ],
+    "movies": [
+      {
+        "title": "Wisconsin Dells, Baraboo & Devil's Lake Highlight Reel",
+        "type": "template",
+        "src": "",
+        "poster": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1200&q=80",
+        "duration": "2:00",
+        "description": "Drop a .mp4 in media/wisconsin/wisconsin-dells-baraboo-wi/movies/ or link a YouTube/Vimeo video in data/wisconsin.json."
+      }
+    ],
+    "yearsVisited": [
+      2026,
+      2025,
+      2024,
+      2023,
+      2022,
+      2021,
+      2020,
+      2019,
+      2018,
+      2017,
+      2015,
+      2014,
+      2013
+    ]
+  },
+  {
+    "id": "fox-valley-winnebago-wi",
+    "name": "Fox Valley & Lake Winnebago",
+    "region": "East Central Wisconsin",
+    "year": 2026,
+    "dates": "2013 \u2013 2026 (14 years)",
+    "duration": "Every year",
+    "travelStyle": "Lakes & Cities",
+    "coordinates": {
+      "lat": 44.1329,
+      "lng": -88.493
+    },
+    "coverImage": "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=1200&q=80",
+    "summary": "Visited every single year since 2013 \u2014 Oshkosh, Neenah, Appleton, and the shores of Lake Winnebago.",
+    "story": [
+      "Over 540 hours logged across all fourteen years of the Timeline along the Fox River valley and Lake Winnebago shoreline."
+    ],
+    "highlights": [
+      "Visited every year from 2013 to 2026",
+      "Lake Winnebago shoreline and parks",
+      "Appleton, Neenah, and Oshkosh"
+    ],
+    "favoriteSpots": [
+      {
+        "name": "Add Favorite Spot",
+        "type": "Memory",
+        "note": "Edit data/wisconsin.json to record your favorite places in Fox Valley & Lake Winnebago."
+      }
+    ],
+    "tags": [
+      "Lakes",
+      "City",
+      "Annual Trip"
+    ],
+    "photos": [
+      {
+        "src": "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Fox Valley & Lake Winnebago \u2014 replace with your personal photos in media/wisconsin/fox-valley-winnebago-wi/photos/",
+        "date": "2013 \u2013 2026 (14 years)"
+      }
+    ],
+    "movies": [
+      {
+        "title": "Fox Valley & Lake Winnebago Highlight Reel",
+        "type": "template",
+        "src": "",
+        "poster": "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=1200&q=80",
+        "duration": "2:00",
+        "description": "Drop a .mp4 in media/wisconsin/fox-valley-winnebago-wi/movies/ or link a YouTube/Vimeo video in data/wisconsin.json."
+      }
+    ],
+    "yearsVisited": [
+      2026,
+      2025,
+      2024,
+      2023,
+      2022,
+      2021,
+      2020,
+      2019,
+      2018,
+      2017,
+      2016,
+      2015,
+      2014,
+      2013
+    ]
+  },
+  {
+    "id": "shawano-wolf-river-wi",
+    "name": "Shawano & Wolf River Country",
+    "region": "Northeast Wisconsin",
+    "year": 2026,
+    "dates": "2014 \u2013 2026 (12 years)",
+    "duration": "Annual visits",
+    "travelStyle": "Lakes & Woods",
+    "coordinates": {
+      "lat": 44.8615,
+      "lng": -88.726
+    },
+    "coverImage": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1200&q=80",
+    "summary": "Twelve years of visits to Shawano Lake and the forested Wolf River corridor.",
+    "story": [
+      "More than 265 hours logged across twelve years exploring Shawano Lake and the gateway to northern Wisconsin."
+    ],
+    "highlights": [
+      "Visited 12 years (2014\u20132026)",
+      "Shawano Lake and Wolf River",
+      "Relaxed Northwoods gateway"
+    ],
+    "favoriteSpots": [
+      {
+        "name": "Add Favorite Spot",
+        "type": "Memory",
+        "note": "Edit data/wisconsin.json to record your favorite places in Shawano & Wolf River Country."
+      }
+    ],
+    "tags": [
+      "Lakes",
+      "Northwoods",
+      "Nature"
+    ],
+    "photos": [
+      {
+        "src": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Shawano & Wolf River Country \u2014 replace with your personal photos in media/wisconsin/shawano-wolf-river-wi/photos/",
+        "date": "2014 \u2013 2026 (12 years)"
+      }
+    ],
+    "movies": [
+      {
+        "title": "Shawano & Wolf River Country Highlight Reel",
+        "type": "template",
+        "src": "",
+        "poster": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1200&q=80",
+        "duration": "2:00",
+        "description": "Drop a .mp4 in media/wisconsin/shawano-wolf-river-wi/movies/ or link a YouTube/Vimeo video in data/wisconsin.json."
+      }
+    ],
+    "yearsVisited": [
+      2026,
+      2025,
+      2024,
+      2023,
+      2021,
+      2020,
+      2019,
+      2018,
+      2017,
+      2016,
+      2015,
+      2014
+    ]
+  },
+  {
+    "id": "madison-dane-county-wi",
+    "name": "Madison & The Isthmus",
+    "region": "South Central Wisconsin",
+    "year": 2026,
+    "dates": "2015 \u2013 2026 (10 years)",
+    "duration": "Frequent trips",
+    "travelStyle": "Capital City & Lakes",
+    "coordinates": {
+      "lat": 43.1918,
+      "lng": -89.3583
+    },
+    "coverImage": "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=1200&q=80",
+    "summary": "Ten years of visits to Wisconsin's capital \u2014 lakes Mendota and Monona, State Street, and Dane County trails.",
+    "story": [
+      "Regular trips west from Milwaukee to Madison across ten years for lakeside strolls, Capitol Square, and local food."
+    ],
+    "highlights": [
+      "Visited across 10 years (2015\u20132026)",
+      "Lakes Mendota and Monona",
+      "Capitol Square and State Street"
+    ],
+    "favoriteSpots": [
+      {
+        "name": "Add Favorite Spot",
+        "type": "Memory",
+        "note": "Edit data/wisconsin.json to record your favorite places in Madison & The Isthmus."
+      }
+    ],
+    "tags": [
+      "City",
+      "Lakes",
+      "Food"
+    ],
+    "photos": [
+      {
+        "src": "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Madison & The Isthmus \u2014 replace with your personal photos in media/wisconsin/madison-dane-county-wi/photos/",
+        "date": "2015 \u2013 2026 (10 years)"
+      }
+    ],
+    "movies": [
+      {
+        "title": "Madison & The Isthmus Highlight Reel",
+        "type": "template",
+        "src": "",
+        "poster": "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=1200&q=80",
+        "duration": "2:00",
+        "description": "Drop a .mp4 in media/wisconsin/madison-dane-county-wi/movies/ or link a YouTube/Vimeo video in data/wisconsin.json."
+      }
+    ],
+    "yearsVisited": [
+      2026,
+      2025,
+      2023,
+      2022,
+      2021,
+      2020,
+      2019,
+      2018,
+      2017,
+      2015
+    ]
+  },
+  {
+    "id": "manitowoc-lake-michigan-wi",
+    "name": "Manitowoc & Lake Michigan Shore",
+    "region": "Lakeshore",
+    "year": 2026,
+    "dates": "2015 \u2013 2026 (11 years)",
+    "duration": "Frequent trips",
+    "travelStyle": "Great Lakes Coast",
+    "coordinates": {
+      "lat": 44.0172,
+      "lng": -87.65
+    },
+    "coverImage": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1200&q=80",
+    "summary": "Eleven years of lakeshore drives up Highway 42 along Lake Michigan's maritime towns and beaches.",
+    "story": [
+      "Frequent coastal visits between 2015 and 2026 along the Lake Michigan shoreline around Manitowoc and Two Rivers."
+    ],
+    "highlights": [
+      "Visited 11 years (2015\u20132026)",
+      "Lake Michigan beaches and lighthouses",
+      "Scenic Lakeshore corridor"
+    ],
+    "favoriteSpots": [
+      {
+        "name": "Add Favorite Spot",
+        "type": "Memory",
+        "note": "Edit data/wisconsin.json to record your favorite places in Manitowoc & Lake Michigan Shore."
+      }
+    ],
+    "tags": [
+      "Great Lakes",
+      "Coastline",
+      "Road Trip"
+    ],
+    "photos": [
+      {
+        "src": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Manitowoc & Lake Michigan Shore \u2014 replace with your personal photos in media/wisconsin/manitowoc-lake-michigan-wi/photos/",
+        "date": "2015 \u2013 2026 (11 years)"
+      }
+    ],
+    "movies": [
+      {
+        "title": "Manitowoc & Lake Michigan Shore Highlight Reel",
+        "type": "template",
+        "src": "",
+        "poster": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1200&q=80",
+        "duration": "2:00",
+        "description": "Drop a .mp4 in media/wisconsin/manitowoc-lake-michigan-wi/movies/ or link a YouTube/Vimeo video in data/wisconsin.json."
+      }
+    ],
+    "yearsVisited": [
+      2026,
+      2025,
+      2024,
+      2023,
+      2022,
+      2021,
+      2019,
+      2018,
+      2017,
+      2016,
+      2015
+    ]
+  },
+  {
+    "id": "green-bay-wi",
+    "name": "Green Bay & Bayshore",
+    "region": "Northeast Wisconsin",
+    "year": 2026,
+    "dates": "2014 \u2013 2026 (9 years)",
+    "duration": "Multiple trips",
+    "travelStyle": "Bayshore & Heritage",
+    "coordinates": {
+      "lat": 44.4466,
+      "lng": -87.9893
+    },
+    "coverImage": "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=1200&q=80",
+    "summary": "Nine years of trips to Green Bay \u2014 Titletown, bayshore parks, and the gateway to Door County.",
+    "story": [
+      "Visited across nine years from 2014 through 2026 along the Fox River and the waters of Green Bay."
+    ],
+    "highlights": [
+      "Visited 9 years (2014\u20132026)",
+      "Bayshore waterfront and parks",
+      "Gateway to Northeast Wisconsin"
+    ],
+    "favoriteSpots": [
+      {
+        "name": "Add Favorite Spot",
+        "type": "Memory",
+        "note": "Edit data/wisconsin.json to record your favorite places in Green Bay & Bayshore."
+      }
+    ],
+    "tags": [
+      "Great Lakes",
+      "City",
+      "Road Trip"
+    ],
+    "photos": [
+      {
+        "src": "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Green Bay & Bayshore \u2014 replace with your personal photos in media/wisconsin/green-bay-wi/photos/",
+        "date": "2014 \u2013 2026 (9 years)"
+      }
+    ],
+    "movies": [
+      {
+        "title": "Green Bay & Bayshore Highlight Reel",
+        "type": "template",
+        "src": "",
+        "poster": "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=1200&q=80",
+        "duration": "2:00",
+        "description": "Drop a .mp4 in media/wisconsin/green-bay-wi/movies/ or link a YouTube/Vimeo video in data/wisconsin.json."
+      }
+    ],
+    "yearsVisited": [
+      2026,
+      2025,
+      2024,
+      2021,
+      2020,
+      2019,
+      2018,
+      2016,
+      2014
+    ]
+  },
+  {
+    "id": "wausau-rib-mountain-wi",
+    "name": "Wausau & Rib Mountain",
+    "region": "Central Wisconsin",
+    "year": 2026,
+    "dates": "2014, 2017, 2024 & 2026",
+    "duration": "4 trips",
+    "travelStyle": "Central Highlands",
+    "coordinates": {
+      "lat": 44.8931,
+      "lng": -89.6678
+    },
+    "coverImage": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1200&q=80",
+    "summary": "Wisconsin River valley views from Rib Mountain and central Wisconsin forest trails.",
+    "story": [
+      "Four visits between 2014 and May 2026 exploring Wausau and the ancient quartzite peak of Rib Mountain State Park."
+    ],
+    "highlights": [
+      "Rib Mountain State Park overlooks",
+      "Wisconsin River valley",
+      "Central Wisconsin crossroads"
+    ],
+    "favoriteSpots": [
+      {
+        "name": "Add Favorite Spot",
+        "type": "Memory",
+        "note": "Edit data/wisconsin.json to record your favorite places in Wausau & Rib Mountain."
+      }
+    ],
+    "tags": [
+      "State Park",
+      "Hiking",
+      "Nature"
+    ],
+    "photos": [
+      {
+        "src": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Wausau & Rib Mountain \u2014 replace with your personal photos in media/wisconsin/wausau-rib-mountain-wi/photos/",
+        "date": "2014, 2017, 2024 & 2026"
+      }
+    ],
+    "movies": [
+      {
+        "title": "Wausau & Rib Mountain Highlight Reel",
+        "type": "template",
+        "src": "",
+        "poster": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1200&q=80",
+        "duration": "2:00",
+        "description": "Drop a .mp4 in media/wisconsin/wausau-rib-mountain-wi/movies/ or link a YouTube/Vimeo video in data/wisconsin.json."
+      }
+    ],
+    "yearsVisited": [
+      2026,
+      2024,
+      2017,
+      2014
+    ]
+  },
+  {
+    "id": "eau-claire-chippewa-valley-wi",
+    "name": "Eau Claire & Chippewa Valley",
+    "region": "West Central Wisconsin",
+    "year": 2026,
+    "dates": "2013 \u2013 2026 (11 years)",
+    "duration": "Frequent stops",
+    "travelStyle": "River Valley",
+    "coordinates": {
+      "lat": 44.7848,
+      "lng": -91.4127
+    },
+    "coverImage": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=80",
+    "summary": "Riverfront bridges, trail towns, and Lake Wissota stops on the way Up North.",
+    "story": [
+      "A welcoming West Central Wisconsin stop visited across eleven years, including an overnight Chippewa Valley stay in May 2026."
+    ],
+    "highlights": [
+      "Chippewa and Eau Claire river confluence",
+      "Lake Wissota & Chippewa Falls",
+      "Gateway to Northwest Wisconsin"
+    ],
+    "favoriteSpots": [
+      {
+        "name": "Add Favorite Spot",
+        "type": "Memory",
+        "note": "Edit data/wisconsin.json to record your favorite places in Eau Claire & Chippewa Valley."
+      }
+    ],
+    "tags": [
+      "River",
+      "Road Trip",
+      "City"
+    ],
+    "photos": [
+      {
+        "src": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Eau Claire & Chippewa Valley \u2014 replace with your personal photos in media/wisconsin/eau-claire-chippewa-valley-wi/photos/",
+        "date": "2013 \u2013 2026 (11 years)"
+      }
+    ],
+    "movies": [
+      {
+        "title": "Eau Claire & Chippewa Valley Highlight Reel",
+        "type": "template",
+        "src": "",
+        "poster": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=80",
+        "duration": "2:00",
+        "description": "Drop a .mp4 in media/wisconsin/eau-claire-chippewa-valley-wi/movies/ or link a YouTube/Vimeo video in data/wisconsin.json."
+      }
+    ],
+    "yearsVisited": [
+      2026,
+      2025,
+      2024,
+      2023,
+      2022,
+      2021,
+      2020,
+      2019,
+      2017,
+      2014,
+      2013
+    ]
+  },
+  {
+    "id": "kettle-moraine-fond-du-lac-wi",
+    "name": "Kettle Moraine & Fond du Lac",
+    "region": "Southeast / East Wisconsin",
+    "year": 2026,
+    "dates": "2015 \u2013 2026 (9 years)",
+    "duration": "Multiple trips",
+    "travelStyle": "Glacial Ridges & Lakes",
+    "coordinates": {
+      "lat": 43.5873,
+      "lng": -88.4703
+    },
+    "coverImage": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=80",
+    "summary": "Glacial kames, Ice Age Trail loops, and southern Lake Winnebago shorelines.",
+    "story": [
+      "Nine years of excursions into the Northern Kettle Moraine State Forest and Fond du Lac area."
+    ],
+    "highlights": [
+      "Glacial ridges of the Kettle Moraine",
+      "Southern shore of Lake Winnebago",
+      "Close-to-home weekend escapes"
+    ],
+    "favoriteSpots": [
+      {
+        "name": "Add Favorite Spot",
+        "type": "Memory",
+        "note": "Edit data/wisconsin.json to record your favorite places in Kettle Moraine & Fond du Lac."
+      }
+    ],
+    "tags": [
+      "State Park",
+      "Ice Age Trail",
+      "Nature"
+    ],
+    "photos": [
+      {
+        "src": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Kettle Moraine & Fond du Lac \u2014 replace with your personal photos in media/wisconsin/kettle-moraine-fond-du-lac-wi/photos/",
+        "date": "2015 \u2013 2026 (9 years)"
+      }
+    ],
+    "movies": [
+      {
+        "title": "Kettle Moraine & Fond du Lac Highlight Reel",
+        "type": "template",
+        "src": "",
+        "poster": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=80",
+        "duration": "2:00",
+        "description": "Drop a .mp4 in media/wisconsin/kettle-moraine-fond-du-lac-wi/movies/ or link a YouTube/Vimeo video in data/wisconsin.json."
+      }
+    ],
+    "yearsVisited": [
+      2026,
+      2025,
+      2024,
+      2022,
+      2020,
+      2018,
+      2017,
+      2016,
+      2015
+    ]
+  }
+]

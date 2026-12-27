@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Erik's Travel Atlas — Maps, Photos, Movies &amp; Experiences</title>
+  <meta name="description" content="Interactive travel atlas chronicling International, United States, and Wisconsin destinations over the years with maps, photos, movies, and experiences." />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Leaflet CSS -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
+
+  <!-- App Styles -->
+  <link rel="stylesheet" href="styles/main.css" />
+</head>
+<body>
+  <!-- Top Navigation -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#all" class="brand" id="brand-link" aria-label="Erik's Travel Atlas Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 28 28" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8">
+            <circle cx="14" cy="14" r="11.5" />
+            <polygon points="14,5.5 16.8,14 14,22.5 11.2,14" fill="currentColor" opacity="0.18" />
+            <polygon points="14,5.5 16.8,14 14,14" fill="currentColor" />
+            <circle cx="14" cy="14" r="1.5" fill="currentColor" />
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-title">Travel Atlas</span>
+          <span class="brand-sub">Erik's Journeys</span>
+        </span>
+      </a>
+
+      <nav class="section-nav" aria-label="Travel sections">
+        <button class="nav-tab active" data-section="all" type="button">
+          <span class="nav-dot dot-all"></span>
+          All Travels
+        </button>
+        <button class="nav-tab" data-section="international" type="button">
+          <span class="nav-dot dot-international"></span>
+          International
+        </button>
+        <button class="nav-tab" data-section="us" type="button">
+          <span class="nav-dot dot-us"></span>
+          United States
+        </button>
+        <button class="nav-tab" data-section="wisconsin" type="button">
+          <span class="nav-dot dot-wisconsin"></span>
+          Wisconsin
+        </button>
+      </nav>
+
+      <div class="header-actions">
+        <button class="btn-secondary btn-sm" id="open-builder-btn" type="button" title="Generate JSON for a new destination">
+          <svg viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M10 4v12M4 10h12" stroke-linecap="round" />
+          </svg>
+          <span>Add Trip</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="main-content">
+    <!-- Section Hero & Live Stats -->
+    <section class="section-hero" id="section-hero" data-theme="all">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <div class="hero-eyebrow" id="hero-eyebrow">Personal Travel Archive</div>
+          <h1 class="hero-title" id="hero-title">Everywhere We've Wandered</h1>
+          <p class="hero-description" id="hero-description">
+            An interactive atlas of destinations across the globe, across the United States, and close to home in Wisconsin — organized by year with photos, movies, and stories from each stop.
+          </p>
+        </div>
+
+        <div class="stats-grid" id="stats-grid" aria-label="Section travel statistics">
+          <div class="stat-card">
+            <span class="stat-value" id="stat-destinations">0</span>
+            <span class="stat-label">Destinations</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-value" id="stat-regions">0</span>
+            <span class="stat-label" id="stat-regions-label">Regions</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-value" id="stat-photos">0</span>
+            <span class="stat-label">Photos</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-value" id="stat-movies">0</span>
+            <span class="stat-label">Movies</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Map Stage -->
+    <section class="map-section" aria-label="Interactive travel map">
+      <div class="container">
+        <div class="map-shell">
+          <div id="travel-map" class="travel-map" role="application" aria-label="Interactive map of travel destinations"></div>
+
+          <!-- Coordinate Picker Banner (shown when picking coordinates for Trip Builder) -->
+          <div class="map-picker-banner hidden" id="map-picker-banner">
+            <span>Click anywhere on the map to set coordinates for your new trip.</span>
+            <button type="button" class="btn-ghost-light" id="cancel-pick-btn">Cancel</button>
+          </div>
+
+          <!-- Basemap Switcher -->
+          <div class="map-controls-top-right">
+            <div class="basemap-switcher" role="group" aria-label="Map style">
+              <button class="basemap-btn active" data-layer="voyager" type="button">Atlas</button>
+              <button class="basemap-btn" data-layer="light" type="button">Light</button>
+              <button class="basemap-btn" data-layer="satellite" type="button">Satellite</button>
+            </div>
+            <button class="map-icon-btn" id="reset-map-btn" type="button" title="Fit map to visible destinations" aria-label="Fit map to visible destinations">
+              <svg viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M3 7V3h4M17 7V3h-4M3 13v4h4M17 13v4h-4" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </button>
+          </div>
+
+          <!-- Map Legend & Count -->
+          <div class="map-legend" id="map-legend">
+            <span class="legend-item" data-scope="international"><span class="legend-dot dot-international"></span>International</span>
+            <span class="legend-item" data-scope="us"><span class="legend-dot dot-us"></span>United States</span>
+            <span class="legend-item" data-scope="wisconsin"><span class="legend-dot dot-wisconsin"></span>Wisconsin</span>
+            <span class="legend-divider"></span>
+            <span class="legend-count" id="map-visible-count">0 pins</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Filter Bar & Destinations Directory -->
+    <section class="directory-section">
+      <div class="container">
+        <!-- Year Timeline Filter -->
+        <div class="filter-bar">
+          <div class="year-filter-wrap">
+            <span class="filter-label">Years</span>
+            <div class="year-pills" id="year-pills" role="group" aria-label="Filter by year"></div>
+          </div>
+
+          <div class="filter-tools">
+            <div class="search-box">
+              <svg class="search-icon" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8">
+                <circle cx="9" cy="9" r="6" />
+                <path d="M13.5 13.5L17 17" stroke-linecap="round" />
+              </svg>
+              <input type="search" id="search-input" placeholder="Search places, stories, tags..." aria-label="Search destinations" />
+            </div>
+
+            <select id="tag-select" class="tag-select" aria-label="Filter by tag">
+              <option value="all">All Tags</option>
+            </select>
+
+            <div class="view-toggle" role="group" aria-label="Display layout">
+              <button class="view-btn active" data-view="grid" type="button" title="Card grid view">
+                <svg viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <rect x="3" y="3" width="6" height="6" rx="1" />
+                  <rect x="11" y="3" width="6" height="6" rx="1" />
+                  <rect x="3" y="11" width="6" height="6" rx="1" />
+                  <rect x="11" y="11" width="6" height="6" rx="1" />
+                </svg>
+                <span>Cards</span>
+              </button>
+              <button class="view-btn" data-view="timeline" type="button" title="Chronological timeline view">
+                <svg viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M5 4v12M9 6h8M9 10h6M9 14h8" stroke-linecap="round" />
+                  <circle cx="5" cy="6" r="1.5" fill="currentColor" />
+                  <circle cx="5" cy="10" r="1.5" fill="currentColor" />
+                  <circle cx="5" cy="14" r="1.5" fill="currentColor" />
+                </svg>
+                <span>Timeline</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Region / Scope Summary Strip (e.g., Countries / States / WI Regions visited) -->
+        <div class="region-chips" id="region-chips" aria-label="Visited places in this section"></div>
+
+        <!-- Destinations Output (Grid or Timeline) -->
+        <div id="destinations-container" class="destinations-grid" aria-live="polite"></div>
+
+        <!-- Empty State -->
+        <div id="empty-state" class="empty-state hidden">
+          <p class="empty-title">No destinations match your current filters.</p>
+          <p class="empty-sub">Try clearing your search or selecting "All Years".</p>
+          <button type="button" class="btn-secondary" id="clear-filters-btn">Reset Filters</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Erik's Travel Atlas</strong> — Organized across International, United States, and Wisconsin journeys.
+      </div>
+      <div class="footer-meta">
+        Edit <code>data/international.json</code>, <code>data/us.json</code>, or <code>data/wisconsin.json</code> to add new trips, photos, and movies.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Destination Detail Modal -->
+  <div class="modal-backdrop hidden" id="destination-modal" role="dialog" aria-modal="true" aria-labelledby="detail-title">
+    <div class="modal-panel detail-panel">
+      <button class="modal-close-btn" id="close-detail-btn" type="button" aria-label="Close destination details">
+        <svg viewBox="0 0 20 20" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M5 5l10 10M15 5L5 15" stroke-linecap="round" />
+        </svg>
+      </button>
+
+      <div class="detail-hero" id="detail-hero">
+        <img id="detail-cover-img" src="" alt="" />
+        <div class="detail-hero-scrim"></div>
+        <div class="detail-hero-content">
+          <div class="detail-badges">
+            <span class="scope-badge" id="detail-scope-badge"></span>
+            <span class="year-badge" id="detail-year-badge"></span>
+          </div>
+          <h2 class="detail-title" id="detail-title"></h2>
+          <div class="detail-sub-row">
+            <span class="detail-location" id="detail-location"></span>
+            <span class="detail-coords" id="detail-coords"></span>
+            <button type="button" class="btn-map-jump" id="detail-map-jump">Locate on Map</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Detail Section Tabs -->
+      <div class="detail-tabs" role="tablist" aria-label="Destination content sections">
+        <button class="detail-tab active" data-tab="experiences" role="tab" aria-selected="true" type="button">
+          Experiences
+        </button>
+        <button class="detail-tab" data-tab="photos" role="tab" aria-selected="false" type="button">
+          Photos <span class="tab-count" id="detail-photos-count">0</span>
+        </button>
+        <button class="detail-tab" data-tab="movies" role="tab" aria-selected="false" type="button">
+          Movies <span class="tab-count" id="detail-movies-count">0</span>
+        </button>
+      </div>
+
+      <div class="detail-body">
+        <!-- Experiences Tab -->
+        <div class="tab-pane active" id="tab-experiences" role="tabpanel">
+          <div class="trip-meta-strip" id="detail-meta-strip"></div>
+          <div class="experience-story" id="detail-story"></div>
+          <div class="experience-columns">
+            <div class="experience-box">
+              <h3>Trip Highlights</h3>
+              <ul class="highlights-list" id="detail-highlights"></ul>
+            </div>
+            <div class="experience-box">
+              <h3>Favorite Spots &amp; Notes</h3>
+              <div class="spots-list" id="detail-spots"></div>
+            </div>
+          </div>
+          <div class="detail-tags" id="detail-tags"></div>
+        </div>
+
+        <!-- Photos Tab -->
+        <div class="tab-pane" id="tab-photos" role="tabpanel">
+          <div class="photos-grid" id="detail-photos-grid"></div>
+        </div>
+
+        <!-- Movies Tab -->
+        <div class="tab-pane" id="tab-movies" role="tabpanel">
+          <div class="movies-grid" id="detail-movies-grid"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Photo Lightbox -->
+  <div class="lightbox-backdrop hidden" id="photo-lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer">
+    <button class="lightbox-close" id="lightbox-close" type="button" aria-label="Close photo viewer">
+      <svg viewBox="0 0 20 20" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M5 5l10 10M15 5L5 15" stroke-linecap="round" />
+      </svg>
+    </button>
+    <button class="lightbox-nav lightbox-prev" id="lightbox-prev" type="button" aria-label="Previous photo">
+      <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M15 6l-6 6 6 6" stroke-linecap="round" stroke-linejoin="round" />
+      </svg>
+    </button>
+    <figure class="lightbox-figure">
+      <img id="lightbox-img" src="" alt="" />
+      <figcaption class="lightbox-caption">
+        <span id="lightbox-caption-text"></span>
+        <span class="lightbox-meta" id="lightbox-meta"></span>
+      </figcaption>
+    </figure>
+    <button class="lightbox-nav lightbox-next" id="lightbox-next" type="button" aria-label="Next photo">
+      <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M9 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round" />
+      </svg>
+    </button>
+  </div>
+
+  <!-- Video Theater Modal -->
+  <div class="modal-backdrop hidden" id="video-modal" role="dialog" aria-modal="true" aria-labelledby="video-modal-title">
+    <div class="modal-panel video-panel">
+      <div class="video-panel-header">
+        <div>
+          <h3 id="video-modal-title"></h3>
+          <p id="video-modal-desc"></p>
+        </div>
+        <button class="modal-close-inline" id="close-video-btn" type="button" aria-label="Close video player">
+          <svg viewBox="0 0 20 20" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M5 5l10 10M15 5L5 15" stroke-linecap="round" />
+          </svg>
+        </button>
+      </div>
+      <div class="video-stage" id="video-stage"></div>
+    </div>
+  </div>
+
+  <!-- Trip JSON Builder Modal -->
+  <div class="modal-backdrop hidden" id="builder-modal" role="dialog" aria-modal="true" aria-labelledby="builder-title">
+    <div class="modal-panel builder-panel">
+      <div class="builder-header">
+        <div>
+          <h2 id="builder-title">Add a New Destination</h2>
+          <p>Fill out the details below (or click the map for coordinates) to generate ready-to-paste JSON for your travel data files.</p>
+        </div>
+        <button class="modal-close-inline" id="close-builder-btn" type="button" aria-label="Close trip builder">
+          <svg viewBox="0 0 20 20" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M5 5l10 10M15 5L5 15" stroke-linecap="round" />
+          </svg>
+        </button>
+      </div>
+
+      <form id="builder-form" class="builder-form">
+        <div class="form-row">
+          <label>
+            Section
+            <select id="b-section" required>
+              <option value="international">International (data/international.json)</option>
+              <option value="us">United States (data/us.json)</option>
+              <option value="wisconsin">Wisconsin (data/wisconsin.json)</option>
+            </select>
+          </label>
+          <label>
+            Year Visited
+            <input type="number" id="b-year" min="1950" max="2099" value="2026" required />
+          </label>
+        </div>
+
+        <div class="form-row">
+          <label>
+            Destination Name
+            <input type="text" id="b-name" placeholder="e.g., Kyoto, Japan or Door County" required />
+          </label>
+          <label>
+            Region / Country / State
+            <input type="text" id="b-region" placeholder="e.g., Japan, Utah, or Northeast Wisconsin" required />
+          </label>
+        </div>
+
+        <div class="form-row form-row-coords">
+          <label>
+            Latitude
+            <input type="number" step="any" id="b-lat" placeholder="43.0731" required />
+          </label>
+          <label>
+            Longitude
+            <input type="number" step="any" id="b-lng" placeholder="-89.4012" required />
+          </label>
+          <button type="button" class="btn-secondary pick-coords-btn" id="pick-coords-btn">
+            Pick on Map
+          </button>
+        </div>
+
+        <div class="form-row">
+          <label>
+            Visit Dates
+            <input type="text" id="b-dates" placeholder="e.g., October 2026 · 6 days" />
+          </label>
+          <label>
+            Tags (comma-separated)
+            <input type="text" id="b-tags" placeholder="Hiking, Coastline, Food" />
+          </label>
+        </div>
+
+        <label>
+          Short Summary
+          <input type="text" id="b-summary" placeholder="One-sentence highlight of the trip..." />
+        </label>
+
+        <label>
+          Experience Notes
+          <textarea id="b-story" rows="3" placeholder="Share your memories, favorite moments, and stories from this place..."></textarea>
+        </label>
+
+        <div class="builder-output-wrap">
+          <div class="builder-output-head">
+            <span id="builder-target-file">Paste into <code>data/international.json</code></span>
+            <button type="button" class="btn-primary btn-sm" id="copy-json-btn">Copy JSON</button>
+          </div>
+          <pre class="builder-code"><code id="builder-json-output"></code></pre>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Leaflet JS -->
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+  <!-- App Entry -->
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

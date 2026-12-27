@@ -1,0 +1,1291 @@
+[
+  {
+    "id": "las-vegas-nevada-2026",
+    "name": "Las Vegas",
+    "region": "Nevada",
+    "year": 2026,
+    "dates": "2014 \u2013 2026 (9 years)",
+    "duration": "Multiple trips",
+    "travelStyle": "City & Desert Hub",
+    "coordinates": {
+      "lat": 36.1114,
+      "lng": -115.1744
+    },
+    "coverImage": "https://images.unsplash.com/photo-1605833556294-ea5c7a74f57d?auto=format&fit=crop&w=1200&q=80",
+    "summary": "A frequent Southwest hub visited across nine different years from 2014 through December 2026.",
+    "story": [
+      "From neon evenings on the Strip to launching road trips into southern Utah and the Grand Canyon, Las Vegas has been a recurring stop across nine separate years."
+    ],
+    "highlights": [
+      "Visited across 9 years (2014\u20132026)",
+      "Gateway to Zion, Bryce, and the Mojave",
+      "Dining, shows, and desert sunsets"
+    ],
+    "favoriteSpots": [
+      {
+        "name": "Add Favorite Spot",
+        "type": "Memory",
+        "note": "Edit data/us.json to record your favorite places in Las Vegas."
+      }
+    ],
+    "tags": [
+      "City",
+      "Desert",
+      "Road Trip"
+    ],
+    "photos": [
+      {
+        "src": "https://images.unsplash.com/photo-1605833556294-ea5c7a74f57d?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Las Vegas \u2014 replace with your personal photos in media/us/las-vegas-nevada-2026/photos/",
+        "date": "2014 \u2013 2026 (9 years)"
+      }
+    ],
+    "movies": [
+      {
+        "title": "Las Vegas Highlight Reel",
+        "type": "template",
+        "src": "",
+        "poster": "https://images.unsplash.com/photo-1605833556294-ea5c7a74f57d?auto=format&fit=crop&w=1200&q=80",
+        "duration": "2:00",
+        "description": "Drop a .mp4 in media/us/las-vegas-nevada-2026/movies/ or link a YouTube/Vimeo video in data/us.json."
+      }
+    ],
+    "yearsVisited": [
+      2026,
+      2024,
+      2023,
+      2019,
+      2018,
+      2017,
+      2016,
+      2015,
+      2014
+    ]
+  },
+  {
+    "id": "baltimore-dc-maryland-2026",
+    "name": "Baltimore & Washington, D.C.",
+    "region": "Maryland",
+    "year": 2026,
+    "dates": "2021 \u2013 2026 (6 years)",
+    "duration": "Multiple trips",
+    "travelStyle": "Mid-Atlantic",
+    "coordinates": {
+      "lat": 39.2744,
+      "lng": -76.6017
+    },
+    "coverImage": "https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=1200&q=80",
+    "summary": "Regular East Coast visits spanning Baltimore's harbor neighborhoods and day trips into Washington, D.C.",
+    "story": [
+      "A cherished East Coast destination visited every single year from 2021 through 2026, with hundreds of hours exploring Baltimore and excursions to D.C. and the Chesapeake Bay."
+    ],
+    "highlights": [
+      "Visited every year from 2021 to 2026",
+      "Inner Harbor and historic Baltimore neighborhoods",
+      "Easy excursions to Washington, D.C."
+    ],
+    "favoriteSpots": [
+      {
+        "name": "Add Favorite Spot",
+        "type": "Memory",
+        "note": "Edit data/us.json to record your favorite places in Baltimore & Washington, D.C.."
+      }
+    ],
+    "tags": [
+      "City",
+      "East Coast",
+      "History"
+    ],
+    "photos": [
+      {
+        "src": "https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Baltimore & Washington, D.C. \u2014 replace with your personal photos in media/us/baltimore-dc-maryland-2026/photos/",
+        "date": "2021 \u2013 2026 (6 years)"
+      }
+    ],
+    "movies": [
+      {
+        "title": "Baltimore & Washington, D.C. Highlight Reel",
+        "type": "template",
+        "src": "",
+        "poster": "https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=1200&q=80",
+        "duration": "2:00",
+        "description": "Drop a .mp4 in media/us/baltimore-dc-maryland-2026/movies/ or link a YouTube/Vimeo video in data/us.json."
+      }
+    ],
+    "yearsVisited": [
+      2026,
+      2025,
+      2024,
+      2023,
+      2022,
+      2021
+    ]
+  },
+  {
+    "id": "ocean-city-maryland-2026",
+    "name": "Ocean City & Delmarva Coast",
+    "region": "Maryland",
+    "year": 2026,
+    "dates": "Aug 2023 & Aug 2026",
+    "duration": "2 trips",
+    "travelStyle": "Atlantic Beach",
+    "coordinates": {
+      "lat": 38.3624,
+      "lng": -75.0977
+    },
+    "coverImage": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=80",
+    "summary": "Late-summer Atlantic beach getaways along Maryland's Eastern Shore and Ocean City boardwalk.",
+    "story": [
+      "Two August beach trips (2023 and 2026) enjoying Atlantic surf, boardwalk strolls, and Chesapeake bridge crossings."
+    ],
+    "highlights": [
+      "Atlantic ocean beaches and boardwalk",
+      "Visited in August 2023 and August 2026",
+      "Eastern Shore coastal drive"
+    ],
+    "favoriteSpots": [
+      {
+        "name": "Add Favorite Spot",
+        "type": "Memory",
+        "note": "Edit data/us.json to record your favorite places in Ocean City & Delmarva Coast."
+      }
+    ],
+    "tags": [
+      "Coastline",
+      "East Coast",
+      "Summer"
+    ],
+    "photos": [
+      {
+        "src": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Ocean City & Delmarva Coast \u2014 replace with your personal photos in media/us/ocean-city-maryland-2026/photos/",
+        "date": "Aug 2023 & Aug 2026"
+      }
+    ],
+    "movies": [
+      {
+        "title": "Ocean City & Delmarva Coast Highlight Reel",
+        "type": "template",
+        "src": "",
+        "poster": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=80",
+        "duration": "2:00",
+        "description": "Drop a .mp4 in media/us/ocean-city-maryland-2026/movies/ or link a YouTube/Vimeo video in data/us.json."
+      }
+    ],
+    "yearsVisited": [
+      2026,
+      2023
+    ]
+  },
+  {
+    "id": "houston-texas-2026",
+    "name": "Houston",
+    "region": "Texas",
+    "year": 2026,
+    "dates": "Apr 2023 \u2013 May 2026 (4 years)",
+    "duration": "4 annual trips",
+    "travelStyle": "Annual Spring Trip",
+    "coordinates": {
+      "lat": 29.7907,
+      "lng": -95.3561
+    },
+    "coverImage": "https://images.unsplash.com/photo-1530089711124-9ca31fb9e823?auto=format&fit=crop&w=1200&q=80",
+    "summary": "Four consecutive spring trips to Houston (2023\u20132026) \u2014 robotics, Space City energy, and Texas barbecue.",
+    "story": [
+      "An annual April tradition from 2023 through 2026, spending over 300 hours exploring downtown Houston, local restaurants, and major spring events."
+    ],
+    "highlights": [
+      "Four consecutive annual spring trips (2023\u20132026)",
+      "Downtown Houston and Discovery Green",
+      "Texas barbecue and Space City sights"
+    ],
+    "favoriteSpots": [
+      {
+        "name": "Add Favorite Spot",
+        "type": "Memory",
+        "note": "Edit data/us.json to record your favorite places in Houston."
+      }
+    ],
+    "tags": [
+      "City",
+      "Annual Trip",
+      "Food"
+    ],
+    "photos": [
+      {
+        "src": "https://images.unsplash.com/photo-1530089711124-9ca31fb9e823?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Houston \u2014 replace with your personal photos in media/us/houston-texas-2026/photos/",
+        "date": "Apr 2023 \u2013 May 2026 (4 years)"
+      }
+    ],
+    "movies": [
+      {
+        "title": "Houston Highlight Reel",
+        "type": "template",
+        "src": "",
+        "poster": "https://images.unsplash.com/photo-1530089711124-9ca31fb9e823?auto=format&fit=crop&w=1200&q=80",
+        "duration": "2:00",
+        "description": "Drop a .mp4 in media/us/houston-texas-2026/movies/ or link a YouTube/Vimeo video in data/us.json."
+      }
+    ],
+    "yearsVisited": [
+      2026,
+      2025,
+      2024,
+      2023
+    ]
+  },
+  {
+    "id": "bozeman-montana-2025",
+    "name": "Bozeman & Southwest Montana",
+    "region": "Montana",
+    "year": 2025,
+    "dates": "Sep 5 \u2013 15, 2025",
+    "duration": "10 days",
+    "travelStyle": "Mountain West Road Trip",
+    "coordinates": {
+      "lat": 45.7233,
+      "lng": -111.0057
+    },
+    "coverImage": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1200&q=80",
+    "summary": "Ten golden September days based in Bozeman surrounded by the Bridger and Gallatin mountain ranges.",
+    "story": [
+      "The centerpiece of an epic September 2025 Western road trip \u2014 spending ten days in Bozeman and the Gallatin Valley before heading north to Flathead Lake and Glacier."
+    ],
+    "highlights": [
+      "10 days in Bozeman and the Gallatin Valley",
+      "Big Sky mountain vistas",
+      "Part of a multi-state September 2025 road trip"
+    ],
+    "favoriteSpots": [
+      {
+        "name": "Add Favorite Spot",
+        "type": "Memory",
+        "note": "Edit data/us.json to record your favorite places in Bozeman & Southwest Montana."
+      }
+    ],
+    "tags": [
+      "Mountains",
+      "Road Trip",
+      "Nature"
+    ],
+    "photos": [
+      {
+        "src": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Bozeman & Southwest Montana \u2014 replace with your personal photos in media/us/bozeman-montana-2025/photos/",
+        "date": "Sep 5 \u2013 15, 2025"
+      }
+    ],
+    "movies": [
+      {
+        "title": "Bozeman & Southwest Montana Highlight Reel",
+        "type": "template",
+        "src": "",
+        "poster": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1200&q=80",
+        "duration": "2:00",
+        "description": "Drop a .mp4 in media/us/bozeman-montana-2025/movies/ or link a YouTube/Vimeo video in data/us.json."
+      }
+    ]
+  },
+  {
+    "id": "glacier-flathead-montana-2025",
+    "name": "Flathead Lake & Glacier National Park",
+    "region": "Montana",
+    "year": 2025,
+    "dates": "Sep 15 \u2013 20, 2025",
+    "duration": "5 days",
+    "travelStyle": "National Park & Lakes",
+    "coordinates": {
+      "lat": 47.9957,
+      "lng": -114.2237
+    },
+    "coverImage": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1200&q=80",
+    "summary": "Five days exploring Flathead Lake, Whitefish, and the alpine passes of Glacier National Park.",
+    "story": [
+      "Continuing north from Bozeman in mid-September 2025 to stay along Flathead Lake and drive into Glacier National Park's towering glacial valleys."
+    ],
+    "highlights": [
+      "Glacier National Park alpine scenery",
+      "Flathead Lake shoreline",
+      "Crisp September mountain weather"
+    ],
+    "favoriteSpots": [
+      {
+        "name": "Add Favorite Spot",
+        "type": "Memory",
+        "note": "Edit data/us.json to record your favorite places in Flathead Lake & Glacier National Park."
+      }
+    ],
+    "tags": [
+      "National Park",
+      "Mountains",
+      "Road Trip"
+    ],
+    "photos": [
+      {
+        "src": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Flathead Lake & Glacier National Park \u2014 replace with your personal photos in media/us/glacier-flathead-montana-2025/photos/",
+        "date": "Sep 15 \u2013 20, 2025"
+      }
+    ],
+    "movies": [
+      {
+        "title": "Flathead Lake & Glacier National Park Highlight Reel",
+        "type": "template",
+        "src": "",
+        "poster": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1200&q=80",
+        "duration": "2:00",
+        "description": "Drop a .mp4 in media/us/glacier-flathead-montana-2025/movies/ or link a YouTube/Vimeo video in data/us.json."
+      }
+    ]
+  },
+  {
+    "id": "coeur-dalene-idaho-2025",
+    "name": "Coeur d'Alene",
+    "region": "Idaho",
+    "year": 2025,
+    "dates": "Sep 20 \u2013 22, 2025",
+    "duration": "3 days",
+    "travelStyle": "Lake & Pines",
+    "coordinates": {
+      "lat": 47.7178,
+      "lng": -116.8068
+    },
+    "coverImage": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1200&q=80",
+    "summary": "Three days in Northern Idaho's lakeside resort town surrounded by ponderosa pines.",
+    "story": [
+      "Crossing west from Montana into the Idaho Panhandle for a peaceful three-day lakeside stop in Coeur d'Alene before looping south through Idaho and Colorado."
+    ],
+    "highlights": [
+      "Lake Coeur d'Alene waterfront",
+      "Pine-lined mountain scenery",
+      "Idaho Panhandle stop on the 2025 Western loop"
+    ],
+    "favoriteSpots": [
+      {
+        "name": "Add Favorite Spot",
+        "type": "Memory",
+        "note": "Edit data/us.json to record your favorite places in Coeur d'Alene."
+      }
+    ],
+    "tags": [
+      "Lake",
+      "Road Trip",
+      "Nature"
+    ],
+    "photos": [
+      {
+        "src": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Coeur d'Alene \u2014 replace with your personal photos in media/us/coeur-dalene-idaho-2025/photos/",
+        "date": "Sep 20 \u2013 22, 2025"
+      }
+    ],
+    "movies": [
+      {
+        "title": "Coeur d'Alene Highlight Reel",
+        "type": "template",
+        "src": "",
+        "poster": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1200&q=80",
+        "duration": "2:00",
+        "description": "Drop a .mp4 in media/us/coeur-dalene-idaho-2025/movies/ or link a YouTube/Vimeo video in data/us.json."
+      }
+    ]
+  },
+  {
+    "id": "theodore-roosevelt-nd-2025",
+    "name": "Theodore Roosevelt NP & Badlands",
+    "region": "North Dakota",
+    "year": 2025,
+    "dates": "Sep 3 \u2013 4, 2025",
+    "duration": "2 days",
+    "travelStyle": "National Park & Badlands",
+    "coordinates": {
+      "lat": 46.9045,
+      "lng": -102.9898
+    },
+    "coverImage": "https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=1200&q=80",
+    "summary": "Painted badlands canyons and wild bison along the westbound drive toward Montana.",
+    "story": [
+      "A two-day badlands stop near Dickinson and Medora on the westbound leg of the September 2025 road trip across the Northern Plains."
+    ],
+    "highlights": [
+      "Rugged North Dakota Badlands",
+      "Wildlife and wide-open prairie skies",
+      "Westbound kickoff to the Montana trip"
+    ],
+    "favoriteSpots": [
+      {
+        "name": "Add Favorite Spot",
+        "type": "Memory",
+        "note": "Edit data/us.json to record your favorite places in Theodore Roosevelt NP & Badlands."
+      }
+    ],
+    "tags": [
+      "National Park",
+      "Road Trip",
+      "Nature"
+    ],
+    "photos": [
+      {
+        "src": "https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Theodore Roosevelt NP & Badlands \u2014 replace with your personal photos in media/us/theodore-roosevelt-nd-2025/photos/",
+        "date": "Sep 3 \u2013 4, 2025"
+      }
+    ],
+    "movies": [
+      {
+        "title": "Theodore Roosevelt NP & Badlands Highlight Reel",
+        "type": "template",
+        "src": "",
+        "poster": "https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=1200&q=80",
+        "duration": "2:00",
+        "description": "Drop a .mp4 in media/us/theodore-roosevelt-nd-2025/movies/ or link a YouTube/Vimeo video in data/us.json."
+      }
+    ]
+  },
+  {
+    "id": "boulder-denver-colorado-2025",
+    "name": "Boulder, Denver & Front Range",
+    "region": "Colorado",
+    "year": 2025,
+    "dates": "2013, 2015 & Sep\u2013Oct 2025",
+    "duration": "3 trips",
+    "travelStyle": "Rocky Mountain Foothills",
+    "coordinates": {
+      "lat": 39.9543,
+      "lng": -105.229
+    },
+    "coverImage": "https://images.unsplash.com/photo-1503614472-8c93d56e92ce?auto=format&fit=crop&w=1200&q=80",
+    "summary": "Flatirons views, Front Range trails, and repeated returns to Boulder, Fort Collins, and Denver.",
+    "story": [
+      "Visited across three different years \u2014 2013, 2015, and a long autumn stay in September\u2013October 2025 looping back from Montana and Idaho."
+    ],
+    "highlights": [
+      "Boulder Flatirons and Pearl Street",
+      "Colorado Springs & Pikes Peak region",
+      "Fort Collins and Front Range scenic drives"
+    ],
+    "favoriteSpots": [
+      {
+        "name": "Add Favorite Spot",
+        "type": "Memory",
+        "note": "Edit data/us.json to record your favorite places in Boulder, Denver & Front Range."
+      }
+    ],
+    "tags": [
+      "Mountains",
+      "City",
+      "Road Trip"
+    ],
+    "photos": [
+      {
+        "src": "https://images.unsplash.com/photo-1503614472-8c93d56e92ce?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Boulder, Denver & Front Range \u2014 replace with your personal photos in media/us/boulder-denver-colorado-2025/photos/",
+        "date": "2013, 2015 & Sep\u2013Oct 2025"
+      }
+    ],
+    "movies": [
+      {
+        "title": "Boulder, Denver & Front Range Highlight Reel",
+        "type": "template",
+        "src": "",
+        "poster": "https://images.unsplash.com/photo-1503614472-8c93d56e92ce?auto=format&fit=crop&w=1200&q=80",
+        "duration": "2:00",
+        "description": "Drop a .mp4 in media/us/boulder-denver-colorado-2025/movies/ or link a YouTube/Vimeo video in data/us.json."
+      }
+    ],
+    "yearsVisited": [
+      2025,
+      2015,
+      2013
+    ]
+  },
+  {
+    "id": "aspen-colorado-2017",
+    "name": "Aspen & Colorado Springs",
+    "region": "Colorado",
+    "year": 2017,
+    "dates": "Jul 22 \u2013 25, 2017",
+    "duration": "4 days",
+    "travelStyle": "High Rockies",
+    "coordinates": {
+      "lat": 39.1861,
+      "lng": -106.8123
+    },
+    "coverImage": "https://images.unsplash.com/photo-1503614472-8c93d56e92ce?auto=format&fit=crop&w=1200&q=80",
+    "summary": "High-altitude summer passes through Aspen, Glenwood Springs, and Pikes Peak country.",
+    "story": [
+      "A July 2017 Rocky Mountain road trip winding through Aspen's alpine valleys, crossing the Continental Divide, and staying near Colorado Springs."
+    ],
+    "highlights": [
+      "Aspen summer mountain trails",
+      "High-elevation mountain pass drives",
+      "Colorado Springs and Garden of the Gods"
+    ],
+    "favoriteSpots": [
+      {
+        "name": "Add Favorite Spot",
+        "type": "Memory",
+        "note": "Edit data/us.json to record your favorite places in Aspen & Colorado Springs."
+      }
+    ],
+    "tags": [
+      "Mountains",
+      "Road Trip",
+      "Summer"
+    ],
+    "photos": [
+      {
+        "src": "https://images.unsplash.com/photo-1503614472-8c93d56e92ce?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Aspen & Colorado Springs \u2014 replace with your personal photos in media/us/aspen-colorado-2017/photos/",
+        "date": "Jul 22 \u2013 25, 2017"
+      }
+    ],
+    "movies": [
+      {
+        "title": "Aspen & Colorado Springs Highlight Reel",
+        "type": "template",
+        "src": "",
+        "poster": "https://images.unsplash.com/photo-1503614472-8c93d56e92ce?auto=format&fit=crop&w=1200&q=80",
+        "duration": "2:00",
+        "description": "Drop a .mp4 in media/us/aspen-colorado-2017/movies/ or link a YouTube/Vimeo video in data/us.json."
+      }
+    ],
+    "yearsVisited": [
+      2025,
+      2017
+    ]
+  },
+  {
+    "id": "cape-cod-massachusetts-2022",
+    "name": "Cape Cod",
+    "region": "Massachusetts",
+    "year": 2022,
+    "dates": "Aug 11 \u2013 14, 2022",
+    "duration": "4 days",
+    "travelStyle": "New England Coast",
+    "coordinates": {
+      "lat": 41.8364,
+      "lng": -70.0092
+    },
+    "coverImage": "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=1200&q=80",
+    "summary": "Four summer days along the sandy dunes, lighthouses, and seaside towns of Outer Cape Cod.",
+    "story": [
+      "After driving down from Quebec and Vermont in August 2022, we spent four sunny days exploring Cape Cod's National Seashore beaches and harbors."
+    ],
+    "highlights": [
+      "Cape Cod National Seashore dunes",
+      "Coastal villages and seafood shacks",
+      "Highlight of the August 2022 Northeast road trip"
+    ],
+    "favoriteSpots": [
+      {
+        "name": "Add Favorite Spot",
+        "type": "Memory",
+        "note": "Edit data/us.json to record your favorite places in Cape Cod."
+      }
+    ],
+    "tags": [
+      "Coastline",
+      "East Coast",
+      "Road Trip"
+    ],
+    "photos": [
+      {
+        "src": "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Cape Cod \u2014 replace with your personal photos in media/us/cape-cod-massachusetts-2022/photos/",
+        "date": "Aug 11 \u2013 14, 2022"
+      }
+    ],
+    "movies": [
+      {
+        "title": "Cape Cod Highlight Reel",
+        "type": "template",
+        "src": "",
+        "poster": "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=1200&q=80",
+        "duration": "2:00",
+        "description": "Drop a .mp4 in media/us/cape-cod-massachusetts-2022/movies/ or link a YouTube/Vimeo video in data/us.json."
+      }
+    ]
+  },
+  {
+    "id": "burlington-vermont-2022",
+    "name": "Burlington & Lake Champlain",
+    "region": "Vermont",
+    "year": 2022,
+    "dates": "Nov 2018 & Aug 2022",
+    "duration": "2 trips",
+    "travelStyle": "Green Mountains & Lake",
+    "coordinates": {
+      "lat": 44.4404,
+      "lng": -73.218
+    },
+    "coverImage": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1200&q=80",
+    "summary": "Lake Champlain sunsets, Green Mountain drives, and two memorable visits to Burlington.",
+    "story": [
+      "Visited in both crisp November 2018 and warm August 2022 \u2014 enjoying Burlington's waterfront bike path, Church Street, and views across Lake Champlain to the Adirondacks."
+    ],
+    "highlights": [
+      "Lake Champlain sunsets",
+      "Two seasonal visits (2018 & 2022)",
+      "Gateway between Quebec and New England"
+    ],
+    "favoriteSpots": [
+      {
+        "name": "Add Favorite Spot",
+        "type": "Memory",
+        "note": "Edit data/us.json to record your favorite places in Burlington & Lake Champlain."
+      }
+    ],
+    "tags": [
+      "Lake",
+      "East Coast",
+      "Road Trip"
+    ],
+    "photos": [
+      {
+        "src": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Burlington & Lake Champlain \u2014 replace with your personal photos in media/us/burlington-vermont-2022/photos/",
+        "date": "Nov 2018 & Aug 2022"
+      }
+    ],
+    "movies": [
+      {
+        "title": "Burlington & Lake Champlain Highlight Reel",
+        "type": "template",
+        "src": "",
+        "poster": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1200&q=80",
+        "duration": "2:00",
+        "description": "Drop a .mp4 in media/us/burlington-vermont-2022/movies/ or link a YouTube/Vimeo video in data/us.json."
+      }
+    ],
+    "yearsVisited": [
+      2022,
+      2018
+    ]
+  },
+  {
+    "id": "miami-everglades-florida-2018",
+    "name": "Miami Beach & The Everglades",
+    "region": "Florida",
+    "year": 2018,
+    "dates": "Mar 30 \u2013 Apr 3, 2018",
+    "duration": "5 days",
+    "travelStyle": "Coastal & Wetlands",
+    "coordinates": {
+      "lat": 25.8579,
+      "lng": -80.1392
+    },
+    "coverImage": "https://images.unsplash.com/photo-1535498730771-e735b998cd64?auto=format&fit=crop&w=1200&q=80",
+    "summary": "Art Deco oceanfront in Miami Beach paired with an excursion deep into Everglades National Park.",
+    "story": [
+      "A warm spring getaway in late March and early April 2018 combining Miami Beach's turquoise water with wildlife spotting in the Everglades."
+    ],
+    "highlights": [
+      "Miami Beach boardwalk and Art Deco architecture",
+      "Everglades National Park wetland excursion",
+      "Spring sunshine escape from Wisconsin"
+    ],
+    "favoriteSpots": [
+      {
+        "name": "Add Favorite Spot",
+        "type": "Memory",
+        "note": "Edit data/us.json to record your favorite places in Miami Beach & The Everglades."
+      }
+    ],
+    "tags": [
+      "Coastline",
+      "National Park",
+      "City"
+    ],
+    "photos": [
+      {
+        "src": "https://images.unsplash.com/photo-1535498730771-e735b998cd64?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Miami Beach & The Everglades \u2014 replace with your personal photos in media/us/miami-everglades-florida-2018/photos/",
+        "date": "Mar 30 \u2013 Apr 3, 2018"
+      }
+    ],
+    "movies": [
+      {
+        "title": "Miami Beach & The Everglades Highlight Reel",
+        "type": "template",
+        "src": "",
+        "poster": "https://images.unsplash.com/photo-1535498730771-e735b998cd64?auto=format&fit=crop&w=1200&q=80",
+        "duration": "2:00",
+        "description": "Drop a .mp4 in media/us/miami-everglades-florida-2018/movies/ or link a YouTube/Vimeo video in data/us.json."
+      }
+    ]
+  },
+  {
+    "id": "nyc-new-york-2017",
+    "name": "New York City",
+    "region": "New York",
+    "year": 2017,
+    "dates": "2014 \u2013 2017 (4 years)",
+    "duration": "Multiple trips",
+    "travelStyle": "Metropolis",
+    "coordinates": {
+      "lat": 40.7377,
+      "lng": -73.9683
+    },
+    "coverImage": "https://images.unsplash.com/photo-1496442226666-8d4d0e62e6e9?auto=format&fit=crop&w=1200&q=80",
+    "summary": "Four years of visits to Manhattan and Brooklyn \u2014 skylines, parks, and world-class food.",
+    "story": [
+      "Repeated trips to New York City between 2014 and 2017 exploring Manhattan's neighborhoods, museums, and waterfronts."
+    ],
+    "highlights": [
+      "Visited in 2014, 2015, 2016, and 2017",
+      "Iconic skyline and neighborhood walks",
+      "East Coast hub"
+    ],
+    "favoriteSpots": [
+      {
+        "name": "Add Favorite Spot",
+        "type": "Memory",
+        "note": "Edit data/us.json to record your favorite places in New York City."
+      }
+    ],
+    "tags": [
+      "City",
+      "East Coast",
+      "Food"
+    ],
+    "photos": [
+      {
+        "src": "https://images.unsplash.com/photo-1496442226666-8d4d0e62e6e9?auto=format&fit=crop&w=1200&q=80",
+        "caption": "New York City \u2014 replace with your personal photos in media/us/nyc-new-york-2017/photos/",
+        "date": "2014 \u2013 2017 (4 years)"
+      }
+    ],
+    "movies": [
+      {
+        "title": "New York City Highlight Reel",
+        "type": "template",
+        "src": "",
+        "poster": "https://images.unsplash.com/photo-1496442226666-8d4d0e62e6e9?auto=format&fit=crop&w=1200&q=80",
+        "duration": "2:00",
+        "description": "Drop a .mp4 in media/us/nyc-new-york-2017/movies/ or link a YouTube/Vimeo video in data/us.json."
+      }
+    ],
+    "yearsVisited": [
+      2017,
+      2016,
+      2015,
+      2014
+    ]
+  },
+  {
+    "id": "puerto-rico-2016",
+    "name": "Puerto Rico (East Coast & El Yunque)",
+    "region": "Puerto Rico",
+    "year": 2016,
+    "dates": "Mar 28 \u2013 Apr 2, 2016",
+    "duration": "6 days",
+    "travelStyle": "Tropical Island",
+    "coordinates": {
+      "lat": 18.1707,
+      "lng": -65.8181
+    },
+    "coverImage": "https://images.unsplash.com/photo-1548574505-5e239809ee19?auto=format&fit=crop&w=1200&q=80",
+    "summary": "Six spring days on Puerto Rico's lush eastern coast near El Yunque rainforest and Humacao.",
+    "story": [
+      "Spring 2016 island escape exploring Puerto Rico's eastern beaches, rainforest trails, and coastal towns."
+    ],
+    "highlights": [
+      "Eastern Puerto Rico coastline",
+      "El Yunque tropical rainforest nearby",
+      "Spring Caribbean getaway"
+    ],
+    "favoriteSpots": [
+      {
+        "name": "Add Favorite Spot",
+        "type": "Memory",
+        "note": "Edit data/us.json to record your favorite places in Puerto Rico (East Coast & El Yunque)."
+      }
+    ],
+    "tags": [
+      "Islands",
+      "Coastline",
+      "Nature"
+    ],
+    "photos": [
+      {
+        "src": "https://images.unsplash.com/photo-1548574505-5e239809ee19?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Puerto Rico (East Coast & El Yunque) \u2014 replace with your personal photos in media/us/puerto-rico-2016/photos/",
+        "date": "Mar 28 \u2013 Apr 2, 2016"
+      }
+    ],
+    "movies": [
+      {
+        "title": "Puerto Rico (East Coast & El Yunque) Highlight Reel",
+        "type": "template",
+        "src": "",
+        "poster": "https://images.unsplash.com/photo-1548574505-5e239809ee19?auto=format&fit=crop&w=1200&q=80",
+        "duration": "2:00",
+        "description": "Drop a .mp4 in media/us/puerto-rico-2016/movies/ or link a YouTube/Vimeo video in data/us.json."
+      }
+    ]
+  },
+  {
+    "id": "st-george-zion-utah-2019",
+    "name": "St. George, Zion & Cedar City",
+    "region": "Utah",
+    "year": 2019,
+    "dates": "2014, 2015, 2016 & 2019",
+    "duration": "4 years",
+    "travelStyle": "Red Rock Country",
+    "coordinates": {
+      "lat": 37.133,
+      "lng": -113.5018
+    },
+    "coverImage": "https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=1200&q=80",
+    "summary": "Over 580 hours across four years exploring southern Utah's red sandstone canyons, Zion, and Bryce.",
+    "story": [
+      "Southern Utah is one of the most-visited corners of the US map \u2014 with repeated trips to St. George, Cedar City, Zion National Park, and Bryce Canyon between 2014 and 2019."
+    ],
+    "highlights": [
+      "Visited across 2014, 2015, 2016, and 2019",
+      "Zion National Park & Bryce Canyon",
+      "Red rock desert landscapes around St. George"
+    ],
+    "favoriteSpots": [
+      {
+        "name": "Add Favorite Spot",
+        "type": "Memory",
+        "note": "Edit data/us.json to record your favorite places in St. George, Zion & Cedar City."
+      }
+    ],
+    "tags": [
+      "National Park",
+      "Desert",
+      "Hiking",
+      "Road Trip"
+    ],
+    "photos": [
+      {
+        "src": "https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=1200&q=80",
+        "caption": "St. George, Zion & Cedar City \u2014 replace with your personal photos in media/us/st-george-zion-utah-2019/photos/",
+        "date": "2014, 2015, 2016 & 2019"
+      }
+    ],
+    "movies": [
+      {
+        "title": "St. George, Zion & Cedar City Highlight Reel",
+        "type": "template",
+        "src": "",
+        "poster": "https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=1200&q=80",
+        "duration": "2:00",
+        "description": "Drop a .mp4 in media/us/st-george-zion-utah-2019/movies/ or link a YouTube/Vimeo video in data/us.json."
+      }
+    ],
+    "yearsVisited": [
+      2019,
+      2016,
+      2015,
+      2014
+    ]
+  },
+  {
+    "id": "grand-canyon-arizona-2015",
+    "name": "Grand Canyon South Rim",
+    "region": "Arizona",
+    "year": 2015,
+    "dates": "Oct 3 \u2013 4, 2015",
+    "duration": "2 days",
+    "travelStyle": "National Park",
+    "coordinates": {
+      "lat": 36.0543,
+      "lng": -112.1196
+    },
+    "coverImage": "https://images.unsplash.com/photo-1474044159687-1ee9f3a51722?auto=format&fit=crop&w=1200&q=80",
+    "summary": "Standing along the South Rim gazing down into a mile of layered desert geology.",
+    "story": [
+      "An October 2015 Southwest excursion to the Grand Canyon's South Rim, taking in sweeping canyon overlooks under clear autumn desert skies."
+    ],
+    "highlights": [
+      "South Rim panoramic viewpoints",
+      "Autumn desert light",
+      "Paired with southern Utah travels"
+    ],
+    "favoriteSpots": [
+      {
+        "name": "Add Favorite Spot",
+        "type": "Memory",
+        "note": "Edit data/us.json to record your favorite places in Grand Canyon South Rim."
+      }
+    ],
+    "tags": [
+      "National Park",
+      "Desert",
+      "Road Trip"
+    ],
+    "photos": [
+      {
+        "src": "https://images.unsplash.com/photo-1474044159687-1ee9f3a51722?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Grand Canyon South Rim \u2014 replace with your personal photos in media/us/grand-canyon-arizona-2015/photos/",
+        "date": "Oct 3 \u2013 4, 2015"
+      }
+    ],
+    "movies": [
+      {
+        "title": "Grand Canyon South Rim Highlight Reel",
+        "type": "template",
+        "src": "",
+        "poster": "https://images.unsplash.com/photo-1474044159687-1ee9f3a51722?auto=format&fit=crop&w=1200&q=80",
+        "duration": "2:00",
+        "description": "Drop a .mp4 in media/us/grand-canyon-arizona-2015/movies/ or link a YouTube/Vimeo video in data/us.json."
+      }
+    ]
+  },
+  {
+    "id": "san-diego-california-2015",
+    "name": "San Diego",
+    "region": "California",
+    "year": 2015,
+    "dates": "Apr 5 \u2013 8, 2015",
+    "duration": "4 days",
+    "travelStyle": "Pacific Coast",
+    "coordinates": {
+      "lat": 32.7821,
+      "lng": -117.2517
+    },
+    "coverImage": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=80",
+    "summary": "Four spring days along Mission Bay, Pacific beaches, and sunny Southern California.",
+    "story": [
+      "April 2015 getaway to San Diego's coast, enjoying Mission Beach, ocean breezes, and coastal views."
+    ],
+    "highlights": [
+      "Mission Bay and Pacific beaches",
+      "Sunny April California weather",
+      "Coastal drive north toward Nevada"
+    ],
+    "favoriteSpots": [
+      {
+        "name": "Add Favorite Spot",
+        "type": "Memory",
+        "note": "Edit data/us.json to record your favorite places in San Diego."
+      }
+    ],
+    "tags": [
+      "Coastline",
+      "City",
+      "West Coast"
+    ],
+    "photos": [
+      {
+        "src": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=80",
+        "caption": "San Diego \u2014 replace with your personal photos in media/us/san-diego-california-2015/photos/",
+        "date": "Apr 5 \u2013 8, 2015"
+      }
+    ],
+    "movies": [
+      {
+        "title": "San Diego Highlight Reel",
+        "type": "template",
+        "src": "",
+        "poster": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=80",
+        "duration": "2:00",
+        "description": "Drop a .mp4 in media/us/san-diego-california-2015/movies/ or link a YouTube/Vimeo video in data/us.json."
+      }
+    ]
+  },
+  {
+    "id": "chicago-illinois-2026",
+    "name": "Chicago",
+    "region": "Illinois",
+    "year": 2026,
+    "dates": "2013 \u2013 2026 (12 years)",
+    "duration": "Frequent trips",
+    "travelStyle": "Midwest Metropolis",
+    "coordinates": {
+      "lat": 41.9274,
+      "lng": -87.7549
+    },
+    "coverImage": "https://images.unsplash.com/photo-1494522855154-9297ac14b55f?auto=format&fit=crop&w=1200&q=80",
+    "summary": "Countless trips south along Lake Michigan to Chicago's neighborhoods, lakefront, and global gateway.",
+    "story": [
+      "Just down the Lake Michigan shore from Milwaukee, Chicago has been a regular destination for food, culture, lakefront walks, and international departures across twelve years."
+    ],
+    "highlights": [
+      "Visited across 12 years (2013\u20132026)",
+      "Lakefront trail and architecture",
+      "Neighborhood dining and museums"
+    ],
+    "favoriteSpots": [
+      {
+        "name": "Add Favorite Spot",
+        "type": "Memory",
+        "note": "Edit data/us.json to record your favorite places in Chicago."
+      }
+    ],
+    "tags": [
+      "City",
+      "Great Lakes",
+      "Food"
+    ],
+    "photos": [
+      {
+        "src": "https://images.unsplash.com/photo-1494522855154-9297ac14b55f?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Chicago \u2014 replace with your personal photos in media/us/chicago-illinois-2026/photos/",
+        "date": "2013 \u2013 2026 (12 years)"
+      }
+    ],
+    "movies": [
+      {
+        "title": "Chicago Highlight Reel",
+        "type": "template",
+        "src": "",
+        "poster": "https://images.unsplash.com/photo-1494522855154-9297ac14b55f?auto=format&fit=crop&w=1200&q=80",
+        "duration": "2:00",
+        "description": "Drop a .mp4 in media/us/chicago-illinois-2026/movies/ or link a YouTube/Vimeo video in data/us.json."
+      }
+    ],
+    "yearsVisited": [
+      2026,
+      2025,
+      2024,
+      2023,
+      2022,
+      2021,
+      2019,
+      2018,
+      2016,
+      2015,
+      2014,
+      2013
+    ]
+  },
+  {
+    "id": "minneapolis-minnesota-2026",
+    "name": "Minneapolis \u2013 St. Paul",
+    "region": "Minnesota",
+    "year": 2026,
+    "dates": "2014 \u2013 2026 (6 years)",
+    "duration": "Multiple trips",
+    "travelStyle": "Twin Cities",
+    "coordinates": {
+      "lat": 45.0012,
+      "lng": -93.3024
+    },
+    "coverImage": "https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=1200&q=80",
+    "summary": "Six years of visits to the Twin Cities' chain of lakes, riverfront, and northern Midwest hub.",
+    "story": [
+      "Repeated trips west to Minneapolis and St. Paul between 2014 and 2026, enjoying the parks, lakes, and gateway to northern Minnesota and the Plains."
+    ],
+    "highlights": [
+      "Visited across 6 years (2014\u20132026)",
+      "Chain of Lakes and Mississippi riverfront",
+      "Midwest road trip hub"
+    ],
+    "favoriteSpots": [
+      {
+        "name": "Add Favorite Spot",
+        "type": "Memory",
+        "note": "Edit data/us.json to record your favorite places in Minneapolis \u2013 St. Paul."
+      }
+    ],
+    "tags": [
+      "City",
+      "Midwest",
+      "Road Trip"
+    ],
+    "photos": [
+      {
+        "src": "https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Minneapolis \u2013 St. Paul \u2014 replace with your personal photos in media/us/minneapolis-minnesota-2026/photos/",
+        "date": "2014 \u2013 2026 (6 years)"
+      }
+    ],
+    "movies": [
+      {
+        "title": "Minneapolis \u2013 St. Paul Highlight Reel",
+        "type": "template",
+        "src": "",
+        "poster": "https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=1200&q=80",
+        "duration": "2:00",
+        "description": "Drop a .mp4 in media/us/minneapolis-minnesota-2026/movies/ or link a YouTube/Vimeo video in data/us.json."
+      }
+    ],
+    "yearsVisited": [
+      2026,
+      2025,
+      2022,
+      2020,
+      2017,
+      2014
+    ]
+  },
+  {
+    "id": "st-louis-missouri-2026",
+    "name": "St. Louis",
+    "region": "Missouri",
+    "year": 2026,
+    "dates": "2014, 2015, 2017 & 2026",
+    "duration": "4 trips",
+    "travelStyle": "Midwest City",
+    "coordinates": {
+      "lat": 38.6394,
+      "lng": -90.2037
+    },
+    "coverImage": "https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=1200&q=80",
+    "summary": "Four visits to the Gateway City along the Mississippi River from 2014 through April 2026.",
+    "story": [
+      "Multiple trips to St. Louis across four years \u2014 from the iconic Gateway Arch and Forest Park to spring 2026 visits."
+    ],
+    "highlights": [
+      "Gateway Arch and riverfront",
+      "Visited in 2014, 2015, 2017, and 2026",
+      "Midwest architecture and food"
+    ],
+    "favoriteSpots": [
+      {
+        "name": "Add Favorite Spot",
+        "type": "Memory",
+        "note": "Edit data/us.json to record your favorite places in St. Louis."
+      }
+    ],
+    "tags": [
+      "City",
+      "Midwest",
+      "History"
+    ],
+    "photos": [
+      {
+        "src": "https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=1200&q=80",
+        "caption": "St. Louis \u2014 replace with your personal photos in media/us/st-louis-missouri-2026/photos/",
+        "date": "2014, 2015, 2017 & 2026"
+      }
+    ],
+    "movies": [
+      {
+        "title": "St. Louis Highlight Reel",
+        "type": "template",
+        "src": "",
+        "poster": "https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=1200&q=80",
+        "duration": "2:00",
+        "description": "Drop a .mp4 in media/us/st-louis-missouri-2026/movies/ or link a YouTube/Vimeo video in data/us.json."
+      }
+    ],
+    "yearsVisited": [
+      2026,
+      2017,
+      2015,
+      2014
+    ]
+  },
+  {
+    "id": "detroit-michigan-2022",
+    "name": "Detroit & Mackinac Straits",
+    "region": "Michigan",
+    "year": 2022,
+    "dates": "2014, 2018, 2019 & 2022",
+    "duration": "4 trips",
+    "travelStyle": "Great Lakes",
+    "coordinates": {
+      "lat": 42.3117,
+      "lng": -83.0821
+    },
+    "coverImage": "https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=1200&q=80",
+    "summary": "Great Lakes journeys across Michigan \u2014 from Detroit's riverfront to the Mackinac Straits and Upper Peninsula.",
+    "story": [
+      "Exploring Michigan across multiple years, including 2014's northern loop across the Mackinac Bridge and three multi-day visits to Detroit."
+    ],
+    "highlights": [
+      "Detroit riverfront and cultural districts",
+      "Mackinac Straits and Upper Peninsula (2014)",
+      "Great Lakes road trips"
+    ],
+    "favoriteSpots": [
+      {
+        "name": "Add Favorite Spot",
+        "type": "Memory",
+        "note": "Edit data/us.json to record your favorite places in Detroit & Mackinac Straits."
+      }
+    ],
+    "tags": [
+      "Great Lakes",
+      "City",
+      "Road Trip"
+    ],
+    "photos": [
+      {
+        "src": "https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Detroit & Mackinac Straits \u2014 replace with your personal photos in media/us/detroit-michigan-2022/photos/",
+        "date": "2014, 2018, 2019 & 2022"
+      }
+    ],
+    "movies": [
+      {
+        "title": "Detroit & Mackinac Straits Highlight Reel",
+        "type": "template",
+        "src": "",
+        "poster": "https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=1200&q=80",
+        "duration": "2:00",
+        "description": "Drop a .mp4 in media/us/detroit-michigan-2022/movies/ or link a YouTube/Vimeo video in data/us.json."
+      }
+    ],
+    "yearsVisited": [
+      2022,
+      2019,
+      2018,
+      2014
+    ]
+  },
+  {
+    "id": "niagara-falls-ny-2014",
+    "name": "Niagara Falls & Buffalo",
+    "region": "New York",
+    "year": 2014,
+    "dates": "Nov 2013 & Apr 2014",
+    "duration": "2 trips",
+    "travelStyle": "Great Lakes Wonders",
+    "coordinates": {
+      "lat": 43.006,
+      "lng": -78.9265
+    },
+    "coverImage": "https://images.unsplash.com/photo-1476610182048-b716b8518aae?auto=format&fit=crop&w=1200&q=80",
+    "summary": "Two visits to Western New York and the thundering cascades of Niagara Falls.",
+    "story": [
+      "Visited Buffalo and Niagara Falls in both late autumn 2013 and spring 2014."
+    ],
+    "highlights": [
+      "Niagara Falls overlooks",
+      "Visited in 2013 and 2014",
+      "Western New York road trips"
+    ],
+    "favoriteSpots": [
+      {
+        "name": "Add Favorite Spot",
+        "type": "Memory",
+        "note": "Edit data/us.json to record your favorite places in Niagara Falls & Buffalo."
+      }
+    ],
+    "tags": [
+      "Nature",
+      "Great Lakes",
+      "Road Trip"
+    ],
+    "photos": [
+      {
+        "src": "https://images.unsplash.com/photo-1476610182048-b716b8518aae?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Niagara Falls & Buffalo \u2014 replace with your personal photos in media/us/niagara-falls-ny-2014/photos/",
+        "date": "Nov 2013 & Apr 2014"
+      }
+    ],
+    "movies": [
+      {
+        "title": "Niagara Falls & Buffalo Highlight Reel",
+        "type": "template",
+        "src": "",
+        "poster": "https://images.unsplash.com/photo-1476610182048-b716b8518aae?auto=format&fit=crop&w=1200&q=80",
+        "duration": "2:00",
+        "description": "Drop a .mp4 in media/us/niagara-falls-ny-2014/movies/ or link a YouTube/Vimeo video in data/us.json."
+      }
+    ],
+    "yearsVisited": [
+      2014,
+      2013
+    ]
+  }
+]

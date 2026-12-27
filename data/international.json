@@ -1,0 +1,1212 @@
+[
+  {
+    "id": "kavieng-papua-new-guinea-2026",
+    "name": "Kavieng & New Ireland",
+    "region": "Papua New Guinea",
+    "year": 2026,
+    "dates": "Sep 26 \u2013 Oct 9, 2026",
+    "duration": "13 days",
+    "travelStyle": "Island Exploration",
+    "coordinates": {
+      "lat": -2.5855,
+      "lng": 150.8184
+    },
+    "coverImage": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=80",
+    "summary": "Nearly two weeks in New Ireland Province and Port Moresby at the edge of the Bismarck Sea.",
+    "story": [
+      "From late September through early October 2026, this journey took us deep into Papua New Guinea \u2014 spending twelve days around Kavieng in New Ireland Province alongside stops in Port Moresby.",
+      "Add your personal journal notes, dive or island memories, and photos/movies from this trip in data/international.json."
+    ],
+    "highlights": [
+      "12 days exploring Kavieng and New Ireland",
+      "Port Moresby gateway stops",
+      "Pacific island coastlines and reefs"
+    ],
+    "favoriteSpots": [
+      {
+        "name": "Add Favorite Spot",
+        "type": "Memory",
+        "note": "Edit data/international.json to record your favorite places in Kavieng & New Ireland."
+      }
+    ],
+    "tags": [
+      "Pacific",
+      "Islands",
+      "Adventure"
+    ],
+    "photos": [
+      {
+        "src": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Kavieng & New Ireland \u2014 replace with your personal photos in media/international/kavieng-papua-new-guinea-2026/photos/",
+        "date": "Sep 26 \u2013 Oct 9, 2026"
+      }
+    ],
+    "movies": [
+      {
+        "title": "Kavieng & New Ireland Highlight Reel",
+        "type": "template",
+        "src": "",
+        "poster": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=80",
+        "duration": "2:00",
+        "description": "Drop a .mp4 in media/international/kavieng-papua-new-guinea-2026/movies/ or link a YouTube/Vimeo video in data/international.json."
+      }
+    ]
+  },
+  {
+    "id": "cairns-australia-2026",
+    "name": "Cairns & Tropical North Queensland",
+    "region": "Australia",
+    "year": 2026,
+    "dates": "Sep 23 \u2013 26, 2026",
+    "duration": "4 days",
+    "travelStyle": "Reef & Rainforest",
+    "coordinates": {
+      "lat": -16.9116,
+      "lng": 145.772
+    },
+    "coverImage": "https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=1200&q=80",
+    "summary": "Tropical gateway to the Great Barrier Reef, Port Douglas, and ancient Queensland rainforest.",
+    "story": [
+      "Four days in Tropical North Queensland exploring Cairns and heading north toward Port Douglas before continuing on to Papua New Guinea."
+    ],
+    "highlights": [
+      "Cairns waterfront and tropical coast",
+      "Day excursion north toward Port Douglas / Daintree",
+      "Gateway to the Great Barrier Reef"
+    ],
+    "favoriteSpots": [
+      {
+        "name": "Add Favorite Spot",
+        "type": "Memory",
+        "note": "Edit data/international.json to record your favorite places in Cairns & Tropical North Queensland."
+      }
+    ],
+    "tags": [
+      "Australia",
+      "Coastline",
+      "Nature"
+    ],
+    "photos": [
+      {
+        "src": "https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Cairns & Tropical North Queensland \u2014 replace with your personal photos in media/international/cairns-australia-2026/photos/",
+        "date": "Sep 23 \u2013 26, 2026"
+      }
+    ],
+    "movies": [
+      {
+        "title": "Cairns & Tropical North Queensland Highlight Reel",
+        "type": "template",
+        "src": "",
+        "poster": "https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=1200&q=80",
+        "duration": "2:00",
+        "description": "Drop a .mp4 in media/international/cairns-australia-2026/movies/ or link a YouTube/Vimeo video in data/international.json."
+      }
+    ]
+  },
+  {
+    "id": "sydney-australia-2026",
+    "name": "Sydney & Melbourne",
+    "region": "Australia",
+    "year": 2026,
+    "dates": "Sep 20 \u2013 23, 2026",
+    "duration": "4 days",
+    "travelStyle": "Harbor City & Culture",
+    "coordinates": {
+      "lat": -33.8718,
+      "lng": 151.2184
+    },
+    "coverImage": "https://images.unsplash.com/photo-1506973035872-a4ec16b8e8d9?auto=format&fit=crop&w=1200&q=80",
+    "summary": "Arriving in Melbourne before spending three full days exploring Sydney Harbour and coastal neighborhoods.",
+    "story": [
+      "Kicking off the September 2026 South Pacific adventure with a stop in Melbourne and three packed days exploring Sydney."
+    ],
+    "highlights": [
+      "Sydney Harbour and waterfront walks",
+      "Melbourne arrival stopover",
+      "Starting point for the Australia & PNG journey"
+    ],
+    "favoriteSpots": [
+      {
+        "name": "Add Favorite Spot",
+        "type": "Memory",
+        "note": "Edit data/international.json to record your favorite places in Sydney & Melbourne."
+      }
+    ],
+    "tags": [
+      "Australia",
+      "City",
+      "Coastline"
+    ],
+    "photos": [
+      {
+        "src": "https://images.unsplash.com/photo-1506973035872-a4ec16b8e8d9?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Sydney & Melbourne \u2014 replace with your personal photos in media/international/sydney-australia-2026/photos/",
+        "date": "Sep 20 \u2013 23, 2026"
+      }
+    ],
+    "movies": [
+      {
+        "title": "Sydney & Melbourne Highlight Reel",
+        "type": "template",
+        "src": "",
+        "poster": "https://images.unsplash.com/photo-1506973035872-a4ec16b8e8d9?auto=format&fit=crop&w=1200&q=80",
+        "duration": "2:00",
+        "description": "Drop a .mp4 in media/international/sydney-australia-2026/movies/ or link a YouTube/Vimeo video in data/international.json."
+      }
+    ]
+  },
+  {
+    "id": "budapest-hungary-2025",
+    "name": "Budapest",
+    "region": "Hungary",
+    "year": 2025,
+    "dates": "Dec 15 \u2013 22, 2025",
+    "duration": "7 days",
+    "travelStyle": "Winter City & Danube",
+    "coordinates": {
+      "lat": 47.5029,
+      "lng": 19.0626
+    },
+    "coverImage": "https://images.unsplash.com/photo-1551867633-194f125bddfa?auto=format&fit=crop&w=1200&q=80",
+    "summary": "A festive December week along the Danube exploring Buda Castle, Pest neighborhoods, and winter markets.",
+    "story": [
+      "Seven days in Budapest in mid-December 2025, soaking in the grand architecture, winter markets, and thermal bath culture on both sides of the Danube."
+    ],
+    "highlights": [
+      "Full week exploring Buda and Pest",
+      "December Christmas markets and lights",
+      "Danube riverfront and historic bridges"
+    ],
+    "favoriteSpots": [
+      {
+        "name": "Add Favorite Spot",
+        "type": "Memory",
+        "note": "Edit data/international.json to record your favorite places in Budapest."
+      }
+    ],
+    "tags": [
+      "Europe",
+      "City",
+      "Winter",
+      "History"
+    ],
+    "photos": [
+      {
+        "src": "https://images.unsplash.com/photo-1551867633-194f125bddfa?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Budapest \u2014 replace with your personal photos in media/international/budapest-hungary-2025/photos/",
+        "date": "Dec 15 \u2013 22, 2025"
+      }
+    ],
+    "movies": [
+      {
+        "title": "Budapest Highlight Reel",
+        "type": "template",
+        "src": "",
+        "poster": "https://images.unsplash.com/photo-1551867633-194f125bddfa?auto=format&fit=crop&w=1200&q=80",
+        "duration": "2:00",
+        "description": "Drop a .mp4 in media/international/budapest-hungary-2025/movies/ or link a YouTube/Vimeo video in data/international.json."
+      }
+    ]
+  },
+  {
+    "id": "bratislava-slovakia-2025",
+    "name": "Bratislava",
+    "region": "Slovakia",
+    "year": 2025,
+    "dates": "Dec 18, 2025",
+    "duration": "Day trip",
+    "travelStyle": "Danube Old Town",
+    "coordinates": {
+      "lat": 48.1466,
+      "lng": 17.1055
+    },
+    "coverImage": "https://images.unsplash.com/photo-1565008576549-57569a49371d?auto=format&fit=crop&w=1200&q=80",
+    "summary": "December day excursion up the Danube from Budapest to Slovakia's charming capital.",
+    "story": [
+      "A crisp winter day trip from Budapest to Bratislava's pedestrian Old Town and hilltop castle overlooking the Danube."
+    ],
+    "highlights": [
+      "Walkable Old Town squares",
+      "Views along the Danube",
+      "Cross-border rail trip from Hungary"
+    ],
+    "favoriteSpots": [
+      {
+        "name": "Add Favorite Spot",
+        "type": "Memory",
+        "note": "Edit data/international.json to record your favorite places in Bratislava."
+      }
+    ],
+    "tags": [
+      "Europe",
+      "City",
+      "Winter"
+    ],
+    "photos": [
+      {
+        "src": "https://images.unsplash.com/photo-1565008576549-57569a49371d?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Bratislava \u2014 replace with your personal photos in media/international/bratislava-slovakia-2025/photos/",
+        "date": "Dec 18, 2025"
+      }
+    ],
+    "movies": [
+      {
+        "title": "Bratislava Highlight Reel",
+        "type": "template",
+        "src": "",
+        "poster": "https://images.unsplash.com/photo-1565008576549-57569a49371d?auto=format&fit=crop&w=1200&q=80",
+        "duration": "2:00",
+        "description": "Drop a .mp4 in media/international/bratislava-slovakia-2025/movies/ or link a YouTube/Vimeo video in data/international.json."
+      }
+    ]
+  },
+  {
+    "id": "entebbe-jinja-uganda-2025",
+    "name": "Entebbe, Kampala & Jinja",
+    "region": "Uganda",
+    "year": 2025,
+    "dates": "May 25 \u2013 Jun 7, 2025",
+    "duration": "2 weeks",
+    "travelStyle": "East Africa Exploration",
+    "coordinates": {
+      "lat": 0.0778,
+      "lng": 32.4979
+    },
+    "coverImage": "https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&w=1200&q=80",
+    "summary": "Two weeks across Uganda \u2014 from Lake Victoria shores in Entebbe to Jinja and eastern Uganda.",
+    "story": [
+      "Two unforgettable weeks in Uganda in late May and early June 2025, spanning Entebbe on Lake Victoria, Jinja near the source of the Nile, and extended time in eastern Uganda."
+    ],
+    "highlights": [
+      "Entebbe and Lake Victoria shoreline",
+      "Jinja and eastern Uganda stay",
+      "Two weeks traveling across East Africa"
+    ],
+    "favoriteSpots": [
+      {
+        "name": "Add Favorite Spot",
+        "type": "Memory",
+        "note": "Edit data/international.json to record your favorite places in Entebbe, Kampala & Jinja."
+      }
+    ],
+    "tags": [
+      "Africa",
+      "Nature",
+      "Culture"
+    ],
+    "photos": [
+      {
+        "src": "https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Entebbe, Kampala & Jinja \u2014 replace with your personal photos in media/international/entebbe-jinja-uganda-2025/photos/",
+        "date": "May 25 \u2013 Jun 7, 2025"
+      }
+    ],
+    "movies": [
+      {
+        "title": "Entebbe, Kampala & Jinja Highlight Reel",
+        "type": "template",
+        "src": "",
+        "poster": "https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&w=1200&q=80",
+        "duration": "2:00",
+        "description": "Drop a .mp4 in media/international/entebbe-jinja-uganda-2025/movies/ or link a YouTube/Vimeo video in data/international.json."
+      }
+    ]
+  },
+  {
+    "id": "western-uganda-2025",
+    "name": "Queen Elizabeth & Bwindi",
+    "region": "Uganda",
+    "year": 2025,
+    "dates": "May 26 \u2013 29, 2025",
+    "duration": "4 days",
+    "travelStyle": "Wildlife & Highlands",
+    "coordinates": {
+      "lat": -0.1889,
+      "lng": 29.9
+    },
+    "coverImage": "https://images.unsplash.com/photo-1547471080-7cc2caa01a7e?auto=format&fit=crop&w=1200&q=80",
+    "summary": "Journeying into southwestern Uganda's rift valley parks and misty mountain rainforests.",
+    "story": [
+      "Four days traveling through western Uganda across the Equator toward Queen Elizabeth National Park and the Bwindi highlands."
+    ],
+    "highlights": [
+      "Crossing the Equator into western Uganda",
+      "Savanna and highland rainforest landscapes",
+      "Wildlife and scenic overland travel"
+    ],
+    "favoriteSpots": [
+      {
+        "name": "Add Favorite Spot",
+        "type": "Memory",
+        "note": "Edit data/international.json to record your favorite places in Queen Elizabeth & Bwindi."
+      }
+    ],
+    "tags": [
+      "Africa",
+      "Wildlife",
+      "Nature",
+      "Adventure"
+    ],
+    "photos": [
+      {
+        "src": "https://images.unsplash.com/photo-1547471080-7cc2caa01a7e?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Queen Elizabeth & Bwindi \u2014 replace with your personal photos in media/international/western-uganda-2025/photos/",
+        "date": "May 26 \u2013 29, 2025"
+      }
+    ],
+    "movies": [
+      {
+        "title": "Queen Elizabeth & Bwindi Highlight Reel",
+        "type": "template",
+        "src": "",
+        "poster": "https://images.unsplash.com/photo-1547471080-7cc2caa01a7e?auto=format&fit=crop&w=1200&q=80",
+        "duration": "2:00",
+        "description": "Drop a .mp4 in media/international/western-uganda-2025/movies/ or link a YouTube/Vimeo video in data/international.json."
+      }
+    ]
+  },
+  {
+    "id": "yerevan-armenia-2024",
+    "name": "Yerevan & Lake Sevan",
+    "region": "Armenia",
+    "year": 2024,
+    "dates": "Sep 19 \u2013 29, 2024",
+    "duration": "10 days",
+    "travelStyle": "Caucasus Heritage",
+    "coordinates": {
+      "lat": 40.172,
+      "lng": 44.5368
+    },
+    "coverImage": "https://images.unsplash.com/photo-1565008576549-57569a49371d?auto=format&fit=crop&w=1200&q=80",
+    "summary": "Ten days based in Armenia's rose-stone capital with excursions to Lake Sevan and highland monasteries.",
+    "story": [
+      "After crossing south from Georgia, we spent ten days exploring Yerevan's cafes, plazas, and surrounding Armenian highlands including Lake Sevan."
+    ],
+    "highlights": [
+      "10 days exploring Yerevan",
+      "Excursion to alpine Lake Sevan",
+      "Overland Caucasus crossing from Georgia"
+    ],
+    "favoriteSpots": [
+      {
+        "name": "Add Favorite Spot",
+        "type": "Memory",
+        "note": "Edit data/international.json to record your favorite places in Yerevan & Lake Sevan."
+      }
+    ],
+    "tags": [
+      "Caucasus",
+      "History",
+      "Food",
+      "Mountains"
+    ],
+    "photos": [
+      {
+        "src": "https://images.unsplash.com/photo-1565008576549-57569a49371d?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Yerevan & Lake Sevan \u2014 replace with your personal photos in media/international/yerevan-armenia-2024/photos/",
+        "date": "Sep 19 \u2013 29, 2024"
+      }
+    ],
+    "movies": [
+      {
+        "title": "Yerevan & Lake Sevan Highlight Reel",
+        "type": "template",
+        "src": "",
+        "poster": "https://images.unsplash.com/photo-1565008576549-57569a49371d?auto=format&fit=crop&w=1200&q=80",
+        "duration": "2:00",
+        "description": "Drop a .mp4 in media/international/yerevan-armenia-2024/movies/ or link a YouTube/Vimeo video in data/international.json."
+      }
+    ]
+  },
+  {
+    "id": "tbilisi-georgia-2024",
+    "name": "Tbilisi & Kakheti",
+    "region": "Georgia",
+    "year": 2024,
+    "dates": "Sep 9 \u2013 18, 2024",
+    "duration": "9 days",
+    "travelStyle": "Caucasus Culture & Wine",
+    "coordinates": {
+      "lat": 41.7058,
+      "lng": 44.7977
+    },
+    "coverImage": "https://images.unsplash.com/photo-1565008576549-57569a49371d?auto=format&fit=crop&w=1200&q=80",
+    "summary": "Winding old-town balconies, Georgian hospitality, and day trips into Kakheti and Gori.",
+    "story": [
+      "Exploring Tbilisi's historic sulfur-bath quarter, hilltop fortresses, and surrounding wine valleys in Kakheti during our September 2024 Caucasus journey."
+    ],
+    "highlights": [
+      "Tbilisi Old Town and riverfront",
+      "Day trip east into Kakheti wine country",
+      "Stops through Gori and central Georgia"
+    ],
+    "favoriteSpots": [
+      {
+        "name": "Add Favorite Spot",
+        "type": "Memory",
+        "note": "Edit data/international.json to record your favorite places in Tbilisi & Kakheti."
+      }
+    ],
+    "tags": [
+      "Caucasus",
+      "City",
+      "Food",
+      "History"
+    ],
+    "photos": [
+      {
+        "src": "https://images.unsplash.com/photo-1565008576549-57569a49371d?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Tbilisi & Kakheti \u2014 replace with your personal photos in media/international/tbilisi-georgia-2024/photos/",
+        "date": "Sep 9 \u2013 18, 2024"
+      }
+    ],
+    "movies": [
+      {
+        "title": "Tbilisi & Kakheti Highlight Reel",
+        "type": "template",
+        "src": "",
+        "poster": "https://images.unsplash.com/photo-1565008576549-57569a49371d?auto=format&fit=crop&w=1200&q=80",
+        "duration": "2:00",
+        "description": "Drop a .mp4 in media/international/tbilisi-georgia-2024/movies/ or link a YouTube/Vimeo video in data/international.json."
+      }
+    ]
+  },
+  {
+    "id": "svaneti-georgia-2024",
+    "name": "Mestia & Svaneti",
+    "region": "Georgia",
+    "year": 2024,
+    "dates": "Sep 12 \u2013 15, 2024",
+    "duration": "4 days",
+    "travelStyle": "High Caucasus Mountains",
+    "coordinates": {
+      "lat": 43.044,
+      "lng": 42.733
+    },
+    "coverImage": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1200&q=80",
+    "summary": "Stone watchtowers and glacier-carved valleys high in Georgia's Greater Caucasus.",
+    "story": [
+      "Traveling northwest through Kutaisi up into the dramatic mountain valleys of Svaneti, spending four days surrounded by medieval stone towers and alpine peaks in Mestia."
+    ],
+    "highlights": [
+      "Four days in Mestia in the High Caucasus",
+      "Medieval Svan stone defense towers",
+      "Overland journey via Kutaisi"
+    ],
+    "favoriteSpots": [
+      {
+        "name": "Add Favorite Spot",
+        "type": "Memory",
+        "note": "Edit data/international.json to record your favorite places in Mestia & Svaneti."
+      }
+    ],
+    "tags": [
+      "Caucasus",
+      "Mountains",
+      "Hiking",
+      "Adventure"
+    ],
+    "photos": [
+      {
+        "src": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Mestia & Svaneti \u2014 replace with your personal photos in media/international/svaneti-georgia-2024/photos/",
+        "date": "Sep 12 \u2013 15, 2024"
+      }
+    ],
+    "movies": [
+      {
+        "title": "Mestia & Svaneti Highlight Reel",
+        "type": "template",
+        "src": "",
+        "poster": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1200&q=80",
+        "duration": "2:00",
+        "description": "Drop a .mp4 in media/international/svaneti-georgia-2024/movies/ or link a YouTube/Vimeo video in data/international.json."
+      }
+    ]
+  },
+  {
+    "id": "madagascar-highlands-2023",
+    "name": "Antananarivo & Antsirabe",
+    "region": "Madagascar",
+    "year": 2023,
+    "dates": "Sep 29 \u2013 Oct 15, 2023",
+    "duration": "16 days",
+    "travelStyle": "Highlands & Culture",
+    "coordinates": {
+      "lat": -19.8554,
+      "lng": 47.0373
+    },
+    "coverImage": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=80",
+    "summary": "Over two weeks in Madagascar's central highlands \u2014 spanning Antananarivo and twelve days in Antsirabe.",
+    "story": [
+      "Sixteen days in Madagascar in autumn 2023, splitting time between the hillside capital of Antananarivo and an extended twelve-day stay in the highland city of Antsirabe."
+    ],
+    "highlights": [
+      "12 days in Antsirabe's central highlands",
+      "Exploring Antananarivo's hillside neighborhoods",
+      "Unique landscapes, markets, and culture"
+    ],
+    "favoriteSpots": [
+      {
+        "name": "Add Favorite Spot",
+        "type": "Memory",
+        "note": "Edit data/international.json to record your favorite places in Antananarivo & Antsirabe."
+      }
+    ],
+    "tags": [
+      "Africa",
+      "Culture",
+      "Adventure"
+    ],
+    "photos": [
+      {
+        "src": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Antananarivo & Antsirabe \u2014 replace with your personal photos in media/international/madagascar-highlands-2023/photos/",
+        "date": "Sep 29 \u2013 Oct 15, 2023"
+      }
+    ],
+    "movies": [
+      {
+        "title": "Antananarivo & Antsirabe Highlight Reel",
+        "type": "template",
+        "src": "",
+        "poster": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=80",
+        "duration": "2:00",
+        "description": "Drop a .mp4 in media/international/madagascar-highlands-2023/movies/ or link a YouTube/Vimeo video in data/international.json."
+      }
+    ]
+  },
+  {
+    "id": "siem-reap-cambodia-2022",
+    "name": "Siem Reap & Angkor",
+    "region": "Cambodia",
+    "year": 2022,
+    "dates": "Dec 11 \u2013 17, 2022",
+    "duration": "6 days",
+    "travelStyle": "Ancient Temples",
+    "coordinates": {
+      "lat": 13.3664,
+      "lng": 103.8561
+    },
+    "coverImage": "https://images.unsplash.com/photo-1528181304800-259b08848526?auto=format&fit=crop&w=1200&q=80",
+    "summary": "Six days exploring the vast sandstone temples of Angkor and vibrant night markets of Siem Reap.",
+    "story": [
+      "A December 2022 Southeast Asia journey beginning with six days in Siem Reap exploring Angkor's jungle-framed temples and local Cambodian cuisine."
+    ],
+    "highlights": [
+      "Angkor Wat and surrounding temple complexes",
+      "Six days immersed in Siem Reap",
+      "Southeast Asia winter getaway"
+    ],
+    "favoriteSpots": [
+      {
+        "name": "Add Favorite Spot",
+        "type": "Memory",
+        "note": "Edit data/international.json to record your favorite places in Siem Reap & Angkor."
+      }
+    ],
+    "tags": [
+      "Asia",
+      "History",
+      "Culture",
+      "Food"
+    ],
+    "photos": [
+      {
+        "src": "https://images.unsplash.com/photo-1528181304800-259b08848526?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Siem Reap & Angkor \u2014 replace with your personal photos in media/international/siem-reap-cambodia-2022/photos/",
+        "date": "Dec 11 \u2013 17, 2022"
+      }
+    ],
+    "movies": [
+      {
+        "title": "Siem Reap & Angkor Highlight Reel",
+        "type": "template",
+        "src": "",
+        "poster": "https://images.unsplash.com/photo-1528181304800-259b08848526?auto=format&fit=crop&w=1200&q=80",
+        "duration": "2:00",
+        "description": "Drop a .mp4 in media/international/siem-reap-cambodia-2022/movies/ or link a YouTube/Vimeo video in data/international.json."
+      }
+    ]
+  },
+  {
+    "id": "koh-samui-thailand-2022",
+    "name": "Koh Samui & Bangkok",
+    "region": "Thailand",
+    "year": 2022,
+    "dates": "Dec 17 \u2013 20, 2022",
+    "duration": "4 days",
+    "travelStyle": "Tropical Island",
+    "coordinates": {
+      "lat": 9.5223,
+      "lng": 100.0498
+    },
+    "coverImage": "https://images.unsplash.com/photo-1537956965359-7573183d1f57?auto=format&fit=crop&w=1200&q=80",
+    "summary": "Warm Gulf of Thailand beaches on Koh Samui paired with Bangkok transit stops.",
+    "story": [
+      "Following Siem Reap with four relaxing days on Koh Samui's palm-lined beaches before flying home via Bangkok."
+    ],
+    "highlights": [
+      "Four days on Koh Samui",
+      "Gulf of Thailand beaches and sunsets",
+      "Paired with Cambodia temple adventure"
+    ],
+    "favoriteSpots": [
+      {
+        "name": "Add Favorite Spot",
+        "type": "Memory",
+        "note": "Edit data/international.json to record your favorite places in Koh Samui & Bangkok."
+      }
+    ],
+    "tags": [
+      "Asia",
+      "Islands",
+      "Coastline"
+    ],
+    "photos": [
+      {
+        "src": "https://images.unsplash.com/photo-1537956965359-7573183d1f57?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Koh Samui & Bangkok \u2014 replace with your personal photos in media/international/koh-samui-thailand-2022/photos/",
+        "date": "Dec 17 \u2013 20, 2022"
+      }
+    ],
+    "movies": [
+      {
+        "title": "Koh Samui & Bangkok Highlight Reel",
+        "type": "template",
+        "src": "",
+        "poster": "https://images.unsplash.com/photo-1537956965359-7573183d1f57?auto=format&fit=crop&w=1200&q=80",
+        "duration": "2:00",
+        "description": "Drop a .mp4 in media/international/koh-samui-thailand-2022/movies/ or link a YouTube/Vimeo video in data/international.json."
+      }
+    ]
+  },
+  {
+    "id": "quebec-ottawa-canada-2022",
+    "name": "Quebec City & Ottawa",
+    "region": "Canada",
+    "year": 2022,
+    "dates": "Aug 7 \u2013 10, 2022",
+    "duration": "4 days",
+    "travelStyle": "Road Trip & Heritage",
+    "coordinates": {
+      "lat": 46.8733,
+      "lng": -71.1373
+    },
+    "coverImage": "https://images.unsplash.com/photo-1519178614-68673b201f36?auto=format&fit=crop&w=1200&q=80",
+    "summary": "Summer road trip across Ontario and Quebec \u2014 stopping in Ottawa before exploring Old Quebec City.",
+    "story": [
+      "Part of an August 2022 Northeast road trip, crossing into Canada to visit Ottawa and spend three days in historic Quebec City before heading south into Vermont and Cape Cod."
+    ],
+    "highlights": [
+      "Old Quebec City cobblestone streets",
+      "Stopover in Ottawa",
+      "Connected with Vermont & New England road trip"
+    ],
+    "favoriteSpots": [
+      {
+        "name": "Add Favorite Spot",
+        "type": "Memory",
+        "note": "Edit data/international.json to record your favorite places in Quebec City & Ottawa."
+      }
+    ],
+    "tags": [
+      "Canada",
+      "Road Trip",
+      "City",
+      "History"
+    ],
+    "photos": [
+      {
+        "src": "https://images.unsplash.com/photo-1519178614-68673b201f36?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Quebec City & Ottawa \u2014 replace with your personal photos in media/international/quebec-ottawa-canada-2022/photos/",
+        "date": "Aug 7 \u2013 10, 2022"
+      }
+    ],
+    "movies": [
+      {
+        "title": "Quebec City & Ottawa Highlight Reel",
+        "type": "template",
+        "src": "",
+        "poster": "https://images.unsplash.com/photo-1519178614-68673b201f36?auto=format&fit=crop&w=1200&q=80",
+        "duration": "2:00",
+        "description": "Drop a .mp4 in media/international/quebec-ottawa-canada-2022/movies/ or link a YouTube/Vimeo video in data/international.json."
+      }
+    ]
+  },
+  {
+    "id": "accra-ghana-2021",
+    "name": "Accra",
+    "region": "Ghana",
+    "year": 2021,
+    "dates": "Nov 13 \u2013 27, 2021",
+    "duration": "14 days",
+    "travelStyle": "West Africa",
+    "coordinates": {
+      "lat": 5.6088,
+      "lng": -0.2082
+    },
+    "coverImage": "https://images.unsplash.com/photo-1523805009345-7448845a9e53?auto=format&fit=crop&w=1200&q=80",
+    "summary": "Two weeks in Ghana's energetic Atlantic coastal capital during November 2021.",
+    "story": [
+      "Two weeks in Accra, Ghana in November 2021 \u2014 experiencing West African hospitality, coastal breezes, and bustling neighborhood markets."
+    ],
+    "highlights": [
+      "Two-week stay in Accra",
+      "West African culture, music, and cuisine",
+      "Atlantic coastline"
+    ],
+    "favoriteSpots": [
+      {
+        "name": "Add Favorite Spot",
+        "type": "Memory",
+        "note": "Edit data/international.json to record your favorite places in Accra."
+      }
+    ],
+    "tags": [
+      "Africa",
+      "City",
+      "Culture"
+    ],
+    "photos": [
+      {
+        "src": "https://images.unsplash.com/photo-1523805009345-7448845a9e53?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Accra \u2014 replace with your personal photos in media/international/accra-ghana-2021/photos/",
+        "date": "Nov 13 \u2013 27, 2021"
+      }
+    ],
+    "movies": [
+      {
+        "title": "Accra Highlight Reel",
+        "type": "template",
+        "src": "",
+        "poster": "https://images.unsplash.com/photo-1523805009345-7448845a9e53?auto=format&fit=crop&w=1200&q=80",
+        "duration": "2:00",
+        "description": "Drop a .mp4 in media/international/accra-ghana-2021/movies/ or link a YouTube/Vimeo video in data/international.json."
+      }
+    ]
+  },
+  {
+    "id": "yangon-myanmar-2019",
+    "name": "Yangon & Bago",
+    "region": "Myanmar",
+    "year": 2019,
+    "dates": "Dec 5 \u2013 16, 2019",
+    "duration": "11 days",
+    "travelStyle": "Temples & Heritage",
+    "coordinates": {
+      "lat": 16.8048,
+      "lng": 96.1443
+    },
+    "coverImage": "https://images.unsplash.com/photo-1528181304800-259b08848526?auto=format&fit=crop&w=1200&q=80",
+    "summary": "Eleven days in southern Myanmar exploring Yangon's golden pagodas and historic Bago.",
+    "story": [
+      "Spending eleven days in Myanmar in December 2019, dividing time between Yangon's colonial streets and golden stupas and a multi-day visit to Bago."
+    ],
+    "highlights": [
+      "Golden pagodas and street life in Yangon",
+      "Multi-day stay in historic Bago",
+      "11-day Southeast Asia journey"
+    ],
+    "favoriteSpots": [
+      {
+        "name": "Add Favorite Spot",
+        "type": "Memory",
+        "note": "Edit data/international.json to record your favorite places in Yangon & Bago."
+      }
+    ],
+    "tags": [
+      "Asia",
+      "Culture",
+      "History"
+    ],
+    "photos": [
+      {
+        "src": "https://images.unsplash.com/photo-1528181304800-259b08848526?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Yangon & Bago \u2014 replace with your personal photos in media/international/yangon-myanmar-2019/photos/",
+        "date": "Dec 5 \u2013 16, 2019"
+      }
+    ],
+    "movies": [
+      {
+        "title": "Yangon & Bago Highlight Reel",
+        "type": "template",
+        "src": "",
+        "poster": "https://images.unsplash.com/photo-1528181304800-259b08848526?auto=format&fit=crop&w=1200&q=80",
+        "duration": "2:00",
+        "description": "Drop a .mp4 in media/international/yangon-myanmar-2019/movies/ or link a YouTube/Vimeo video in data/international.json."
+      }
+    ]
+  },
+  {
+    "id": "romania-2018",
+    "name": "Constanta & Bucharest",
+    "region": "Romania",
+    "year": 2018,
+    "dates": "Oct 6 \u2013 13, 2018",
+    "duration": "7 days",
+    "travelStyle": "Black Sea & Eastern Europe",
+    "coordinates": {
+      "lat": 44.1536,
+      "lng": 28.616
+    },
+    "coverImage": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
+    "summary": "A week in Romania pairing the Black Sea port city of Constanta with Bucharest.",
+    "story": [
+      "Arriving from Berlin in October 2018 to spend a week in Romania \u2014 mostly along the Black Sea coast in Constanta alongside time in Bucharest."
+    ],
+    "highlights": [
+      "Six days along the Black Sea in Constanta",
+      "Exploring Bucharest's boulevards and Old Town",
+      "Paired with Berlin autumn trip"
+    ],
+    "favoriteSpots": [
+      {
+        "name": "Add Favorite Spot",
+        "type": "Memory",
+        "note": "Edit data/international.json to record your favorite places in Constanta & Bucharest."
+      }
+    ],
+    "tags": [
+      "Europe",
+      "Coastline",
+      "City",
+      "History"
+    ],
+    "photos": [
+      {
+        "src": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Constanta & Bucharest \u2014 replace with your personal photos in media/international/romania-2018/photos/",
+        "date": "Oct 6 \u2013 13, 2018"
+      }
+    ],
+    "movies": [
+      {
+        "title": "Constanta & Bucharest Highlight Reel",
+        "type": "template",
+        "src": "",
+        "poster": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
+        "duration": "2:00",
+        "description": "Drop a .mp4 in media/international/romania-2018/movies/ or link a YouTube/Vimeo video in data/international.json."
+      }
+    ]
+  },
+  {
+    "id": "berlin-germany-2018",
+    "name": "Berlin",
+    "region": "Germany",
+    "year": 2018,
+    "dates": "Oct 3 \u2013 6, 2018",
+    "duration": "4 days",
+    "travelStyle": "European Capital",
+    "coordinates": {
+      "lat": 52.5197,
+      "lng": 13.4032
+    },
+    "coverImage": "https://images.unsplash.com/photo-1560969184-10fe8719e047?auto=format&fit=crop&w=1200&q=80",
+    "summary": "Four autumn days exploring Berlin's history, museums, and neighborhoods.",
+    "story": [
+      "Starting an October 2018 European trip with four days in Berlin before flying onward to Romania."
+    ],
+    "highlights": [
+      "Historic landmarks and Cold War sites",
+      "Walkable neighborhoods and cafes",
+      "Autumn European city break"
+    ],
+    "favoriteSpots": [
+      {
+        "name": "Add Favorite Spot",
+        "type": "Memory",
+        "note": "Edit data/international.json to record your favorite places in Berlin."
+      }
+    ],
+    "tags": [
+      "Europe",
+      "City",
+      "History"
+    ],
+    "photos": [
+      {
+        "src": "https://images.unsplash.com/photo-1560969184-10fe8719e047?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Berlin \u2014 replace with your personal photos in media/international/berlin-germany-2018/photos/",
+        "date": "Oct 3 \u2013 6, 2018"
+      }
+    ],
+    "movies": [
+      {
+        "title": "Berlin Highlight Reel",
+        "type": "template",
+        "src": "",
+        "poster": "https://images.unsplash.com/photo-1560969184-10fe8719e047?auto=format&fit=crop&w=1200&q=80",
+        "duration": "2:00",
+        "description": "Drop a .mp4 in media/international/berlin-germany-2018/movies/ or link a YouTube/Vimeo video in data/international.json."
+      }
+    ]
+  },
+  {
+    "id": "london-uk-2016",
+    "name": "London, Essex & Oxford",
+    "region": "United Kingdom",
+    "year": 2016,
+    "dates": "Sep 2015 & Mar 2016",
+    "duration": "2 trips",
+    "travelStyle": "UK Cities & Countryside",
+    "coordinates": {
+      "lat": 51.4982,
+      "lng": -0.2145
+    },
+    "coverImage": "https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?auto=format&fit=crop&w=1200&q=80",
+    "summary": "Two journeys across southern England \u2014 London's landmarks, Oxford's colleges, and the Essex countryside.",
+    "story": [
+      "Visited England twice across September 2015 and March 2016, combining classic London neighborhoods with an excursion to Oxford and extended stays in Essex."
+    ],
+    "highlights": [
+      "Two separate UK trips (2015 & 2016)",
+      "Historic colleges of Oxford",
+      "London museums, parks, and markets"
+    ],
+    "favoriteSpots": [
+      {
+        "name": "Add Favorite Spot",
+        "type": "Memory",
+        "note": "Edit data/international.json to record your favorite places in London, Essex & Oxford."
+      }
+    ],
+    "tags": [
+      "Europe",
+      "City",
+      "History"
+    ],
+    "photos": [
+      {
+        "src": "https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?auto=format&fit=crop&w=1200&q=80",
+        "caption": "London, Essex & Oxford \u2014 replace with your personal photos in media/international/london-uk-2016/photos/",
+        "date": "Sep 2015 & Mar 2016"
+      }
+    ],
+    "movies": [
+      {
+        "title": "London, Essex & Oxford Highlight Reel",
+        "type": "template",
+        "src": "",
+        "poster": "https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?auto=format&fit=crop&w=1200&q=80",
+        "duration": "2:00",
+        "description": "Drop a .mp4 in media/international/london-uk-2016/movies/ or link a YouTube/Vimeo video in data/international.json."
+      }
+    ],
+    "yearsVisited": [
+      2016,
+      2015
+    ]
+  },
+  {
+    "id": "dominican-republic-2015",
+    "name": "Santo Domingo",
+    "region": "Dominican Republic",
+    "year": 2015,
+    "dates": "May 9 \u2013 16, 2015",
+    "duration": "7 days",
+    "travelStyle": "Caribbean",
+    "coordinates": {
+      "lat": 18.4406,
+      "lng": -69.7485
+    },
+    "coverImage": "https://images.unsplash.com/photo-1548574505-5e239809ee19?auto=format&fit=crop&w=1200&q=80",
+    "summary": "A week in the Dominican Republic exploring Santo Domingo and the island's interior.",
+    "story": [
+      "Seven days in the Dominican Republic in May 2015, combining coastal Santo Domingo with travel into the central provinces."
+    ],
+    "highlights": [
+      "Week-long Caribbean stay",
+      "Historic Santo Domingo",
+      "Island scenery and beaches"
+    ],
+    "favoriteSpots": [
+      {
+        "name": "Add Favorite Spot",
+        "type": "Memory",
+        "note": "Edit data/international.json to record your favorite places in Santo Domingo."
+      }
+    ],
+    "tags": [
+      "Caribbean",
+      "Coastline",
+      "Culture"
+    ],
+    "photos": [
+      {
+        "src": "https://images.unsplash.com/photo-1548574505-5e239809ee19?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Santo Domingo \u2014 replace with your personal photos in media/international/dominican-republic-2015/photos/",
+        "date": "May 9 \u2013 16, 2015"
+      }
+    ],
+    "movies": [
+      {
+        "title": "Santo Domingo Highlight Reel",
+        "type": "template",
+        "src": "",
+        "poster": "https://images.unsplash.com/photo-1548574505-5e239809ee19?auto=format&fit=crop&w=1200&q=80",
+        "duration": "2:00",
+        "description": "Drop a .mp4 in media/international/dominican-republic-2015/movies/ or link a YouTube/Vimeo video in data/international.json."
+      }
+    ]
+  },
+  {
+    "id": "hyderabad-india-2014",
+    "name": "Hyderabad",
+    "region": "India",
+    "year": 2014,
+    "dates": "Nov 10 \u2013 21, 2014",
+    "duration": "11 days",
+    "travelStyle": "South Asia",
+    "coordinates": {
+      "lat": 17.4421,
+      "lng": 78.3721
+    },
+    "coverImage": "https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&w=1200&q=80",
+    "summary": "Eleven days in Hyderabad experiencing Deccan heritage, spice markets, and vibrant city life.",
+    "story": [
+      "Nearly two weeks in Hyderabad in November 2014 (with transit through New Delhi), discovering South India's cuisine, architecture, and energy."
+    ],
+    "highlights": [
+      "11 days in Hyderabad",
+      "World-famous Hyderabadi cuisine",
+      "Historic forts and bazaars"
+    ],
+    "favoriteSpots": [
+      {
+        "name": "Add Favorite Spot",
+        "type": "Memory",
+        "note": "Edit data/international.json to record your favorite places in Hyderabad."
+      }
+    ],
+    "tags": [
+      "Asia",
+      "City",
+      "Food",
+      "Culture"
+    ],
+    "photos": [
+      {
+        "src": "https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Hyderabad \u2014 replace with your personal photos in media/international/hyderabad-india-2014/photos/",
+        "date": "Nov 10 \u2013 21, 2014"
+      }
+    ],
+    "movies": [
+      {
+        "title": "Hyderabad Highlight Reel",
+        "type": "template",
+        "src": "",
+        "poster": "https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&w=1200&q=80",
+        "duration": "2:00",
+        "description": "Drop a .mp4 in media/international/hyderabad-india-2014/movies/ or link a YouTube/Vimeo video in data/international.json."
+      }
+    ]
+  },
+  {
+    "id": "costa-rica-2009",
+    "name": "San Jose & Central Valley",
+    "region": "Costa Rica",
+    "year": 2009,
+    "dates": "Apr 5 \u2013 11, 2009",
+    "duration": "6 days",
+    "travelStyle": "Central America",
+    "coordinates": {
+      "lat": 9.9982,
+      "lng": -84.207
+    },
+    "coverImage": "https://images.unsplash.com/photo-1518182170546-07661fd94144?auto=format&fit=crop&w=1200&q=80",
+    "summary": "Spring 2009 journey to Costa Rica's lush Central Valley and tropical landscapes.",
+    "story": [
+      "Six days in Costa Rica in April 2009 \u2014 one of the earliest trips captured in the travel archive."
+    ],
+    "highlights": [
+      "Lush Central Valley mountains",
+      "Pura vida hospitality",
+      "2009 Central America adventure"
+    ],
+    "favoriteSpots": [
+      {
+        "name": "Add Favorite Spot",
+        "type": "Memory",
+        "note": "Edit data/international.json to record your favorite places in San Jose & Central Valley."
+      }
+    ],
+    "tags": [
+      "Central America",
+      "Nature",
+      "Adventure"
+    ],
+    "photos": [
+      {
+        "src": "https://images.unsplash.com/photo-1518182170546-07661fd94144?auto=format&fit=crop&w=1200&q=80",
+        "caption": "San Jose & Central Valley \u2014 replace with your personal photos in media/international/costa-rica-2009/photos/",
+        "date": "Apr 5 \u2013 11, 2009"
+      }
+    ],
+    "movies": [
+      {
+        "title": "San Jose & Central Valley Highlight Reel",
+        "type": "template",
+        "src": "",
+        "poster": "https://images.unsplash.com/photo-1518182170546-07661fd94144?auto=format&fit=crop&w=1200&q=80",
+        "duration": "2:00",
+        "description": "Drop a .mp4 in media/international/costa-rica-2009/movies/ or link a YouTube/Vimeo video in data/international.json."
+      }
+    ]
+  },
+  {
+    "id": "el-salvador-2009",
+    "name": "Northern Highlands",
+    "region": "El Salvador",
+    "year": 2009,
+    "dates": "Feb 9 \u2013 13, 2009",
+    "duration": "4 days",
+    "travelStyle": "Central America",
+    "coordinates": {
+      "lat": 14.3151,
+      "lng": -89.1681
+    },
+    "coverImage": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1200&q=80",
+    "summary": "February 2009 trip to El Salvador's northern mountain highlands near Chalatenango.",
+    "story": [
+      "The earliest recorded trip in the Timeline archive \u2014 four days in northern El Salvador in February 2009."
+    ],
+    "highlights": [
+      "Northern El Salvador mountain scenery",
+      "Earliest milestone in the travel atlas",
+      "Central America exploration"
+    ],
+    "favoriteSpots": [
+      {
+        "name": "Add Favorite Spot",
+        "type": "Memory",
+        "note": "Edit data/international.json to record your favorite places in Northern Highlands."
+      }
+    ],
+    "tags": [
+      "Central America",
+      "Mountains",
+      "Culture"
+    ],
+    "photos": [
+      {
+        "src": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Northern Highlands \u2014 replace with your personal photos in media/international/el-salvador-2009/photos/",
+        "date": "Feb 9 \u2013 13, 2009"
+      }
+    ],
+    "movies": [
+      {
+        "title": "Northern Highlands Highlight Reel",
+        "type": "template",
+        "src": "",
+        "poster": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1200&q=80",
+        "duration": "2:00",
+        "description": "Drop a .mp4 in media/international/el-salvador-2009/movies/ or link a YouTube/Vimeo video in data/international.json."
+      }
+    ]
+  }
+]
