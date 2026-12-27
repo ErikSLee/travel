@@ -878,15 +878,17 @@
       "lat": 13.3664,
       "lng": 103.8561
     },
-    "coverImage": "https://images.unsplash.com/photo-1528181304800-259b08848526?auto=format&fit=crop&w=1200&q=80",
-    "summary": "Six days exploring the vast sandstone temples of Angkor and vibrant night markets of Siem Reap.",
+    "coverImage": "media/international/siem-reap-cambodia-2022/photos/cover.jpg",
+    "summary": "Six awe-inspiring days exploring Angkor \u2014 Bayon's carved stone faces, Ta Prohm's giant jungle roots, Angkor Wat's bas-reliefs, Srah Srang, and lively Siem Reap markets.",
     "story": [
-      "A December 2022 Southeast Asia journey beginning with six days in Siem Reap exploring Angkor's jungle-framed temples and local Cambodian cuisine."
+      "A December 2022 Southeast Asia journey beginning with six unforgettable days in Siem Reap wandering the vast Khmer temples of Angkor.",
+      "From standing beneath the giant silk-cotton tree roots engulfing Ta Prohm and studying the intricate Churning of the Ocean of Milk bas-reliefs at Angkor Wat to watching morning light over Srah Srang and exploring Bayon's towering stone faces, every temple felt timeless."
     ],
     "highlights": [
-      "Angkor Wat and surrounding temple complexes",
-      "Six days immersed in Siem Reap",
-      "Southeast Asia winter getaway"
+      "Exploring the giant carved stone faces of Bayon Temple",
+      "Massive jungle tree roots draping over the ruins of Ta Prohm",
+      "Angkor Wat's Churning of the Ocean of Milk bas-reliefs and Srah Srang reservoir",
+      "Wandering bustling morning markets in Siem Reap"
     ],
     "favoriteSpots": [
       {
@@ -903,9 +905,49 @@
     ],
     "photos": [
       {
-        "src": "https://images.unsplash.com/photo-1528181304800-259b08848526?auto=format&fit=crop&w=1200&q=80",
-        "caption": "Siem Reap & Angkor \u2014 replace with your personal photos in media/international/siem-reap-cambodia-2022/photos/",
-        "date": "Dec 11 \u2013 17, 2022"
+        "src": "media/international/siem-reap-cambodia-2022/photos/cover.jpg",
+        "caption": "The monumental carved stone face towers of Bayon Temple rising beneath dramatic clouds",
+        "date": "Dec 10, 2022"
+      },
+      {
+        "src": "media/international/siem-reap-cambodia-2022/photos/ta-prohm-roots.jpg",
+        "caption": "Massive jungle tree roots cascading over the ancient sandstone walls of Ta Prohm",
+        "date": "Dec 10, 2022"
+      },
+      {
+        "src": "media/international/siem-reap-cambodia-2022/photos/angkor-bas-relief.jpg",
+        "caption": "The iconic Churning of the Ocean of Milk bas-relief carved in stone at Angkor Wat",
+        "date": "Dec 10, 2022"
+      },
+      {
+        "src": "media/international/siem-reap-cambodia-2022/photos/srah-srang.jpg",
+        "caption": "Sandstone guardian lions and a lone sugar palm overlooking the royal reservoir of Srah Srang",
+        "date": "Dec 11, 2022"
+      },
+      {
+        "src": "media/international/siem-reap-cambodia-2022/photos/angkor-spires.jpg",
+        "caption": "Sunlit sandstone temple towers rising above the jungle canopy",
+        "date": "Dec 11, 2022"
+      },
+      {
+        "src": "media/international/siem-reap-cambodia-2022/photos/apsara-carvings.jpg",
+        "caption": "Intricate Apsara reliefs beneath a tree growing straight from the temple stonework",
+        "date": "Dec 11, 2022"
+      },
+      {
+        "src": "media/international/siem-reap-cambodia-2022/photos/jungle-causeway.jpg",
+        "caption": "Shaded forest avenue lined with ancient carved stone pillars",
+        "date": "Dec 11, 2022"
+      },
+      {
+        "src": "media/international/siem-reap-cambodia-2022/photos/jungle-sanctuaries.jpg",
+        "caption": "Dappled afternoon light across moss-dusted Khmer temple sanctuaries",
+        "date": "Dec 11, 2022"
+      },
+      {
+        "src": "media/international/siem-reap-cambodia-2022/photos/siem-reap-market.jpg",
+        "caption": "Bustling morning street market in Siem Reap",
+        "date": "Dec 10, 2022"
       }
     ],
     "movies": [
@@ -913,7 +955,7 @@
         "title": "Siem Reap & Angkor Highlight Reel",
         "type": "template",
         "src": "",
-        "poster": "https://images.unsplash.com/photo-1528181304800-259b08848526?auto=format&fit=crop&w=1200&q=80",
+        "poster": "media/international/siem-reap-cambodia-2022/photos/cover.jpg",
         "duration": "2:00",
         "description": "Drop a .mp4 in media/international/siem-reap-cambodia-2022/movies/ or link a YouTube/Vimeo video in data/international.json."
       }
