@@ -1879,30 +1879,43 @@
     "name": "Olympic National Park",
     "region": "Washington",
     "year": null,
-    "visited": false,
-    "dates": "Not yet visited",
-    "duration": "Bucket List",
-    "travelStyle": "Future Adventure",
+    "visited": true,
+    "dates": "Visited",
+    "duration": "Park visit",
+    "travelStyle": "Rainforest, Coast & Alpine Peaks",
     "coordinates": {
       "lat": 47.8021,
       "lng": -123.6044
     },
     "coverImage": "https://www.nps.gov/common/uploads/banner_image/pwr/homepage/24B35902-92B6-77CA-0C35FCF526C94819.jpg",
-    "summary": "Moss-draped Hoh Rain Forest, glaciated Hurricane Ridge peaks, and wild sea-stack Pacific beaches.",
+    "summary": "Glaciated Olympic Mountains, moss-draped Hoh temperate rainforest, and wild sea-stack beaches along the Pacific coast.",
     "story": [
-      "Moss-draped Hoh Rain Forest, glaciated Hurricane Ridge peaks, and wild sea-stack Pacific beaches.",
-      "On the US National Parks bucket list \u2014 flip visited to true in data/national-parks.json once you visit!"
+      "Visited Olympic National Park on Washington's Olympic Peninsula \u2014 spanning glaciated alpine ridges, lush moss-draped temperate rainforests, and rugged Pacific sea-stack coastline."
     ],
     "highlights": [
-      "Located in Washington",
-      "Part of the 63 US National Parks checklist"
+      "Glaciated peaks of the Olympic Mountains and Hurricane Ridge",
+      "Moss-draped temperate rainforests and rugged Pacific beaches"
     ],
-    "favoriteSpots": [],
+    "favoriteSpots": [
+      {
+        "name": "Olympic Peninsula & Hoh Rainforest",
+        "type": "Nature",
+        "note": "Remarkable diversity from alpine peaks to old-growth rainforest and wild coast."
+      }
+    ],
     "tags": [
       "National Park",
-      "Bucket List"
+      "Mountains",
+      "Rainforest",
+      "Coastline"
     ],
-    "photos": [],
+    "photos": [
+      {
+        "src": "https://www.nps.gov/common/uploads/banner_image/pwr/homepage/24B35902-92B6-77CA-0C35FCF526C94819.jpg",
+        "caption": "Olympic National Park \u2014 official park photo (replace with your personal photos anytime)",
+        "date": "Visited"
+      }
+    ],
     "movies": [],
     "officialUrl": "https://www.nps.gov/olym/index.htm"
   },
