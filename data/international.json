@@ -256,15 +256,17 @@
       "lat": 47.5029,
       "lng": 19.0626
     },
-    "coverImage": "https://images.unsplash.com/photo-1551867633-194f125bddfa?auto=format&fit=crop&w=1200&q=80",
-    "summary": "A festive December week along the Danube exploring Buda Castle, Pest neighborhoods, and winter markets.",
+    "coverImage": "media/international/budapest-hungary-2025/photos/cover.jpg",
+    "summary": "A magical December week along the Danube \u2014 golden-lit Parliament at night, Christmas markets, Buda Castle Hill overlooks, and hunting for Kolodko's hidden mini bronze sculptures.",
     "story": [
-      "Seven days in Budapest in mid-December 2025, soaking in the grand architecture, winter markets, and thermal bath culture on both sides of the Danube."
+      "Seven festive December days in Budapest exploring both Buda and Pest \u2014 from glowing Christmas trees in Parliament Square to moody winter views across the Danube from Castle Hill.",
+      "One of our favorite adventures was hunting down Mih\u00e1ly Kolodko's miniature guerrilla bronze sculptures tucked along the riverfront (including the Rubik's Cube and the 1956 tank), capped off by seeing the Parliament Building lit up like gold over the dark water at night."
     ],
     "highlights": [
-      "Full week exploring Buda and Pest",
-      "December Christmas markets and lights",
-      "Danube riverfront and historic bridges"
+      "Hungarian Parliament Building illuminated in gold across the Danube at night",
+      "Hunting down Mih\u00e1ly Kolodko's hidden miniature bronze sculptures",
+      "Misty winter panoramas from Buda Castle Hill and Gell\u00e9rt Hill",
+      "Christmas trees, historic synagogues, and cozy holiday lounges"
     ],
     "favoriteSpots": [
       {
@@ -281,9 +283,44 @@
     ],
     "photos": [
       {
-        "src": "https://images.unsplash.com/photo-1551867633-194f125bddfa?auto=format&fit=crop&w=1200&q=80",
-        "caption": "Budapest \u2014 replace with your personal photos in media/international/budapest-hungary-2025/photos/",
-        "date": "Dec 15 \u2013 22, 2025"
+        "src": "media/international/budapest-hungary-2025/photos/cover.jpg",
+        "caption": "Hungarian Parliament Building illuminated in gold and mirrored in the Danube at night",
+        "date": "Dec 19, 2025"
+      },
+      {
+        "src": "media/international/budapest-hungary-2025/photos/parliament-christmas-tree.jpg",
+        "caption": "Holiday tree glowing in Kossuth Lajos Square in front of Parliament",
+        "date": "Dec 15, 2025"
+      },
+      {
+        "src": "media/international/budapest-hungary-2025/photos/castle-hill-panorama.jpg",
+        "caption": "Misty December view from Buda Castle Hill across the Danube to Parliament",
+        "date": "Dec 19, 2025"
+      },
+      {
+        "src": "media/international/budapest-hungary-2025/photos/rumbach-synagogue.jpg",
+        "caption": "Ornate Moorish Revival brickwork of Budapest's historic synagogue",
+        "date": "Dec 17, 2025"
+      },
+      {
+        "src": "media/international/budapest-hungary-2025/photos/gellert-cliff-turret.jpg",
+        "caption": "Stone turrets and arches tucked against the limestone cliffs of Gell\u00e9rt Hill",
+        "date": "Dec 19, 2025"
+      },
+      {
+        "src": "media/international/budapest-hungary-2025/photos/kolodko-tank.jpg",
+        "caption": "Mih\u00e1ly Kolodko's miniature bronze 1956 tank sculpture along the Buda embankment",
+        "date": "Dec 19, 2025"
+      },
+      {
+        "src": "media/international/budapest-hungary-2025/photos/kolodko-rubiks-cube.jpg",
+        "caption": "Hunting down Kolodko's hidden bronze Rubik's Cube sculpture by the Danube",
+        "date": "Dec 19, 2025"
+      },
+      {
+        "src": "media/international/budapest-hungary-2025/photos/holiday-lounge.jpg",
+        "caption": "Warming up with holiday drinks under festive garlands in central Budapest",
+        "date": "Dec 18, 2025"
       }
     ],
     "movies": [
@@ -291,7 +328,7 @@
         "title": "Budapest Highlight Reel",
         "type": "template",
         "src": "",
-        "poster": "https://images.unsplash.com/photo-1551867633-194f125bddfa?auto=format&fit=crop&w=1200&q=80",
+        "poster": "media/international/budapest-hungary-2025/photos/cover.jpg",
         "duration": "2:00",
         "description": "Drop a .mp4 in media/international/budapest-hungary-2025/movies/ or link a YouTube/Vimeo video in data/international.json."
       }
