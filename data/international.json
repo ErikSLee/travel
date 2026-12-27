@@ -1519,25 +1519,27 @@
   },
   {
     "id": "hyderabad-india-2014",
-    "name": "Hyderabad",
+    "name": "Bengaluru & Hyderabad",
     "region": "India",
     "year": 2014,
-    "dates": "Nov 10 \u2013 21, 2014",
-    "duration": "11 days",
-    "travelStyle": "South Asia",
+    "dates": "Jan & Nov 2014",
+    "duration": "2 trips",
+    "travelStyle": "Work Travel & South India Culture",
     "coordinates": {
       "lat": 17.4421,
       "lng": 78.3721
     },
-    "coverImage": "https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&w=1200&q=80",
-    "summary": "Eleven days in Hyderabad experiencing Deccan heritage, spice markets, and vibrant city life.",
+    "coverImage": "media/international/hyderabad-india-2014/photos/cover.jpg",
+    "summary": "Two 2014 trips to South India \u2014 working with the engineering team in Bengaluru and Hyderabad, marveling at Vidhana Soudha, and navigating bustling auto-rickshaw streets.",
     "story": [
-      "Nearly two weeks in Hyderabad in November 2014 (with transit through New Delhi), discovering South India's cuisine, architecture, and energy."
+      "Two trips to South India in January and November 2014 brought us to both Bengaluru and Hyderabad \u2014 spending days collaborating with local engineering teams and evenings enjoying rich Indian cuisine with colleagues.",
+      "Sightseeing highlights included golden-hour views of Bengaluru's Neo-Dravidian Vidhana Soudha palace, vibrant auto-rickshaw traffic, and catching India's Republic Day festivities on January 26."
     ],
     "highlights": [
-      "11 days in Hyderabad",
-      "World-famous Hyderabadi cuisine",
-      "Historic forts and bazaars"
+      "Golden-hour architecture at Bengaluru's Vidhana Soudha",
+      "Collaborating with the local engineering team in Bengaluru and Hyderabad",
+      "Catching Republic Day celebrations on January 26, 2014",
+      "Bustling auto-rickshaw streets and unforgettable South Indian food"
     ],
     "favoriteSpots": [
       {
@@ -1554,9 +1556,34 @@
     ],
     "photos": [
       {
-        "src": "https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&w=1200&q=80",
-        "caption": "Hyderabad \u2014 replace with your personal photos in media/international/hyderabad-india-2014/photos/",
-        "date": "Nov 10 \u2013 21, 2014"
+        "src": "media/international/hyderabad-india-2014/photos/cover.jpg",
+        "caption": "Golden afternoon light on Bengaluru's grand Vidhana Soudha legislative palace",
+        "date": "Jan 24, 2014"
+      },
+      {
+        "src": "media/international/hyderabad-india-2014/photos/bengaluru-rickshaws.jpg",
+        "caption": "Lively green-and-yellow auto-rickshaws and scooters cruising through Bengaluru",
+        "date": "Jan 24, 2014"
+      },
+      {
+        "src": "media/international/hyderabad-india-2014/photos/india-tech-team.jpg",
+        "caption": "Working alongside the India engineering team in Bengaluru",
+        "date": "Jan 24, 2014"
+      },
+      {
+        "src": "media/international/hyderabad-india-2014/photos/indian-dinner.jpg",
+        "caption": "Sharing an evening Indian dinner with colleagues",
+        "date": "Jan 21, 2014"
+      },
+      {
+        "src": "media/international/hyderabad-india-2014/photos/republic-day.jpg",
+        "caption": "Festive Republic Day celebration grounds framed by bamboo (January 26, 2014)",
+        "date": "Jan 26, 2014"
+      },
+      {
+        "src": "media/international/hyderabad-india-2014/photos/bengaluru-dusk.jpg",
+        "caption": "Dusk over the palms and skyline of Bengaluru",
+        "date": "Jan 20, 2014"
       }
     ],
     "movies": [
@@ -1564,7 +1591,7 @@
         "title": "Hyderabad Highlight Reel",
         "type": "template",
         "src": "",
-        "poster": "https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&w=1200&q=80",
+        "poster": "media/international/hyderabad-india-2014/photos/cover.jpg",
         "duration": "2:00",
         "description": "Drop a .mp4 in media/international/hyderabad-india-2014/movies/ or link a YouTube/Vimeo video in data/international.json."
       }
