@@ -166,8 +166,8 @@
         "title": "Wild Saltwater Crocodile on the Daintree River",
         "type": "local",
         "src": "media/international/cairns-australia-2026/movies/daintree-crocodile.mp4",
-        "poster": "media/international/cairns-australia-2026/photos/cover.jpg",
-        "duration": "",
+        "poster": "media/international/cairns-australia-2026/movies/daintree-crocodile.jpg",
+        "duration": "0:10",
         "description": "Spotting a saltwater crocodile cruising the Daintree River in Tropical North Queensland."
       }
     ]
@@ -365,8 +365,8 @@
         "title": "Presidential Palace Changing of the Guard",
         "type": "local",
         "src": "media/international/bratislava-slovakia-2025/movies/changing-of-the-guard.mp4",
-        "poster": "media/international/bratislava-slovakia-2025/photos/cover.jpg",
-        "duration": "",
+        "poster": "media/international/bratislava-slovakia-2025/movies/changing-of-the-guard.jpg",
+        "duration": "0:20",
         "description": "Ceremonial Changing of the Guard outside Grassalkovich Palace in Bratislava."
       }
     ]
@@ -567,8 +567,8 @@
         "title": "Western Uganda Safari Highlight",
         "type": "local",
         "src": "media/international/western-uganda-2025/movies/uganda-safari-clip.mp4",
-        "poster": "media/international/western-uganda-2025/photos/cover.jpg",
-        "duration": "",
+        "poster": "media/international/western-uganda-2025/movies/uganda-safari-clip.jpg",
+        "duration": "0:11",
         "description": "Live wildlife footage from Queen Elizabeth National Park & Bwindi."
       }
     ]
@@ -866,8 +866,8 @@
         "title": "Madagascar Highlands Clip",
         "type": "local",
         "src": "media/international/madagascar-highlands-2023/movies/madagascar-highlight.mp4",
-        "poster": "media/international/madagascar-highlands-2023/photos/cover.jpg",
-        "duration": "",
+        "poster": "media/international/madagascar-highlands-2023/movies/madagascar-highlight.jpg",
+        "duration": "0:12",
         "description": "On-the-ground moments from our autumn 2023 Madagascar journey."
       }
     ]
@@ -1038,8 +1038,8 @@
         "title": "Samui Elephant Sanctuary",
         "type": "local",
         "src": "media/international/koh-samui-thailand-2022/movies/elephant-sanctuary.mp4",
-        "poster": "media/international/koh-samui-thailand-2022/photos/cover.jpg",
-        "duration": "",
+        "poster": "media/international/koh-samui-thailand-2022/movies/elephant-sanctuary.jpg",
+        "duration": "0:23",
         "description": "Spending time up close with rescued Asian elephants on Koh Samui."
       }
     ]
@@ -1270,8 +1270,8 @@
         "title": "Myanmar 2019 Clip",
         "type": "local",
         "src": "media/international/yangon-myanmar-2019/movies/myanmar-clip.mp4",
-        "poster": "media/international/yangon-myanmar-2019/photos/cover.jpg",
-        "duration": "",
+        "poster": "media/international/yangon-myanmar-2019/movies/myanmar-clip.jpg",
+        "duration": "0:06",
         "description": "Moments from our December 2019 trip to Yangon and Bago."
       }
     ]
