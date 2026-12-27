@@ -1241,20 +1241,22 @@
     "year": 2018,
     "dates": "Oct 6 \u2013 13, 2018",
     "duration": "7 days",
-    "travelStyle": "Black Sea & Eastern Europe",
+    "travelStyle": "Volunteer Build & Black Sea",
     "coordinates": {
       "lat": 44.1536,
       "lng": 28.616
     },
-    "coverImage": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
-    "summary": "A week in Romania pairing the Black Sea port city of Constanta with Bucharest.",
+    "coverImage": "media/international/romania-2018/photos/cover.jpg",
+    "summary": "A week in Romania combining Habitat for Humanity's Big Build 2018 near Constan\u021ba with the Art Nouveau Black Sea Casino and Bucharest's grand boulevards.",
     "story": [
-      "Arriving from Berlin in October 2018 to spend a week in Romania \u2014 mostly along the Black Sea coast in Constanta alongside time in Bucharest."
+      "Arriving from Berlin in October 2018, we explored Bucharest's Palace of the Parliament, Pia\u021ba Unirii fountains, and traditional papana\u0219i desserts before heading east to the Black Sea.",
+      "In Constan\u021ba, we joined Habitat for Humanity Romania's Big Build 2018 \u2014 spending days plastering and finishing new homes, then unwinding at golden hour along the Black Sea promenade beside the historic Art Nouveau Constan\u021ba Casino."
     ],
     "highlights": [
-      "Six days along the Black Sea in Constanta",
-      "Exploring Bucharest's boulevards and Old Town",
-      "Paired with Berlin autumn trip"
+      "Habitat for Humanity Romania's Big Build 2018 near Constan\u021ba",
+      "Golden hour at the Art Nouveau Constan\u021ba Casino on the Black Sea",
+      "Touring the Palace of the Parliament and Pia\u021ba Unirii in Bucharest",
+      "Trying traditional Romanian papana\u0219i dessert and Black Sea sunsets"
     ],
     "favoriteSpots": [
       {
@@ -1265,15 +1267,51 @@
     ],
     "tags": [
       "Europe",
+      "Volunteer",
       "Coastline",
-      "City",
-      "History"
+      "History",
+      "Food"
     ],
     "photos": [
       {
-        "src": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
-        "caption": "Constanta & Bucharest \u2014 replace with your personal photos in media/international/romania-2018/photos/",
-        "date": "Oct 6 \u2013 13, 2018"
+        "src": "media/international/romania-2018/photos/cover.jpg",
+        "caption": "Golden-hour light on the iconic Art Nouveau Constan\u021ba Casino beside the Black Sea",
+        "date": "Oct 11, 2018"
+      },
+      {
+        "src": "media/international/romania-2018/photos/black-sea-promenade.jpg",
+        "caption": "Standing along the white seafront railing above crashing Black Sea waves",
+        "date": "Oct 11, 2018"
+      },
+      {
+        "src": "media/international/romania-2018/photos/big-build-plastering.jpg",
+        "caption": "Plastering ceilings overhead during Habitat for Humanity's Big Build 2018 in Romania",
+        "date": "Oct 09, 2018"
+      },
+      {
+        "src": "media/international/romania-2018/photos/constanta-sunset.jpg",
+        "caption": "Fiery orange sunset glowing across the rooftops of Constan\u021ba",
+        "date": "Oct 07, 2018"
+      },
+      {
+        "src": "media/international/romania-2018/photos/bucharest-fountains.jpg",
+        "caption": "Sunny afternoon by the grand fountains of Pia\u021ba Unirii in Bucharest",
+        "date": "Oct 06, 2018"
+      },
+      {
+        "src": "media/international/romania-2018/photos/palace-of-parliament.jpg",
+        "caption": "Inside the immense marble corridors of Bucharest's Palace of the Parliament",
+        "date": "Oct 07, 2018"
+      },
+      {
+        "src": "media/international/romania-2018/photos/papanasi-dessert.jpg",
+        "caption": "Sampling traditional Romanian papana\u0219i dessert with friends in Bucharest",
+        "date": "Oct 06, 2018"
+      },
+      {
+        "src": "media/international/romania-2018/photos/autumn-black-sea.jpg",
+        "caption": "Autumn foliage framing the sandy shoreline of the Black Sea",
+        "date": "Oct 13, 2018"
       }
     ],
     "movies": [
@@ -1281,7 +1319,7 @@
         "title": "Constanta & Bucharest Highlight Reel",
         "type": "template",
         "src": "",
-        "poster": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
+        "poster": "media/international/romania-2018/photos/cover.jpg",
         "duration": "2:00",
         "description": "Drop a .mp4 in media/international/romania-2018/movies/ or link a YouTube/Vimeo video in data/international.json."
       }
