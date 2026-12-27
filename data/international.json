@@ -782,20 +782,22 @@
     "year": 2023,
     "dates": "Sep 29 \u2013 Oct 15, 2023",
     "duration": "16 days",
-    "travelStyle": "Highlands & Culture",
+    "travelStyle": "Volunteer Build & Highlands",
     "coordinates": {
       "lat": -19.8554,
       "lng": 47.0373
     },
-    "coverImage": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=80",
-    "summary": "Over two weeks in Madagascar's central highlands \u2014 spanning Antananarivo and twelve days in Antsirabe.",
+    "coverImage": "media/international/madagascar-highlands-2023/photos/cover.jpg",
+    "summary": "Sixteen days in Madagascar's central highlands \u2014 brick home building in Antsirabe, emerald volcanic Lac Tritriva, ring-tailed lemurs, and the Rova of Antananarivo.",
     "story": [
-      "Sixteen days in Madagascar in autumn 2023, splitting time between the hillside capital of Antananarivo and an extended twelve-day stay in the highland city of Antsirabe."
+      "Sixteen unforgettable days in Madagascar in autumn 2023 \u2014 starting in hillside Antananarivo with a visit to the Rova Queen's Palace and spotting ring-tailed lemurs before heading south to Antsirabe.",
+      "During twelve days in Antsirabe, we laid red clay bricks on a volunteer home build, explored the emerald-green volcanic crater lake of Lac Tritriva, watched zebu oxcarts wind down red-earth lanes, and spotted a 'Madison, Wisconsin 15,220 km' sign halfway around the world."
     ],
     "highlights": [
-      "12 days in Antsirabe's central highlands",
-      "Exploring Antananarivo's hillside neighborhoods",
-      "Unique landscapes, markets, and culture"
+      "Emerald volcanic crater lake of Lac Tritriva near Antsirabe",
+      "Red-brick volunteer home build in the central highlands",
+      "Spotting ring-tailed lemurs and exploring the Rova of Antananarivo",
+      "Finding the 'Madison, Wisconsin 15,220 km' signpost in Antsirabe"
     ],
     "favoriteSpots": [
       {
@@ -806,14 +808,51 @@
     ],
     "tags": [
       "Africa",
+      "Volunteer",
+      "Wildlife",
       "Culture",
       "Adventure"
     ],
     "photos": [
       {
-        "src": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=80",
-        "caption": "Antananarivo & Antsirabe \u2014 replace with your personal photos in media/international/madagascar-highlands-2023/photos/",
-        "date": "Sep 29 \u2013 Oct 15, 2023"
+        "src": "media/international/madagascar-highlands-2023/photos/cover.jpg",
+        "caption": "Beside the deep emerald-green volcanic crater waters of Lac Tritriva near Antsirabe",
+        "date": "Oct 08, 2023"
+      },
+      {
+        "src": "media/international/madagascar-highlands-2023/photos/ring-tailed-lemurs.jpg",
+        "caption": "Ring-tailed lemurs sunbathing along the water's edge",
+        "date": "Sep 30, 2023"
+      },
+      {
+        "src": "media/international/madagascar-highlands-2023/photos/rova-palace.jpg",
+        "caption": "The historic Queen's Palace (Rova of Antananarivo) under clear highland skies",
+        "date": "Oct 01, 2023"
+      },
+      {
+        "src": "media/international/madagascar-highlands-2023/photos/antsirabe-brick-build.jpg",
+        "caption": "Laying red clay bricks on the volunteer home build in Antsirabe",
+        "date": "Oct 04, 2023"
+      },
+      {
+        "src": "media/international/madagascar-highlands-2023/photos/madison-wi-signpost.jpg",
+        "caption": "Spotting 'Madison, Wisconsin \u2014 15,220 km' on the distance signpost in Antsirabe",
+        "date": "Oct 06, 2023"
+      },
+      {
+        "src": "media/international/madagascar-highlands-2023/photos/zebu-oxcart.jpg",
+        "caption": "Zebu oxcart hauling harvest along the red-earth hills of Antsirabe",
+        "date": "Oct 03, 2023"
+      },
+      {
+        "src": "media/international/madagascar-highlands-2023/photos/antananarivo-rooftops.jpg",
+        "caption": "Golden-hour light across the terraced rooftops of Antananarivo",
+        "date": "Sep 29, 2023"
+      },
+      {
+        "src": "media/international/madagascar-highlands-2023/photos/wetland-sanctuary.jpg",
+        "caption": "Waterbirds gathering across the highland wetlands outside Antananarivo",
+        "date": "Sep 30, 2023"
       }
     ],
     "movies": [
@@ -821,7 +860,7 @@
         "title": "Antananarivo & Antsirabe Highlight Reel",
         "type": "template",
         "src": "",
-        "poster": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=80",
+        "poster": "media/international/madagascar-highlands-2023/photos/cover.jpg",
         "duration": "2:00",
         "description": "Drop a .mp4 in media/international/madagascar-highlands-2023/movies/ or link a YouTube/Vimeo video in data/international.json."
       }
