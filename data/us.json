@@ -1095,7 +1095,7 @@
       "lat": 38.6394,
       "lng": -90.2037
     },
-    "coverImage": "https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=1200&q=80",
+    "coverImage": "media/us/st-louis-missouri-2026/photos/cover.jpg",
     "summary": "Four visits to the Gateway City along the Mississippi River from 2014 through April 2026.",
     "story": [
       "Multiple trips to St. Louis across four years \u2014 from the iconic Gateway Arch and Forest Park to spring 2026 visits."
@@ -1119,9 +1119,24 @@
     ],
     "photos": [
       {
-        "src": "https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=1200&q=80",
-        "caption": "St. Louis \u2014 replace with your personal photos in media/us/st-louis-missouri-2026/photos/",
-        "date": "2014, 2015, 2017 & 2026"
+        "src": "media/us/st-louis-missouri-2026/photos/cover.jpg",
+        "caption": "Soaring stainless-steel curve of the Gateway Arch against clear St. Louis skies",
+        "date": "Apr 22, 2015"
+      },
+      {
+        "src": "media/us/st-louis-missouri-2026/photos/view-from-arch-top.jpg",
+        "caption": "Looking down from the observation windows at the top of the Gateway Arch",
+        "date": "Apr 22, 2015"
+      },
+      {
+        "src": "media/us/st-louis-missouri-2026/photos/old-courthouse-rotunda.jpg",
+        "caption": "Inside the historic Old Courthouse rotunda at Gateway Arch National Park",
+        "date": "Apr 22, 2015"
+      },
+      {
+        "src": "media/us/st-louis-missouri-2026/photos/robotics-team-old-courthouse.jpg",
+        "caption": "Robotics team gathered at the Dred and Harriet Scott statue outside the Old Courthouse",
+        "date": "Apr 22, 2015"
       }
     ],
     "movies": [],
