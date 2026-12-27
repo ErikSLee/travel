@@ -1233,23 +1233,25 @@
     "id": "costa-rica-2009",
     "name": "San Jose & Central Valley",
     "region": "Costa Rica",
-    "year": 2009,
-    "dates": "Apr 5 \u2013 11, 2009",
+    "year": 2008,
+    "dates": "Apr 5 \u2013 11, 2008",
     "duration": "6 days",
-    "travelStyle": "Central America",
+    "travelStyle": "Family Rainforest Adventure",
     "coordinates": {
       "lat": 9.9982,
       "lng": -84.207
     },
-    "coverImage": "https://images.unsplash.com/photo-1518182170546-07661fd94144?auto=format&fit=crop&w=1200&q=80",
-    "summary": "Spring 2009 journey to Costa Rica's lush Central Valley and tropical landscapes.",
+    "coverImage": "media/international/costa-rica-2009/photos/cover.jpg",
+    "summary": "Family spring adventure in Costa Rica \u2014 misty waterfalls, wild sloths, butterfly gardens, river safaris, horseback riding, and rainforest zip-lining.",
     "story": [
-      "Six days in Costa Rica in April 2009 \u2014 one of the earliest trips captured in the travel archive."
+      "Six action-packed days with the family in Costa Rica in April 2008, exploring lush cloud forests, thundering waterfalls, and tropical riverbanks.",
+      "From spotting a wild sloth in the trees and holding butterflies in the rain to horseback riding and soaring across the jungle canopy on zip-lines, every day was pure pura vida adventure."
     ],
     "highlights": [
-      "Lush Central Valley mountains",
-      "Pura vida hospitality",
-      "2009 Central America adventure"
+      "Misty rainforest waterfalls and mossy canyon trails",
+      "Spotting a wild sloth up in the canopy",
+      "Family canopy zip-line adventure over the river valley",
+      "Riverboat wildlife tour, butterfly garden, and horseback riding"
     ],
     "favoriteSpots": [
       {
@@ -1260,14 +1262,51 @@
     ],
     "tags": [
       "Central America",
+      "Family",
       "Nature",
+      "Wildlife",
       "Adventure"
     ],
     "photos": [
       {
-        "src": "https://images.unsplash.com/photo-1518182170546-07661fd94144?auto=format&fit=crop&w=1200&q=80",
-        "caption": "San Jose & Central Valley \u2014 replace with your personal photos in media/international/costa-rica-2009/photos/",
-        "date": "Apr 5 \u2013 11, 2009"
+        "src": "media/international/costa-rica-2009/photos/cover.jpg",
+        "caption": "Misty rainforest waterfall plunging down mossy volcanic rock",
+        "date": "Apr 07, 2008"
+      },
+      {
+        "src": "media/international/costa-rica-2009/photos/sloth-canopy.jpg",
+        "caption": "Wild sloth resting high in the Costa Rican rainforest canopy",
+        "date": "Apr 06, 2008"
+      },
+      {
+        "src": "media/international/costa-rica-2009/photos/canopy-zipline.jpg",
+        "caption": "Zip-lining above the jungle canopy and river valley",
+        "date": "Apr 08, 2008"
+      },
+      {
+        "src": "media/international/costa-rica-2009/photos/zipline-crew.jpg",
+        "caption": "Geared up in yellow helmets for the rainforest canopy tour",
+        "date": "Apr 08, 2008"
+      },
+      {
+        "src": "media/international/costa-rica-2009/photos/butterfly-garden.jpg",
+        "caption": "Butterfly landing right on hand during a rainforest shower",
+        "date": "Apr 06, 2008"
+      },
+      {
+        "src": "media/international/costa-rica-2009/photos/horseback-riding.jpg",
+        "caption": "Saddling up for a horseback ride through the countryside",
+        "date": "Apr 08, 2008"
+      },
+      {
+        "src": "media/international/costa-rica-2009/photos/river-safari.jpg",
+        "caption": "Cruising along the jungle river spotting wildlife",
+        "date": "Apr 06, 2008"
+      },
+      {
+        "src": "media/international/costa-rica-2009/photos/jungle-lodge.jpg",
+        "caption": "Morning walk along the tropical garden path by the thatched lodge",
+        "date": "Apr 07, 2008"
       }
     ],
     "movies": [
@@ -1275,7 +1314,7 @@
         "title": "San Jose & Central Valley Highlight Reel",
         "type": "template",
         "src": "",
-        "poster": "https://images.unsplash.com/photo-1518182170546-07661fd94144?auto=format&fit=crop&w=1200&q=80",
+        "poster": "media/international/costa-rica-2009/photos/cover.jpg",
         "duration": "2:00",
         "description": "Drop a .mp4 in media/international/costa-rica-2009/movies/ or link a YouTube/Vimeo video in data/international.json."
       }
