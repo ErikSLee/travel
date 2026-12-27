@@ -112,15 +112,17 @@
       "lat": -16.9116,
       "lng": 145.772
     },
-    "coverImage": "https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=1200&q=80",
-    "summary": "Tropical gateway to the Great Barrier Reef, Port Douglas, and ancient Queensland rainforest.",
+    "coverImage": "media/international/cairns-australia-2026/photos/cover.jpg",
+    "summary": "Scuba diving the Great Barrier Reef, exploring Mossman Gorge and Cape Tribulation in Daintree National Park, and spotting saltwater crocodiles.",
     "story": [
-      "Four days in Tropical North Queensland exploring Cairns and heading north toward Port Douglas before continuing on to Papua New Guinea."
+      "Four unforgettable days in Tropical North Queensland \u2014 heading out onto the turquoise Great Barrier Reef in wetsuits for a day of diving and celebrating on the back deck.",
+      "On land, we explored the ancient Daintree Rainforest: walking the boulder-lined river at Mossman Gorge, spotting a massive saltwater crocodile along the Daintree River, and reaching Cape Tribulation where reef meets rainforest."
     ],
     "highlights": [
-      "Cairns waterfront and tropical coast",
-      "Day excursion north toward Port Douglas / Daintree",
-      "Gateway to the Great Barrier Reef"
+      "Scuba diving and celebrating out on the Great Barrier Reef",
+      "Exploring Mossman Gorge in Daintree National Park",
+      "Spotting a wild saltwater crocodile on the Daintree River",
+      "Reaching Cape Tribulation where World Heritage Reef meets Rainforest"
     ],
     "favoriteSpots": [
       {
@@ -131,14 +133,41 @@
     ],
     "tags": [
       "Australia",
-      "Coastline",
-      "Nature"
+      "Diving",
+      "Reef",
+      "Rainforest",
+      "Wildlife"
     ],
     "photos": [
       {
-        "src": "https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=1200&q=80",
-        "caption": "Cairns & Tropical North Queensland \u2014 replace with your personal photos in media/international/cairns-australia-2026/photos/",
-        "date": "Sep 23 \u2013 26, 2026"
+        "src": "media/international/cairns-australia-2026/photos/cover.jpg",
+        "caption": "Boulder-lined rainforest river at Mossman Gorge in Daintree National Park",
+        "date": "Sep 25, 2026"
+      },
+      {
+        "src": "media/international/cairns-australia-2026/photos/great-barrier-reef-dive.jpg",
+        "caption": "Wetsuits on and ready to dive the Great Barrier Reef",
+        "date": "Sep 24, 2026"
+      },
+      {
+        "src": "media/international/cairns-australia-2026/photos/reef-celebration.jpg",
+        "caption": "Celebrating a memorable day out on the Great Barrier Reef",
+        "date": "Sep 24, 2026"
+      },
+      {
+        "src": "media/international/cairns-australia-2026/photos/mossman-gorge.jpg",
+        "caption": "Welcome to Mossman Gorge in UNESCO-listed Daintree National Park",
+        "date": "Sep 25, 2026"
+      },
+      {
+        "src": "media/international/cairns-australia-2026/photos/daintree-crocodile.jpg",
+        "caption": "Wild saltwater crocodile sunning on the banks of the Daintree River",
+        "date": "Sep 25, 2026"
+      },
+      {
+        "src": "media/international/cairns-australia-2026/photos/cape-tribulation.jpg",
+        "caption": "Cape Tribulation \u2014 where the Great Barrier Reef meets the Daintree Rainforest",
+        "date": "Sep 25, 2026"
       }
     ],
     "movies": [
@@ -146,7 +175,7 @@
         "title": "Cairns & Tropical North Queensland Highlight Reel",
         "type": "template",
         "src": "",
-        "poster": "https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=1200&q=80",
+        "poster": "media/international/cairns-australia-2026/photos/cover.jpg",
         "duration": "2:00",
         "description": "Drop a .mp4 in media/international/cairns-australia-2026/movies/ or link a YouTube/Vimeo video in data/international.json."
       }
@@ -164,15 +193,16 @@
       "lat": -33.8718,
       "lng": 151.2184
     },
-    "coverImage": "https://images.unsplash.com/photo-1506973035872-a4ec16b8e8d9?auto=format&fit=crop&w=1200&q=80",
-    "summary": "Arriving in Melbourne before spending three full days exploring Sydney Harbour and coastal neighborhoods.",
+    "coverImage": "media/international/sydney-australia-2026/photos/cover.jpg",
+    "summary": "Ferry rides past the Sydney Opera House and Harbour Bridge, downtown George Street walks, and rainy-day sightseeing.",
     "story": [
       "Kicking off the September 2026 South Pacific adventure with a stop in Melbourne and three packed days exploring Sydney."
     ],
     "highlights": [
-      "Sydney Harbour and waterfront walks",
-      "Melbourne arrival stopover",
-      "Starting point for the Australia & PNG journey"
+      "Harbour ferry cruise past the Sydney Opera House and Harbour Bridge",
+      "Walking George Street and Circular Quay in downtown Sydney",
+      "Open-top bus tour through Sydney in the rain",
+      "Kickoff to our September 2026 Australia & Papua New Guinea trip"
     ],
     "favoriteSpots": [
       {
@@ -188,9 +218,19 @@
     ],
     "photos": [
       {
-        "src": "https://images.unsplash.com/photo-1506973035872-a4ec16b8e8d9?auto=format&fit=crop&w=1200&q=80",
-        "caption": "Sydney & Melbourne \u2014 replace with your personal photos in media/international/sydney-australia-2026/photos/",
-        "date": "Sep 20 \u2013 23, 2026"
+        "src": "media/international/sydney-australia-2026/photos/cover.jpg",
+        "caption": "Cruising Sydney Harbour past the Opera House and Harbour Bridge under blue skies",
+        "date": "Sep 20, 2026"
+      },
+      {
+        "src": "media/international/sydney-australia-2026/photos/george-street.jpg",
+        "caption": "Strolling George Street in downtown Sydney",
+        "date": "Sep 20, 2026"
+      },
+      {
+        "src": "media/international/sydney-australia-2026/photos/sydney-bus-tour.jpg",
+        "caption": "Braving a rainy-day open-top sightseeing bus through Sydney",
+        "date": "Sep 22, 2026"
       }
     ],
     "movies": [
@@ -198,7 +238,7 @@
         "title": "Sydney & Melbourne Highlight Reel",
         "type": "template",
         "src": "",
-        "poster": "https://images.unsplash.com/photo-1506973035872-a4ec16b8e8d9?auto=format&fit=crop&w=1200&q=80",
+        "poster": "media/international/sydney-australia-2026/photos/cover.jpg",
         "duration": "2:00",
         "description": "Drop a .mp4 in media/international/sydney-australia-2026/movies/ or link a YouTube/Vimeo video in data/international.json."
       }
