@@ -411,14 +411,15 @@
       "lng": 32.4979
     },
     "coverImage": "media/international/entebbe-jinja-uganda-2025/photos/cover.jpg",
-    "summary": "Two weeks across Uganda \u2014 from Lake Victoria shores in Entebbe to Jinja and eastern Uganda.",
+    "summary": "Two weeks across Uganda \u2014 evening walks along Lake Victoria in Entebbe, visiting rescued chimpanzees, spotting rainbow agama lizards, and exploring Jinja and eastern Uganda.",
     "story": [
       "Two unforgettable weeks in Uganda in late May and early June 2025, spanning Entebbe on Lake Victoria, Jinja near the source of the Nile, and extended time in eastern Uganda."
     ],
     "highlights": [
-      "Entebbe and Lake Victoria shoreline",
-      "Jinja and eastern Uganda stay",
-      "Two weeks traveling across East Africa"
+      "Evening walks along the stone seawall of Lake Victoria in Entebbe",
+      "Visiting rescued chimpanzees on Lake Victoria / Entebbe",
+      "Spotting colorful African rainbow agama lizards",
+      "Jinja and eastern Uganda stay across two unforgettable weeks"
     ],
     "favoriteSpots": [
       {
@@ -435,7 +436,32 @@
     "photos": [
       {
         "src": "media/international/entebbe-jinja-uganda-2025/photos/cover.jpg",
-        "caption": "Golden morning light over the hills and streets of Uganda",
+        "caption": "Evening stroll along the stone shoreline of Lake Victoria in Entebbe",
+        "date": "May 25, 2025"
+      },
+      {
+        "src": "media/international/entebbe-jinja-uganda-2025/photos/lake-victoria-chimp.jpg",
+        "caption": "Rescued chimpanzee at the Lake Victoria / Entebbe sanctuary",
+        "date": "May 25, 2025"
+      },
+      {
+        "src": "media/international/entebbe-jinja-uganda-2025/photos/chimps-lawn.jpg",
+        "caption": "Chimpanzees roaming the green sanctuary grounds",
+        "date": "May 25, 2025"
+      },
+      {
+        "src": "media/international/entebbe-jinja-uganda-2025/photos/agama-lizards.jpg",
+        "caption": "Vibrant orange-headed African rainbow agama lizards sunning on the stone walkway",
+        "date": "May 25, 2025"
+      },
+      {
+        "src": "media/international/entebbe-jinja-uganda-2025/photos/lakeside-briefing.jpg",
+        "caption": "Trip briefing with the crew under a lakeside gazebo overlooking Lake Victoria",
+        "date": "May 25, 2025"
+      },
+      {
+        "src": "media/international/entebbe-jinja-uganda-2025/photos/entebbe-morning.jpg",
+        "caption": "Golden morning light over the hills and red-earth roads of Entebbe",
         "date": "May 25, 2025"
       }
     ],
@@ -526,6 +552,11 @@
       {
         "src": "media/international/western-uganda-2025/photos/bush-plane-crew.jpg",
         "caption": "Flying by bush plane with our crew into western Uganda",
+        "date": "May 26, 2025"
+      },
+      {
+        "src": "media/international/western-uganda-2025/photos/equator-crossing.jpg",
+        "caption": "Crew photo at the Queen Elizabeth National Park Equator monument",
         "date": "May 26, 2025"
       }
     ],
