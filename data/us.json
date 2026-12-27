@@ -69,20 +69,22 @@
     "year": 2026,
     "dates": "2021 \u2013 2026 (6 years)",
     "duration": "Multiple trips",
-    "travelStyle": "Mid-Atlantic",
+    "travelStyle": "Family Visits & Harborfront",
     "coordinates": {
       "lat": 39.2744,
       "lng": -76.6017
     },
-    "coverImage": "https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=1200&q=80",
-    "summary": "Regular East Coast visits spanning Baltimore's harbor neighborhoods and day trips into Washington, D.C.",
+    "coverImage": "media/us/baltimore-dc-maryland-2026/photos/cover.jpg",
+    "summary": "Year-round family visits to Baltimore across six years \u2014 sunny Inner Harbor boardwalk strolls, autumn parks, soccer sidelines, and excursions to D.C.",
     "story": [
-      "A cherished East Coast destination visited every single year from 2021 through 2026, with hundreds of hours exploring Baltimore and excursions to D.C. and the Chesapeake Bay."
+      "A cherished East Coast destination visited every single year from 2021 through 2026 \u2014 soaking up family time across every season in Baltimore.",
+      "From sunny mornings on the harbor boardwalk past tall ships and historic piers to crisp autumn park afternoons, Harbor East lunches, and quick trips down to Washington, D.C., Maryland feels like a second home."
     ],
     "highlights": [
-      "Visited every year from 2021 to 2026",
-      "Inner Harbor and historic Baltimore neighborhoods",
-      "Easy excursions to Washington, D.C."
+      "Visited every year from 2021 through 2026 across all four seasons",
+      "Sunny boardwalk walks along Baltimore's Inner Harbor & Fells Point",
+      "Family soccer games, neighborhood parks, and Harbor East dining",
+      "Easy day excursions to Washington, D.C. and the Chesapeake Bay"
     ],
     "favoriteSpots": [
       {
@@ -92,15 +94,41 @@
       }
     ],
     "tags": [
+      "Family",
       "City",
       "East Coast",
-      "History"
+      "Harbor"
     ],
     "photos": [
       {
-        "src": "https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=1200&q=80",
-        "caption": "Baltimore & Washington, D.C. \u2014 replace with your personal photos in media/us/baltimore-dc-maryland-2026/photos/",
-        "date": "2021 \u2013 2026 (6 years)"
+        "src": "media/us/baltimore-dc-maryland-2026/photos/cover.jpg",
+        "caption": "Sunny morning along the Baltimore harbor boardwalk with sailboats and historic stacks across the water",
+        "date": "Jun 02, 2023"
+      },
+      {
+        "src": "media/us/baltimore-dc-maryland-2026/photos/port-of-baltimore.jpg",
+        "caption": "Massive sealift vessels docked along the Port of Baltimore waterfront",
+        "date": "Aug 14, 2022"
+      },
+      {
+        "src": "media/us/baltimore-dc-maryland-2026/photos/autumn-park.jpg",
+        "caption": "Crisp November leaves in a Baltimore neighborhood park",
+        "date": "Nov 12, 2022"
+      },
+      {
+        "src": "media/us/baltimore-dc-maryland-2026/photos/spring-stroll.jpg",
+        "caption": "Spring sunshine under the budding trees in Baltimore",
+        "date": "Apr 14, 2023"
+      },
+      {
+        "src": "media/us/baltimore-dc-maryland-2026/photos/harbor-east-lunch.jpg",
+        "caption": "Patio lunch in Baltimore's Harbor East",
+        "date": "Apr 15, 2023"
+      },
+      {
+        "src": "media/us/baltimore-dc-maryland-2026/photos/family-silly-selfie.jpg",
+        "caption": "Goofy family moments during a winter visit to Maryland",
+        "date": "Mar 03, 2023"
       }
     ],
     "movies": [
@@ -108,7 +136,7 @@
         "title": "Baltimore & Washington, D.C. Highlight Reel",
         "type": "template",
         "src": "",
-        "poster": "https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=1200&q=80",
+        "poster": "media/us/baltimore-dc-maryland-2026/photos/cover.jpg",
         "duration": "2:00",
         "description": "Drop a .mp4 in media/us/baltimore-dc-maryland-2026/movies/ or link a YouTube/Vimeo video in data/us.json."
       }
