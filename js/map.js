@@ -261,7 +261,14 @@ export class TravelMap {
     wrap.innerHTML = `
       ${
         isUnvisited
-          ? `<div class="popup-unvisited-banner">Not Visited Yet</div>`
+          ? `<div class="popup-unvisited-banner">Not Visited Yet</div>
+      ${
+        dest.coverImage
+          ? `<div class="popup-img-wrap">
+        <img src="${dest.coverImage}" alt="${dest.name}" style="filter:grayscale(35%) brightness(0.9)" />
+      </div>`
+          : ''
+      }`
           : `<div class="popup-img-wrap">
         <img src="${dest.coverImage || FALLBACK_SVG}" alt="${dest.name}" />
         <span class="popup-year">${badgeText}</span>

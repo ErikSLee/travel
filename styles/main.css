@@ -849,6 +849,17 @@ textarea {
   background: linear-gradient(135deg, #4a1d1a 0%, #241615 100%);
 }
 
+.dest-card.is-unvisited .dest-card-media img,
+.timeline-card.is-unvisited .timeline-card-media img {
+  filter: grayscale(42%) brightness(0.86);
+  transition: transform 0.45s ease, filter 0.25s ease;
+}
+
+.dest-card.is-unvisited:hover .dest-card-media img,
+.timeline-card.is-unvisited:hover .timeline-card-media img {
+  filter: grayscale(0%) brightness(1);
+}
+
 .timeline-card.is-unvisited {
   border-color: rgba(214, 54, 44, 0.28);
 }
