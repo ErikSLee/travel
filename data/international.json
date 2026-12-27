@@ -373,26 +373,27 @@
   },
   {
     "id": "entebbe-jinja-uganda-2025",
-    "name": "Entebbe, Kampala & Jinja",
+    "name": "Entebbe, Jinja & Eastern Uganda",
     "region": "Uganda",
     "year": 2025,
     "dates": "May 25 \u2013 Jun 7, 2025",
     "duration": "2 weeks",
-    "travelStyle": "East Africa Exploration",
+    "travelStyle": "Volunteer Build & Lake Victoria",
     "coordinates": {
       "lat": 0.0778,
       "lng": 32.4979
     },
     "coverImage": "media/international/entebbe-jinja-uganda-2025/photos/cover.jpg",
-    "summary": "Two weeks across Uganda \u2014 evening walks along Lake Victoria in Entebbe, visiting rescued chimpanzees, spotting rainbow agama lizards, and exploring Jinja and eastern Uganda.",
+    "summary": "Two weeks across Uganda \u2014 evening walks along Lake Victoria in Entebbe, rescued chimpanzees, and a hands-on red-brick home build in eastern Uganda.",
     "story": [
-      "Two unforgettable weeks in Uganda in late May and early June 2025, spanning Entebbe on Lake Victoria, Jinja near the source of the Nile, and extended time in eastern Uganda."
+      "Beginning on the shores of Lake Victoria in Entebbe, we visited rescued chimpanzees, spotted colorful rainbow agama lizards, and briefed with our team under a lakeside gazebo.",
+      "After our western Uganda safari, we spent early June in eastern Uganda near Jinja and Iganga \u2014 digging foundation trenches by hand, hauling water by bicycle, laying red clay bricks alongside local masons, and sharing unforgettable smiles with village families and kids."
     ],
     "highlights": [
+      "Red-brick volunteer home build alongside local masons in eastern Uganda",
       "Evening walks along the stone seawall of Lake Victoria in Entebbe",
-      "Visiting rescued chimpanzees on Lake Victoria / Entebbe",
-      "Spotting colorful African rainbow agama lizards",
-      "Jinja and eastern Uganda stay across two unforgettable weeks"
+      "Visiting rescued chimpanzees on Lake Victoria",
+      "Warm hospitality and laughter with village families and kids"
     ],
     "favoriteSpots": [
       {
@@ -403,6 +404,8 @@
     ],
     "tags": [
       "Africa",
+      "Volunteer",
+      "Community",
       "Nature",
       "Culture"
     ],
@@ -436,6 +439,41 @@
         "src": "media/international/entebbe-jinja-uganda-2025/photos/entebbe-morning.jpg",
         "caption": "Golden morning light over the hills and red-earth roads of Entebbe",
         "date": "May 25, 2025"
+      },
+      {
+        "src": "media/international/entebbe-jinja-uganda-2025/photos/eastern-uganda-bricklaying.jpg",
+        "caption": "Laying red clay bricks along the mason's line surrounded by lush banana groves",
+        "date": "Jun 02, 2025"
+      },
+      {
+        "src": "media/international/entebbe-jinja-uganda-2025/photos/digging-foundations.jpg",
+        "caption": "Digging foundation trenches by hand alongside local builders in eastern Uganda",
+        "date": "Jun 02, 2025"
+      },
+      {
+        "src": "media/international/entebbe-jinja-uganda-2025/photos/water-bicycle.jpg",
+        "caption": "Delivering yellow jerrycans of water by bicycle across the village lane to the build site",
+        "date": "Jun 02, 2025"
+      },
+      {
+        "src": "media/international/entebbe-jinja-uganda-2025/photos/concrete-footings.jpg",
+        "caption": "Fresh concrete footings poured in the hand-dug trenches with bricks stacked ready",
+        "date": "Jun 03, 2025"
+      },
+      {
+        "src": "media/international/entebbe-jinja-uganda-2025/photos/brick-teamwork.jpg",
+        "caption": "Volunteers and local masons working side-by-side raising the foundation walls",
+        "date": "Jun 04, 2025"
+      },
+      {
+        "src": "media/international/entebbe-jinja-uganda-2025/photos/village-children.jpg",
+        "caption": "Warm smiles and conversation with local kids along the lush village path",
+        "date": "Jun 03, 2025"
+      },
+      {
+        "src": "media/international/entebbe-jinja-uganda-2025/photos/village-farewell.jpg",
+        "caption": "Kids waving in front of the village home framed by banana palms",
+        "date": "Jun 05, 2025"
       }
     ],
     "movies": []
