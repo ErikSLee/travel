@@ -1242,5 +1242,85 @@
       2014,
       2013
     ]
+  },
+  {
+    "id": "arches-moab-utah-2015",
+    "name": "Arches National Park & Moab",
+    "region": "Utah",
+    "year": 2015,
+    "dates": "November 7, 2015",
+    "duration": "1 day",
+    "travelStyle": "Red Rock Arches & Scenic Drive",
+    "coordinates": {
+      "lat": 38.7331,
+      "lng": -109.5925
+    },
+    "coverImage": "media/us/arches-national-park-2015/photos/cover.jpg",
+    "summary": "Over 2,000 natural red sandstone arches, Balanced Rock, and Courthouse Towers set against the snow-capped La Sal Mountains.",
+    "story": [
+      "Explored Arches National Park near Moab on a crisp, blue-sky November day in 2015 \u2014 driving the scenic road past Courthouse Towers, The Three Gossips, and Balanced Rock with fresh snow gleaming on the distant La Sal Mountains.",
+      "Hiked out along red sandstone trails in late-afternoon golden light to take in natural arches framed against the deep Utah sky."
+    ],
+    "highlights": [
+      "Balanced Rock framed against the snow-capped La Sal Mountains",
+      "Scenic drive past Courthouse Towers and The Three Gossips",
+      "Golden-hour trail hike beneath towering natural sandstone arches"
+    ],
+    "favoriteSpots": [
+      {
+        "name": "Balanced Rock",
+        "type": "Landmark",
+        "note": "Iconic 128-foot sandstone spire backed by snow-dusted peaks."
+      },
+      {
+        "name": "Courthouse Towers & Park Avenue",
+        "type": "Scenic Drive",
+        "note": "Towering red-rock monoliths lining the park road."
+      }
+    ],
+    "tags": [
+      "National Park",
+      "Desert",
+      "Hiking",
+      "Road Trip"
+    ],
+    "photos": [
+      {
+        "src": "media/us/arches-national-park-2015/photos/cover.jpg",
+        "caption": "Balanced Rock standing tall with the snow-capped La Sal Mountains on the horizon",
+        "date": "Nov 07, 2015"
+      },
+      {
+        "src": "media/us/arches-national-park-2015/photos/trail-to-arch.jpg",
+        "caption": "Hiking the red-rock trail toward a natural sandstone arch in golden autumn light",
+        "date": "Nov 07, 2015"
+      },
+      {
+        "src": "media/us/arches-national-park-2015/photos/skyline-arch-closeup.jpg",
+        "caption": "Close-up of a natural red sandstone arch glowing against the deep Utah sky",
+        "date": "Nov 07, 2015"
+      },
+      {
+        "src": "media/us/arches-national-park-2015/photos/la-sal-mountains.jpg",
+        "caption": "Snow-dusted La Sal Mountains rising behind the red sandstone formations of Arches",
+        "date": "Nov 07, 2015"
+      },
+      {
+        "src": "media/us/arches-national-park-2015/photos/scenic-drive-courthouse.jpg",
+        "caption": "Driving the Arches Scenic Drive past Courthouse Towers and The Three Gossips",
+        "date": "Nov 07, 2015"
+      },
+      {
+        "src": "media/us/arches-national-park-2015/photos/courthouse-monolith.jpg",
+        "caption": "Sunlit red sandstone monolith catching crisp November afternoon light",
+        "date": "Nov 07, 2015"
+      },
+      {
+        "src": "media/us/arches-national-park-2015/photos/arches-entrance-sign.jpg",
+        "caption": "At the Arches National Park entrance sign near Moab, Utah",
+        "date": "Nov 07, 2015"
+      }
+    ],
+    "movies": []
   }
 ]
