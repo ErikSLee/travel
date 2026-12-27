@@ -249,15 +249,16 @@
       "lat": 45.7233,
       "lng": -111.0057
     },
-    "coverImage": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1200&q=80",
-    "summary": "Ten golden September days based in Bozeman surrounded by the Bridger and Gallatin mountain ranges.",
+    "coverImage": "media/us/bozeman-montana-2025/photos/cover.jpg",
+    "summary": "Ten golden September days based in Bozeman \u2014 pine-shaded camping, ridge hikes beneath the Bridger Range, and Bozeman's American Computer & Robotics Museum.",
     "story": [
       "The centerpiece of an epic September 2025 Western road trip \u2014 spending ten days in Bozeman and the Gallatin Valley before heading north to Flathead Lake and Glacier."
     ],
     "highlights": [
-      "10 days in Bozeman and the Gallatin Valley",
-      "Big Sky mountain vistas",
-      "Part of a multi-state September 2025 road trip"
+      "Ridge hiking beneath dramatic limestone cliffs near Bozeman",
+      "Tent camping among tall lodgepole pines in Southwest Montana",
+      "Visiting the American Computer & Robotics Museum in Bozeman",
+      "Ten days exploring the Gallatin Valley before heading north to Glacier"
     ],
     "favoriteSpots": [
       {
@@ -273,9 +274,19 @@
     ],
     "photos": [
       {
-        "src": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1200&q=80",
-        "caption": "Bozeman & Southwest Montana \u2014 replace with your personal photos in media/us/bozeman-montana-2025/photos/",
-        "date": "Sep 5 \u2013 15, 2025"
+        "src": "media/us/bozeman-montana-2025/photos/cover.jpg",
+        "caption": "Hiking the high grassy ridge beneath jagged limestone peaks near Bozeman",
+        "date": "Sep 07, 2025"
+      },
+      {
+        "src": "media/us/bozeman-montana-2025/photos/montana-campsite.jpg",
+        "caption": "Pine-shaded tent campsite in the mountains of Southwest Montana",
+        "date": "Sep 05, 2025"
+      },
+      {
+        "src": "media/us/bozeman-montana-2025/photos/computer-robotics-museum.jpg",
+        "caption": "Exploring vintage Apple history at Bozeman's American Computer & Robotics Museum",
+        "date": "Sep 06, 2025"
       }
     ],
     "movies": []
@@ -285,22 +296,24 @@
     "name": "Flathead Lake & Glacier National Park",
     "region": "Montana",
     "year": 2025,
-    "dates": "Sep 15 \u2013 20, 2025",
+    "dates": "Jul 2012 & Sep 2025",
     "duration": "5 days",
     "travelStyle": "National Park & Lakes",
     "coordinates": {
       "lat": 47.9957,
       "lng": -114.2237
     },
-    "coverImage": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1200&q=80",
-    "summary": "Five days exploring Flathead Lake, Whitefish, and the alpine passes of Glacier National Park.",
+    "coverImage": "media/us/glacier-flathead-montana-2025/photos/cover.jpg",
+    "summary": "Two unforgettable Montana journeys \u2014 riding the Empire Builder and spotting moose in 2012, then returning in 2025 for sea-of-clouds mornings in Glacier and Flathead Lake.",
     "story": [
-      "Continuing north from Bozeman in mid-September 2025 to stay along Flathead Lake and drive into Glacier National Park's towering glacial valleys."
+      "Visited Glacier National Park across two memorable trips: riding the Amtrak Empire Builder west with family in July 2012 to spot moose along quiet creeks, and returning in September 2025 on an epic Western road trip.",
+      "Standing above a blanket of morning clouds filling the Glacier valleys while sunlight struck the massive alpine peaks was pure magic."
     ],
     "highlights": [
-      "Glacier National Park alpine scenery",
-      "Flathead Lake shoreline",
-      "Crisp September mountain weather"
+      "Glacier National Park peaks rising above a sea of morning clouds (2025)",
+      "Riding the Amtrak Empire Builder observation car west to Glacier (2012)",
+      "Spotting a wild moose wading through a Glacier creek",
+      "Staying along Flathead Lake in crisp September weather"
     ],
     "favoriteSpots": [
       {
@@ -312,16 +325,47 @@
     "tags": [
       "National Park",
       "Mountains",
+      "Wildlife",
+      "Rail",
       "Road Trip"
     ],
     "photos": [
       {
-        "src": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1200&q=80",
-        "caption": "Flathead Lake & Glacier National Park \u2014 replace with your personal photos in media/us/glacier-flathead-montana-2025/photos/",
-        "date": "Sep 15 \u2013 20, 2025"
+        "src": "media/us/glacier-flathead-montana-2025/photos/cover.jpg",
+        "caption": "Glacier National Park peaks rising above a dramatic sea of morning valley clouds",
+        "date": "Sep 16, 2025"
+      },
+      {
+        "src": "media/us/glacier-flathead-montana-2025/photos/alpine-wall.jpg",
+        "caption": "Morning sunlight illuminating a massive glacial rock face above the pines",
+        "date": "Sep 16, 2025"
+      },
+      {
+        "src": "media/us/glacier-flathead-montana-2025/photos/glacier-entrance.jpg",
+        "caption": "Arriving at the Glacier National Park entrance sign",
+        "date": "Sep 16, 2025"
+      },
+      {
+        "src": "media/us/glacier-flathead-montana-2025/photos/glacier-moose.jpg",
+        "caption": "Wild moose wading through a quiet willow creek in Glacier (July 2012)",
+        "date": "Jul 03, 2012"
+      },
+      {
+        "src": "media/us/glacier-flathead-montana-2025/photos/empire-builder.jpg",
+        "caption": "Taking in Big Sky views from the Amtrak Empire Builder observation car (July 2012)",
+        "date": "Jul 02, 2012"
+      },
+      {
+        "src": "media/us/glacier-flathead-montana-2025/photos/flathead-garden-lodge.jpg",
+        "caption": "Flower-filled lodge grounds near Flathead Lake",
+        "date": "Sep 19, 2025"
       }
     ],
-    "movies": []
+    "movies": [],
+    "yearsVisited": [
+      2025,
+      2012
+    ]
   },
   {
     "id": "coeur-dalene-idaho-2025",
