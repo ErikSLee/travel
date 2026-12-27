@@ -1214,7 +1214,7 @@
       "lat": 42.3117,
       "lng": -83.0821
     },
-    "coverImage": "https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=1200&q=80",
+    "coverImage": "media/us/detroit-michigan-2022/photos/cover.jpg",
     "summary": "Great Lakes journeys across Michigan \u2014 from Detroit's riverfront to the Mackinac Straits and Upper Peninsula.",
     "story": [
       "Exploring Michigan across multiple years, including 2014's northern loop across the Mackinac Bridge and three multi-day visits to Detroit."
@@ -1238,9 +1238,9 @@
     ],
     "photos": [
       {
-        "src": "https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=1200&q=80",
-        "caption": "Detroit & Mackinac Straits \u2014 replace with your personal photos in media/us/detroit-michigan-2022/photos/",
-        "date": "2014, 2018, 2019 & 2022"
+        "src": "media/us/detroit-michigan-2022/photos/cover.jpg",
+        "caption": "Sunny view of the Detroit skyline and Renaissance Center across the Detroit River",
+        "date": "Aug 06, 2022"
       }
     ],
     "movies": [
@@ -1248,7 +1248,7 @@
         "title": "Detroit & Mackinac Straits Highlight Reel",
         "type": "template",
         "src": "",
-        "poster": "https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=1200&q=80",
+        "poster": "media/us/detroit-michigan-2022/photos/cover.jpg",
         "duration": "2:00",
         "description": "Drop a .mp4 in media/us/detroit-michigan-2022/movies/ or link a YouTube/Vimeo video in data/us.json."
       }

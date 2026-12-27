@@ -1059,15 +1059,16 @@
       "lat": 46.8733,
       "lng": -71.1373
     },
-    "coverImage": "https://images.unsplash.com/photo-1519178614-68673b201f36?auto=format&fit=crop&w=1200&q=80",
-    "summary": "Summer road trip across Ontario and Quebec \u2014 stopping in Ottawa before exploring Old Quebec City.",
+    "coverImage": "media/international/quebec-ottawa-canada-2022/photos/cover.jpg",
+    "summary": "August 2022 road trip across Ontario and Quebec \u2014 Ch\u00e2teau Frontenac and Old Quebec's stone fortifications overlooking the St. Lawrence River.",
     "story": [
       "Part of an August 2022 Northeast road trip, crossing into Canada to visit Ottawa and spend three days in historic Quebec City before heading south into Vermont and Cape Cod."
     ],
     "highlights": [
-      "Old Quebec City cobblestone streets",
-      "Stopover in Ottawa",
-      "Connected with Vermont & New England road trip"
+      "Dufferin Terrace floral sculptures beside Ch\u00e2teau Frontenac",
+      "Walking Old Quebec City's historic stone walls and Lower Town",
+      "Watching ferries and freighters along the St. Lawrence River",
+      "Cross-border road trip through Windsor, Ottawa, and Quebec into New England"
     ],
     "favoriteSpots": [
       {
@@ -1084,9 +1085,29 @@
     ],
     "photos": [
       {
-        "src": "https://images.unsplash.com/photo-1519178614-68673b201f36?auto=format&fit=crop&w=1200&q=80",
-        "caption": "Quebec City & Ottawa \u2014 replace with your personal photos in media/international/quebec-ottawa-canada-2022/photos/",
-        "date": "Aug 7 \u2013 10, 2022"
+        "src": "media/international/quebec-ottawa-canada-2022/photos/cover.jpg",
+        "caption": "Floral butterfly sculptures beside Ch\u00e2teau Frontenac on Dufferin Terrace in Old Quebec City",
+        "date": "Aug 08, 2022"
+      },
+      {
+        "src": "media/international/quebec-ottawa-canada-2022/photos/quebec-fortifications.jpg",
+        "caption": "Beside the historic stone fortifications and copper-turreted walls of Old Quebec",
+        "date": "Aug 08, 2022"
+      },
+      {
+        "src": "media/international/quebec-ottawa-canada-2022/photos/st-lawrence-overlook.jpg",
+        "caption": "Looking past Lower Town rooftops to the ferry crossing the St. Lawrence River",
+        "date": "Aug 09, 2022"
+      },
+      {
+        "src": "media/international/quebec-ottawa-canada-2022/photos/st-lawrence-ships.jpg",
+        "caption": "Freighters gliding along the broad St. Lawrence River with the Laurentian hills behind",
+        "date": "Aug 08, 2022"
+      },
+      {
+        "src": "media/international/quebec-ottawa-canada-2022/photos/quebec-levis-ferry.jpg",
+        "caption": "The Quebec\u2013L\u00e9vis ferry crossing the St. Lawrence under dramatic clouds",
+        "date": "Aug 09, 2022"
       }
     ],
     "movies": [
@@ -1094,7 +1115,7 @@
         "title": "Quebec City & Ottawa Highlight Reel",
         "type": "template",
         "src": "",
-        "poster": "https://images.unsplash.com/photo-1519178614-68673b201f36?auto=format&fit=crop&w=1200&q=80",
+        "poster": "media/international/quebec-ottawa-canada-2022/photos/cover.jpg",
         "duration": "2:00",
         "description": "Drop a .mp4 in media/international/quebec-ottawa-canada-2022/movies/ or link a YouTube/Vimeo video in data/international.json."
       }
