@@ -142,7 +142,9 @@ export class DetailController {
       ? 'Unvisited'
       : dest.yearsVisited && dest.yearsVisited.length > 1
         ? dest.yearsVisited.join(', ')
-        : String(dest.year);
+        : dest.year
+          ? String(dest.year)
+          : 'Visited';
     document.getElementById('detail-year-badge').textContent = yearsText;
 
     document.getElementById('detail-title').textContent = dest.name;

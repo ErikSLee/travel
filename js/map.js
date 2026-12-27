@@ -138,7 +138,11 @@ export class TravelMap {
 
       const marker = L.marker([dest.coordinates.lat, dest.coordinates.lng], {
         icon,
-        title: isUnvisited ? `${dest.name} — Not Visited` : `${dest.name} (${dest.year})`,
+        title: isUnvisited
+          ? `${dest.name} — Not Visited`
+          : dest.year
+            ? `${dest.name} (${dest.year})`
+            : `${dest.name} (Visited)`,
         zIndexOffset: isUnvisited ? 0 : 300,
       });
 
@@ -249,7 +253,7 @@ export class TravelMap {
     const photoCount = dest.photos?.length || 0;
     const movieCount = dest.movies?.length || 0;
     const isUnvisited = dest.visited === false;
-    const badgeText = isUnvisited ? 'Not Visited' : String(dest.year);
+    const badgeText = isUnvisited ? 'Not Visited' : dest.year ? String(dest.year) : 'Visited';
     const countsText = isUnvisited
       ? 'Have not visited yet'
       : `${photoCount} photos · ${movieCount} ${movieCount === 1 ? 'movie' : 'movies'}`;

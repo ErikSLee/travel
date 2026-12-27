@@ -282,7 +282,7 @@ function createDestinationCard(dest) {
   const movieCount = dest.movies?.length || 0;
   const scopeClass = isUnvisited ? 'scope-unvisited' : `scope-${dest.section}`;
   const scopeText = isUnvisited ? 'Not Visited' : SCOPE_LABELS[dest.section];
-  const yearText = isUnvisited ? 'Unvisited' : dest.year;
+  const yearText = isUnvisited ? 'Unvisited' : dest.year || 'Visited';
   const fallbackImg = isUnvisited ? UNVISITED_FALLBACK_SVG : FALLBACK_SVG;
 
   card.innerHTML = `
@@ -363,7 +363,7 @@ function renderDestinations(filtered) {
   container.className = 'destinations-timeline';
   const grouped = new Map();
   filtered.forEach((dest) => {
-    const key = dest.visited === false ? 0 : dest.year || 0;
+    const key = dest.visited === false ? -1 : dest.year || 0;
     if (!grouped.has(key)) grouped.set(key, []);
     grouped.get(key).push(dest);
   });
@@ -371,8 +371,12 @@ function renderDestinations(filtered) {
   Array.from(grouped.entries())
     .sort((a, b) => b[0] - a[0])
     .forEach(([yearKey, items]) => {
-      const isUnvisitedGroup = yearKey === 0;
-      const yearLabel = isUnvisitedGroup ? 'Not Visited' : String(yearKey);
+      const isUnvisitedGroup = yearKey === -1;
+      const yearLabel = isUnvisitedGroup
+        ? 'Not Visited'
+        : yearKey === 0
+          ? 'Visited'
+          : String(yearKey);
       const countLabel = isUnvisitedGroup
         ? `${items.length} unvisited`
         : `${items.length} ${items.length === 1 ? 'trip' : 'trips'}`;

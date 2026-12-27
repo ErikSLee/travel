@@ -1131,30 +1131,43 @@
     "name": "Grand Teton National Park",
     "region": "Wyoming",
     "year": null,
-    "visited": false,
-    "dates": "Not yet visited",
-    "duration": "Bucket List",
-    "travelStyle": "Future Adventure",
+    "visited": true,
+    "dates": "Visited",
+    "duration": "Park visit",
+    "travelStyle": "Alpine Peaks & Wildlife",
     "coordinates": {
       "lat": 43.7904,
       "lng": -110.6818
     },
-    "coverImage": "",
-    "summary": "Jagged, glacier-carved Teton peaks rising abruptly above Jackson Hole and alpine lakes.",
+    "coverImage": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1200&q=80",
+    "summary": "Jagged Teton Range spires rising straight from the Jackson Hole valley above glacial lakes and the Snake River.",
     "story": [
-      "Jagged, glacier-carved Teton peaks rising abruptly above Jackson Hole and alpine lakes.",
-      "On the US National Parks bucket list \u2014 flip visited to true in data/national-parks.json once you visit!"
+      "Visited Grand Teton National Park in Wyoming \u2014 taking in the dramatic jagged peaks of the Teton Range towering above Jackson Hole, Jenny Lake, and the Snake River."
     ],
     "highlights": [
-      "Located in Wyoming",
-      "Part of the 63 US National Parks checklist"
+      "Dramatic Teton Range skyline rising straight from Jackson Hole",
+      "Glacial lakes, mountain overlooks, and Wyoming wildlife"
     ],
-    "favoriteSpots": [],
+    "favoriteSpots": [
+      {
+        "name": "Teton Range & Jenny Lake",
+        "type": "Overlook",
+        "note": "Iconic jagged peaks reflected in alpine waters."
+      }
+    ],
     "tags": [
       "National Park",
-      "Bucket List"
+      "Mountains",
+      "Wildlife",
+      "Nature"
     ],
-    "photos": [],
+    "photos": [
+      {
+        "src": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Grand Teton National Park \u2014 replace with your personal photos anytime",
+        "date": "Visited"
+      }
+    ],
     "movies": []
   },
   {
