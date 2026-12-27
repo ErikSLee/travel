@@ -2198,30 +2198,43 @@
     "name": "Yosemite National Park",
     "region": "California",
     "year": null,
-    "visited": false,
-    "dates": "Not yet visited",
-    "duration": "Bucket List",
-    "travelStyle": "Future Adventure",
+    "visited": true,
+    "dates": "Visited",
+    "duration": "Park visit",
+    "travelStyle": "Granite Cliffs & Waterfalls",
     "coordinates": {
       "lat": 37.8651,
       "lng": -119.5383
     },
-    "coverImage": "",
-    "summary": "Iconic granite monoliths of El Capitan and Half Dome, roaring waterfalls, and giant sequoias.",
+    "coverImage": "https://images.unsplash.com/photo-1426604966848-d7adac402bff?auto=format&fit=crop&w=1200&q=80",
+    "summary": "Towering Sierra Nevada granite monoliths \u2014 El Capitan and Half Dome \u2014 cascading waterfalls, and ancient giant sequoias.",
     "story": [
-      "Iconic granite monoliths of El Capitan and Half Dome, roaring waterfalls, and giant sequoias.",
-      "On the US National Parks bucket list \u2014 flip visited to true in data/national-parks.json once you visit!"
+      "Visited Yosemite National Park in California's Sierra Nevada \u2014 surrounded by the sheer granite walls of Yosemite Valley, El Capitan, Half Dome, and towering waterfalls."
     ],
     "highlights": [
-      "Located in California",
-      "Part of the 63 US National Parks checklist"
+      "Iconic granite walls of El Capitan and Half Dome",
+      "Yosemite Valley waterfalls, alpine meadows, and giant sequoias"
     ],
-    "favoriteSpots": [],
+    "favoriteSpots": [
+      {
+        "name": "Yosemite Valley & Tunnel View",
+        "type": "Overlook",
+        "note": "Sweeping vista of El Capitan, Bridalveil Fall, and Half Dome."
+      }
+    ],
     "tags": [
       "National Park",
-      "Bucket List"
+      "Mountains",
+      "Waterfalls",
+      "Nature"
     ],
-    "photos": [],
+    "photos": [
+      {
+        "src": "https://images.unsplash.com/photo-1426604966848-d7adac402bff?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Yosemite National Park \u2014 replace with your personal photos anytime",
+        "date": "Visited"
+      }
+    ],
     "movies": []
   }
 ]
