@@ -89,16 +89,7 @@
         "date": "Sep 25, 2026"
       }
     ],
-    "movies": [
-      {
-        "title": "Kavieng & New Ireland Highlight Reel",
-        "type": "template",
-        "src": "",
-        "poster": "media/international/kavieng-papua-new-guinea-2026/photos/cover.jpg",
-        "duration": "2:00",
-        "description": "Drop a .mp4 in media/international/kavieng-papua-new-guinea-2026/movies/ or link a YouTube/Vimeo video in data/international.json."
-      }
-    ]
+    "movies": []
   },
   {
     "id": "cairns-australia-2026",
@@ -172,12 +163,12 @@
     ],
     "movies": [
       {
-        "title": "Cairns & Tropical North Queensland Highlight Reel",
-        "type": "template",
-        "src": "",
+        "title": "Wild Saltwater Crocodile on the Daintree River",
+        "type": "local",
+        "src": "media/international/cairns-australia-2026/movies/daintree-crocodile.mp4",
         "poster": "media/international/cairns-australia-2026/photos/cover.jpg",
-        "duration": "2:00",
-        "description": "Drop a .mp4 in media/international/cairns-australia-2026/movies/ or link a YouTube/Vimeo video in data/international.json."
+        "duration": "",
+        "description": "Spotting a saltwater crocodile cruising the Daintree River in Tropical North Queensland."
       }
     ]
   },
@@ -233,16 +224,7 @@
         "date": "Sep 22, 2026"
       }
     ],
-    "movies": [
-      {
-        "title": "Sydney & Melbourne Highlight Reel",
-        "type": "template",
-        "src": "",
-        "poster": "media/international/sydney-australia-2026/photos/cover.jpg",
-        "duration": "2:00",
-        "description": "Drop a .mp4 in media/international/sydney-australia-2026/movies/ or link a YouTube/Vimeo video in data/international.json."
-      }
-    ]
+    "movies": []
   },
   {
     "id": "budapest-hungary-2025",
@@ -323,16 +305,7 @@
         "date": "Dec 18, 2025"
       }
     ],
-    "movies": [
-      {
-        "title": "Budapest Highlight Reel",
-        "type": "template",
-        "src": "",
-        "poster": "media/international/budapest-hungary-2025/photos/cover.jpg",
-        "duration": "2:00",
-        "description": "Drop a .mp4 in media/international/budapest-hungary-2025/movies/ or link a YouTube/Vimeo video in data/international.json."
-      }
-    ]
+    "movies": []
   },
   {
     "id": "bratislava-slovakia-2025",
@@ -389,12 +362,12 @@
     ],
     "movies": [
       {
-        "title": "Bratislava Highlight Reel",
-        "type": "template",
-        "src": "",
+        "title": "Presidential Palace Changing of the Guard",
+        "type": "local",
+        "src": "media/international/bratislava-slovakia-2025/movies/changing-of-the-guard.mp4",
         "poster": "media/international/bratislava-slovakia-2025/photos/cover.jpg",
-        "duration": "2:00",
-        "description": "Drop a .mp4 in media/international/bratislava-slovakia-2025/movies/ or link a YouTube/Vimeo video in data/international.json."
+        "duration": "",
+        "description": "Ceremonial Changing of the Guard outside Grassalkovich Palace in Bratislava."
       }
     ]
   },
@@ -465,16 +438,7 @@
         "date": "May 25, 2025"
       }
     ],
-    "movies": [
-      {
-        "title": "Entebbe, Kampala & Jinja Highlight Reel",
-        "type": "template",
-        "src": "",
-        "poster": "media/international/entebbe-jinja-uganda-2025/photos/cover.jpg",
-        "duration": "2:00",
-        "description": "Drop a .mp4 in media/international/entebbe-jinja-uganda-2025/movies/ or link a YouTube/Vimeo video in data/international.json."
-      }
-    ]
+    "movies": []
   },
   {
     "id": "western-uganda-2025",
@@ -562,12 +526,12 @@
     ],
     "movies": [
       {
-        "title": "Queen Elizabeth & Bwindi Highlight Reel",
-        "type": "template",
-        "src": "",
+        "title": "Western Uganda Safari Highlight",
+        "type": "local",
+        "src": "media/international/western-uganda-2025/movies/uganda-safari-clip.mp4",
         "poster": "media/international/western-uganda-2025/photos/cover.jpg",
-        "duration": "2:00",
-        "description": "Drop a .mp4 in media/international/western-uganda-2025/movies/ or link a YouTube/Vimeo video in data/international.json."
+        "duration": "",
+        "description": "Live wildlife footage from Queen Elizabeth National Park & Bwindi."
       }
     ]
   },
@@ -646,16 +610,7 @@
         "date": "Sep 22, 2024"
       }
     ],
-    "movies": [
-      {
-        "title": "Yerevan & Lake Sevan Highlight Reel",
-        "type": "template",
-        "src": "",
-        "poster": "media/international/yerevan-armenia-2024/photos/cover.jpg",
-        "duration": "2:00",
-        "description": "Drop a .mp4 in media/international/yerevan-armenia-2024/movies/ or link a YouTube/Vimeo video in data/international.json."
-      }
-    ]
+    "movies": []
   },
   {
     "id": "tbilisi-georgia-2024",
@@ -715,16 +670,7 @@
         "date": "Sep 10, 2024"
       }
     ],
-    "movies": [
-      {
-        "title": "Tbilisi & Kakheti Highlight Reel",
-        "type": "template",
-        "src": "",
-        "poster": "media/international/tbilisi-georgia-2024/photos/cover.jpg",
-        "duration": "2:00",
-        "description": "Drop a .mp4 in media/international/tbilisi-georgia-2024/movies/ or link a YouTube/Vimeo video in data/international.json."
-      }
-    ]
+    "movies": []
   },
   {
     "id": "svaneti-georgia-2024",
@@ -795,16 +741,7 @@
         "date": "Sep 12, 2024"
       }
     ],
-    "movies": [
-      {
-        "title": "Mestia & Svaneti Highlight Reel",
-        "type": "template",
-        "src": "",
-        "poster": "media/international/svaneti-georgia-2024/photos/cover.jpg",
-        "duration": "2:00",
-        "description": "Drop a .mp4 in media/international/svaneti-georgia-2024/movies/ or link a YouTube/Vimeo video in data/international.json."
-      }
-    ]
+    "movies": []
   },
   {
     "id": "madagascar-highlands-2023",
@@ -888,12 +825,12 @@
     ],
     "movies": [
       {
-        "title": "Antananarivo & Antsirabe Highlight Reel",
-        "type": "template",
-        "src": "",
+        "title": "Madagascar Highlands Clip",
+        "type": "local",
+        "src": "media/international/madagascar-highlands-2023/movies/madagascar-highlight.mp4",
         "poster": "media/international/madagascar-highlands-2023/photos/cover.jpg",
-        "duration": "2:00",
-        "description": "Drop a .mp4 in media/international/madagascar-highlands-2023/movies/ or link a YouTube/Vimeo video in data/international.json."
+        "duration": "",
+        "description": "On-the-ground moments from our autumn 2023 Madagascar journey."
       }
     ]
   },
@@ -981,16 +918,7 @@
         "date": "Dec 10, 2022"
       }
     ],
-    "movies": [
-      {
-        "title": "Siem Reap & Angkor Highlight Reel",
-        "type": "template",
-        "src": "",
-        "poster": "media/international/siem-reap-cambodia-2022/photos/cover.jpg",
-        "duration": "2:00",
-        "description": "Drop a .mp4 in media/international/siem-reap-cambodia-2022/movies/ or link a YouTube/Vimeo video in data/international.json."
-      }
-    ]
+    "movies": []
   },
   {
     "id": "koh-samui-thailand-2022",
@@ -1069,12 +997,12 @@
     ],
     "movies": [
       {
-        "title": "Koh Samui & Bangkok Highlight Reel",
-        "type": "template",
-        "src": "",
+        "title": "Samui Elephant Sanctuary",
+        "type": "local",
+        "src": "media/international/koh-samui-thailand-2022/movies/elephant-sanctuary.mp4",
         "poster": "media/international/koh-samui-thailand-2022/photos/cover.jpg",
-        "duration": "2:00",
-        "description": "Drop a .mp4 in media/international/koh-samui-thailand-2022/movies/ or link a YouTube/Vimeo video in data/international.json."
+        "duration": "",
+        "description": "Spending time up close with rescued Asian elephants on Koh Samui."
       }
     ]
   },
@@ -1141,16 +1069,7 @@
         "date": "Aug 09, 2022"
       }
     ],
-    "movies": [
-      {
-        "title": "Quebec City & Ottawa Highlight Reel",
-        "type": "template",
-        "src": "",
-        "poster": "media/international/quebec-ottawa-canada-2022/photos/cover.jpg",
-        "duration": "2:00",
-        "description": "Drop a .mp4 in media/international/quebec-ottawa-canada-2022/movies/ or link a YouTube/Vimeo video in data/international.json."
-      }
-    ]
+    "movies": []
   },
   {
     "id": "accra-ghana-2021",
@@ -1231,16 +1150,7 @@
         "date": "Nov 25, 2021"
       }
     ],
-    "movies": [
-      {
-        "title": "Accra Highlight Reel",
-        "type": "template",
-        "src": "",
-        "poster": "media/international/accra-ghana-2021/photos/cover.jpg",
-        "duration": "2:00",
-        "description": "Drop a .mp4 in media/international/accra-ghana-2021/movies/ or link a YouTube/Vimeo video in data/international.json."
-      }
-    ]
+    "movies": []
   },
   {
     "id": "yangon-myanmar-2019",
@@ -1319,12 +1229,12 @@
     ],
     "movies": [
       {
-        "title": "Yangon & Bago Highlight Reel",
-        "type": "template",
-        "src": "",
+        "title": "Myanmar 2019 Clip",
+        "type": "local",
+        "src": "media/international/yangon-myanmar-2019/movies/myanmar-clip.mp4",
         "poster": "media/international/yangon-myanmar-2019/photos/cover.jpg",
-        "duration": "2:00",
-        "description": "Drop a .mp4 in media/international/yangon-myanmar-2019/movies/ or link a YouTube/Vimeo video in data/international.json."
+        "duration": "",
+        "description": "Moments from our December 2019 trip to Yangon and Bago."
       }
     ]
   },
@@ -1408,16 +1318,7 @@
         "date": "Oct 13, 2018"
       }
     ],
-    "movies": [
-      {
-        "title": "Constanta & Bucharest Highlight Reel",
-        "type": "template",
-        "src": "",
-        "poster": "media/international/romania-2018/photos/cover.jpg",
-        "duration": "2:00",
-        "description": "Drop a .mp4 in media/international/romania-2018/movies/ or link a YouTube/Vimeo video in data/international.json."
-      }
-    ]
+    "movies": []
   },
   {
     "id": "berlin-germany-2018",
@@ -1460,16 +1361,7 @@
         "date": "Oct 3 \u2013 6, 2018"
       }
     ],
-    "movies": [
-      {
-        "title": "Berlin Highlight Reel",
-        "type": "template",
-        "src": "",
-        "poster": "https://images.unsplash.com/photo-1560969184-10fe8719e047?auto=format&fit=crop&w=1200&q=80",
-        "duration": "2:00",
-        "description": "Drop a .mp4 in media/international/berlin-germany-2018/movies/ or link a YouTube/Vimeo video in data/international.json."
-      }
-    ]
+    "movies": []
   },
   {
     "id": "london-uk-2016",
@@ -1512,16 +1404,7 @@
         "date": "Sep 2015 & Mar 2016"
       }
     ],
-    "movies": [
-      {
-        "title": "London, Essex & Oxford Highlight Reel",
-        "type": "template",
-        "src": "",
-        "poster": "https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?auto=format&fit=crop&w=1200&q=80",
-        "duration": "2:00",
-        "description": "Drop a .mp4 in media/international/london-uk-2016/movies/ or link a YouTube/Vimeo video in data/international.json."
-      }
-    ],
+    "movies": [],
     "yearsVisited": [
       2016,
       2015
@@ -1596,16 +1479,7 @@
         "date": "May 10, 2015"
       }
     ],
-    "movies": [
-      {
-        "title": "Santo Domingo Highlight Reel",
-        "type": "template",
-        "src": "",
-        "poster": "media/international/dominican-republic-2015/photos/cover.jpg",
-        "duration": "2:00",
-        "description": "Drop a .mp4 in media/international/dominican-republic-2015/movies/ or link a YouTube/Vimeo video in data/international.json."
-      }
-    ],
+    "movies": [],
     "yearsVisited": [
       2015,
       2007
@@ -1680,16 +1554,7 @@
         "date": "Jan 20, 2014"
       }
     ],
-    "movies": [
-      {
-        "title": "Hyderabad Highlight Reel",
-        "type": "template",
-        "src": "",
-        "poster": "media/international/hyderabad-india-2014/photos/cover.jpg",
-        "duration": "2:00",
-        "description": "Drop a .mp4 in media/international/hyderabad-india-2014/movies/ or link a YouTube/Vimeo video in data/international.json."
-      }
-    ]
+    "movies": []
   },
   {
     "id": "costa-rica-2009",
@@ -1771,16 +1636,7 @@
         "date": "Apr 07, 2008"
       }
     ],
-    "movies": [
-      {
-        "title": "San Jose & Central Valley Highlight Reel",
-        "type": "template",
-        "src": "",
-        "poster": "media/international/costa-rica-2009/photos/cover.jpg",
-        "duration": "2:00",
-        "description": "Drop a .mp4 in media/international/costa-rica-2009/movies/ or link a YouTube/Vimeo video in data/international.json."
-      }
-    ]
+    "movies": []
   },
   {
     "id": "el-salvador-2009",
@@ -1851,16 +1707,7 @@
         "date": "Feb 09, 2009"
       }
     ],
-    "movies": [
-      {
-        "title": "Northern Highlands Highlight Reel",
-        "type": "template",
-        "src": "",
-        "poster": "media/international/el-salvador-2009/photos/cover.jpg",
-        "duration": "2:00",
-        "description": "Drop a .mp4 in media/international/el-salvador-2009/movies/ or link a YouTube/Vimeo video in data/international.json."
-      }
-    ],
+    "movies": [],
     "yearsVisited": [
       2009,
       2008,

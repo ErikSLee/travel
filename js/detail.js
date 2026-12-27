@@ -347,14 +347,17 @@ export class DetailController {
     } else if (movie.type === 'local' || movie.type === 'mp4') {
       const video = document.createElement('video');
       video.controls = true;
-      video.autoplay = true;
       video.playsInline = true;
-      video.poster = movie.poster || '';
+      video.preload = 'metadata';
+      if (movie.poster) video.poster = movie.poster;
       const source = document.createElement('source');
       source.src = movie.src;
       source.type = movie.src.endsWith('.webm') ? 'video/webm' : 'video/mp4';
       video.appendChild(source);
       this.videoStage.appendChild(video);
+      video.play().catch(() => {
+        // Autoplay may be blocked by browser policy; user can click play on controls
+      });
     }
 
     if (!this.videoStage.children.length) {

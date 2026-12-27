@@ -40,16 +40,7 @@
         "date": "2014 \u2013 2026 (9 years)"
       }
     ],
-    "movies": [
-      {
-        "title": "Las Vegas Highlight Reel",
-        "type": "template",
-        "src": "",
-        "poster": "https://images.unsplash.com/photo-1605833556294-ea5c7a74f57d?auto=format&fit=crop&w=1200&q=80",
-        "duration": "2:00",
-        "description": "Drop a .mp4 in media/us/las-vegas-nevada-2026/movies/ or link a YouTube/Vimeo video in data/us.json."
-      }
-    ],
+    "movies": [],
     "yearsVisited": [
       2026,
       2024,
@@ -133,12 +124,12 @@
     ],
     "movies": [
       {
-        "title": "Baltimore & Washington, D.C. Highlight Reel",
-        "type": "template",
-        "src": "",
+        "title": "Maryland Family Moments",
+        "type": "local",
+        "src": "media/us/baltimore-dc-maryland-2026/movies/maryland-clip.mp4",
         "poster": "media/us/baltimore-dc-maryland-2026/photos/cover.jpg",
-        "duration": "2:00",
-        "description": "Drop a .mp4 in media/us/baltimore-dc-maryland-2026/movies/ or link a YouTube/Vimeo video in data/us.json."
+        "duration": "",
+        "description": "Video clip from our visits to Maryland."
       }
     ],
     "yearsVisited": [
@@ -191,16 +182,7 @@
         "date": "Aug 2023 & Aug 2026"
       }
     ],
-    "movies": [
-      {
-        "title": "Ocean City & Delmarva Coast Highlight Reel",
-        "type": "template",
-        "src": "",
-        "poster": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=80",
-        "duration": "2:00",
-        "description": "Drop a .mp4 in media/us/ocean-city-maryland-2026/movies/ or link a YouTube/Vimeo video in data/us.json."
-      }
-    ],
+    "movies": [],
     "yearsVisited": [
       2026,
       2023
@@ -247,16 +229,7 @@
         "date": "Apr 2023 \u2013 May 2026 (4 years)"
       }
     ],
-    "movies": [
-      {
-        "title": "Houston Highlight Reel",
-        "type": "template",
-        "src": "",
-        "poster": "https://images.unsplash.com/photo-1530089711124-9ca31fb9e823?auto=format&fit=crop&w=1200&q=80",
-        "duration": "2:00",
-        "description": "Drop a .mp4 in media/us/houston-texas-2026/movies/ or link a YouTube/Vimeo video in data/us.json."
-      }
-    ],
+    "movies": [],
     "yearsVisited": [
       2026,
       2025,
@@ -305,16 +278,7 @@
         "date": "Sep 5 \u2013 15, 2025"
       }
     ],
-    "movies": [
-      {
-        "title": "Bozeman & Southwest Montana Highlight Reel",
-        "type": "template",
-        "src": "",
-        "poster": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1200&q=80",
-        "duration": "2:00",
-        "description": "Drop a .mp4 in media/us/bozeman-montana-2025/movies/ or link a YouTube/Vimeo video in data/us.json."
-      }
-    ]
+    "movies": []
   },
   {
     "id": "glacier-flathead-montana-2025",
@@ -357,16 +321,7 @@
         "date": "Sep 15 \u2013 20, 2025"
       }
     ],
-    "movies": [
-      {
-        "title": "Flathead Lake & Glacier National Park Highlight Reel",
-        "type": "template",
-        "src": "",
-        "poster": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1200&q=80",
-        "duration": "2:00",
-        "description": "Drop a .mp4 in media/us/glacier-flathead-montana-2025/movies/ or link a YouTube/Vimeo video in data/us.json."
-      }
-    ]
+    "movies": []
   },
   {
     "id": "coeur-dalene-idaho-2025",
@@ -409,16 +364,7 @@
         "date": "Sep 20 \u2013 22, 2025"
       }
     ],
-    "movies": [
-      {
-        "title": "Coeur d'Alene Highlight Reel",
-        "type": "template",
-        "src": "",
-        "poster": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1200&q=80",
-        "duration": "2:00",
-        "description": "Drop a .mp4 in media/us/coeur-dalene-idaho-2025/movies/ or link a YouTube/Vimeo video in data/us.json."
-      }
-    ]
+    "movies": []
   },
   {
     "id": "theodore-roosevelt-nd-2025",
@@ -461,16 +407,7 @@
         "date": "Sep 3 \u2013 4, 2025"
       }
     ],
-    "movies": [
-      {
-        "title": "Theodore Roosevelt NP & Badlands Highlight Reel",
-        "type": "template",
-        "src": "",
-        "poster": "https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=1200&q=80",
-        "duration": "2:00",
-        "description": "Drop a .mp4 in media/us/theodore-roosevelt-nd-2025/movies/ or link a YouTube/Vimeo video in data/us.json."
-      }
-    ]
+    "movies": []
   },
   {
     "id": "boulder-denver-colorado-2025",
@@ -513,16 +450,7 @@
         "date": "2013, 2015 & Sep\u2013Oct 2025"
       }
     ],
-    "movies": [
-      {
-        "title": "Boulder, Denver & Front Range Highlight Reel",
-        "type": "template",
-        "src": "",
-        "poster": "https://images.unsplash.com/photo-1503614472-8c93d56e92ce?auto=format&fit=crop&w=1200&q=80",
-        "duration": "2:00",
-        "description": "Drop a .mp4 in media/us/boulder-denver-colorado-2025/movies/ or link a YouTube/Vimeo video in data/us.json."
-      }
-    ],
+    "movies": [],
     "yearsVisited": [
       2025,
       2015,
@@ -570,16 +498,7 @@
         "date": "Jul 22 \u2013 25, 2017"
       }
     ],
-    "movies": [
-      {
-        "title": "Aspen & Colorado Springs Highlight Reel",
-        "type": "template",
-        "src": "",
-        "poster": "https://images.unsplash.com/photo-1503614472-8c93d56e92ce?auto=format&fit=crop&w=1200&q=80",
-        "duration": "2:00",
-        "description": "Drop a .mp4 in media/us/aspen-colorado-2017/movies/ or link a YouTube/Vimeo video in data/us.json."
-      }
-    ],
+    "movies": [],
     "yearsVisited": [
       2025,
       2017
@@ -626,16 +545,7 @@
         "date": "Aug 11 \u2013 14, 2022"
       }
     ],
-    "movies": [
-      {
-        "title": "Cape Cod Highlight Reel",
-        "type": "template",
-        "src": "",
-        "poster": "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=1200&q=80",
-        "duration": "2:00",
-        "description": "Drop a .mp4 in media/us/cape-cod-massachusetts-2022/movies/ or link a YouTube/Vimeo video in data/us.json."
-      }
-    ]
+    "movies": []
   },
   {
     "id": "burlington-vermont-2022",
@@ -678,16 +588,7 @@
         "date": "Nov 2018 & Aug 2022"
       }
     ],
-    "movies": [
-      {
-        "title": "Burlington & Lake Champlain Highlight Reel",
-        "type": "template",
-        "src": "",
-        "poster": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1200&q=80",
-        "duration": "2:00",
-        "description": "Drop a .mp4 in media/us/burlington-vermont-2022/movies/ or link a YouTube/Vimeo video in data/us.json."
-      }
-    ],
+    "movies": [],
     "yearsVisited": [
       2022,
       2018
@@ -734,16 +635,7 @@
         "date": "Mar 30 \u2013 Apr 3, 2018"
       }
     ],
-    "movies": [
-      {
-        "title": "Miami Beach & The Everglades Highlight Reel",
-        "type": "template",
-        "src": "",
-        "poster": "https://images.unsplash.com/photo-1535498730771-e735b998cd64?auto=format&fit=crop&w=1200&q=80",
-        "duration": "2:00",
-        "description": "Drop a .mp4 in media/us/miami-everglades-florida-2018/movies/ or link a YouTube/Vimeo video in data/us.json."
-      }
-    ]
+    "movies": []
   },
   {
     "id": "nyc-new-york-2017",
@@ -786,16 +678,7 @@
         "date": "2014 \u2013 2017 (4 years)"
       }
     ],
-    "movies": [
-      {
-        "title": "New York City Highlight Reel",
-        "type": "template",
-        "src": "",
-        "poster": "https://images.unsplash.com/photo-1496442226666-8d4d0e62e6e9?auto=format&fit=crop&w=1200&q=80",
-        "duration": "2:00",
-        "description": "Drop a .mp4 in media/us/nyc-new-york-2017/movies/ or link a YouTube/Vimeo video in data/us.json."
-      }
-    ],
+    "movies": [],
     "yearsVisited": [
       2017,
       2016,
@@ -844,16 +727,7 @@
         "date": "Mar 28 \u2013 Apr 2, 2016"
       }
     ],
-    "movies": [
-      {
-        "title": "Puerto Rico (East Coast & El Yunque) Highlight Reel",
-        "type": "template",
-        "src": "",
-        "poster": "https://images.unsplash.com/photo-1548574505-5e239809ee19?auto=format&fit=crop&w=1200&q=80",
-        "duration": "2:00",
-        "description": "Drop a .mp4 in media/us/puerto-rico-2016/movies/ or link a YouTube/Vimeo video in data/us.json."
-      }
-    ]
+    "movies": []
   },
   {
     "id": "st-george-zion-utah-2019",
@@ -897,16 +771,7 @@
         "date": "2014, 2015, 2016 & 2019"
       }
     ],
-    "movies": [
-      {
-        "title": "St. George, Zion & Cedar City Highlight Reel",
-        "type": "template",
-        "src": "",
-        "poster": "https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=1200&q=80",
-        "duration": "2:00",
-        "description": "Drop a .mp4 in media/us/st-george-zion-utah-2019/movies/ or link a YouTube/Vimeo video in data/us.json."
-      }
-    ],
+    "movies": [],
     "yearsVisited": [
       2019,
       2016,
@@ -955,16 +820,7 @@
         "date": "Oct 3 \u2013 4, 2015"
       }
     ],
-    "movies": [
-      {
-        "title": "Grand Canyon South Rim Highlight Reel",
-        "type": "template",
-        "src": "",
-        "poster": "https://images.unsplash.com/photo-1474044159687-1ee9f3a51722?auto=format&fit=crop&w=1200&q=80",
-        "duration": "2:00",
-        "description": "Drop a .mp4 in media/us/grand-canyon-arizona-2015/movies/ or link a YouTube/Vimeo video in data/us.json."
-      }
-    ]
+    "movies": []
   },
   {
     "id": "san-diego-california-2015",
@@ -1007,16 +863,7 @@
         "date": "Apr 5 \u2013 8, 2015"
       }
     ],
-    "movies": [
-      {
-        "title": "San Diego Highlight Reel",
-        "type": "template",
-        "src": "",
-        "poster": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=80",
-        "duration": "2:00",
-        "description": "Drop a .mp4 in media/us/san-diego-california-2015/movies/ or link a YouTube/Vimeo video in data/us.json."
-      }
-    ]
+    "movies": []
   },
   {
     "id": "chicago-illinois-2026",
@@ -1059,16 +906,7 @@
         "date": "2013 \u2013 2026 (12 years)"
       }
     ],
-    "movies": [
-      {
-        "title": "Chicago Highlight Reel",
-        "type": "template",
-        "src": "",
-        "poster": "https://images.unsplash.com/photo-1494522855154-9297ac14b55f?auto=format&fit=crop&w=1200&q=80",
-        "duration": "2:00",
-        "description": "Drop a .mp4 in media/us/chicago-illinois-2026/movies/ or link a YouTube/Vimeo video in data/us.json."
-      }
-    ],
+    "movies": [],
     "yearsVisited": [
       2026,
       2025,
@@ -1125,16 +963,7 @@
         "date": "2014 \u2013 2026 (6 years)"
       }
     ],
-    "movies": [
-      {
-        "title": "Minneapolis \u2013 St. Paul Highlight Reel",
-        "type": "template",
-        "src": "",
-        "poster": "https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=1200&q=80",
-        "duration": "2:00",
-        "description": "Drop a .mp4 in media/us/minneapolis-minnesota-2026/movies/ or link a YouTube/Vimeo video in data/us.json."
-      }
-    ],
+    "movies": [],
     "yearsVisited": [
       2026,
       2025,
@@ -1185,16 +1014,7 @@
         "date": "2014, 2015, 2017 & 2026"
       }
     ],
-    "movies": [
-      {
-        "title": "St. Louis Highlight Reel",
-        "type": "template",
-        "src": "",
-        "poster": "https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=1200&q=80",
-        "duration": "2:00",
-        "description": "Drop a .mp4 in media/us/st-louis-missouri-2026/movies/ or link a YouTube/Vimeo video in data/us.json."
-      }
-    ],
+    "movies": [],
     "yearsVisited": [
       2026,
       2017,
@@ -1243,16 +1063,7 @@
         "date": "Aug 06, 2022"
       }
     ],
-    "movies": [
-      {
-        "title": "Detroit & Mackinac Straits Highlight Reel",
-        "type": "template",
-        "src": "",
-        "poster": "media/us/detroit-michigan-2022/photos/cover.jpg",
-        "duration": "2:00",
-        "description": "Drop a .mp4 in media/us/detroit-michigan-2022/movies/ or link a YouTube/Vimeo video in data/us.json."
-      }
-    ],
+    "movies": [],
     "yearsVisited": [
       2022,
       2019,
@@ -1301,16 +1112,7 @@
         "date": "Nov 2013 & Apr 2014"
       }
     ],
-    "movies": [
-      {
-        "title": "Niagara Falls & Buffalo Highlight Reel",
-        "type": "template",
-        "src": "",
-        "poster": "https://images.unsplash.com/photo-1476610182048-b716b8518aae?auto=format&fit=crop&w=1200&q=80",
-        "duration": "2:00",
-        "description": "Drop a .mp4 in media/us/niagara-falls-ny-2014/movies/ or link a YouTube/Vimeo video in data/us.json."
-      }
-    ],
+    "movies": [],
     "yearsVisited": [
       2014,
       2013

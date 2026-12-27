@@ -41,16 +41,7 @@
         "date": "2014 \u2013 2026 (12 years)"
       }
     ],
-    "movies": [
-      {
-        "title": "Hayward & Sawyer County Northwoods Highlight Reel",
-        "type": "template",
-        "src": "",
-        "poster": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1200&q=80",
-        "duration": "2:00",
-        "description": "Drop a .mp4 in media/wisconsin/hayward-northwoods-wi/movies/ or link a YouTube/Vimeo video in data/wisconsin.json."
-      }
-    ],
+    "movies": [],
     "yearsVisited": [
       2026,
       2025,
@@ -108,16 +99,7 @@
         "date": "Jul 2017 & Aug 2020"
       }
     ],
-    "movies": [
-      {
-        "title": "Apostle Islands & Bayfield Highlight Reel",
-        "type": "template",
-        "src": "",
-        "poster": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1200&q=80",
-        "duration": "2:00",
-        "description": "Drop a .mp4 in media/wisconsin/apostle-islands-bayfield-wi/movies/ or link a YouTube/Vimeo video in data/wisconsin.json."
-      }
-    ],
+    "movies": [],
     "yearsVisited": [
       2020,
       2017
@@ -164,16 +146,7 @@
         "date": "2017, 2024 & May 2026"
       }
     ],
-    "movies": [
-      {
-        "title": "Hurley & Iron County Waterfalls Highlight Reel",
-        "type": "template",
-        "src": "",
-        "poster": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1200&q=80",
-        "duration": "2:00",
-        "description": "Drop a .mp4 in media/wisconsin/hurley-iron-county-wi/movies/ or link a YouTube/Vimeo video in data/wisconsin.json."
-      }
-    ],
+    "movies": [],
     "yearsVisited": [
       2026,
       2024,
@@ -222,16 +195,7 @@
         "date": "2013 \u2013 2026 (13 years)"
       }
     ],
-    "movies": [
-      {
-        "title": "La Crosse & Mississippi River Bluffs Highlight Reel",
-        "type": "template",
-        "src": "",
-        "poster": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1200&q=80",
-        "duration": "2:00",
-        "description": "Drop a .mp4 in media/wisconsin/la-crosse-driftless-wi/movies/ or link a YouTube/Vimeo video in data/wisconsin.json."
-      }
-    ],
+    "movies": [],
     "yearsVisited": [
       2026,
       2025,
@@ -289,16 +253,7 @@
         "date": "2013 \u2013 2026 (13 years)"
       }
     ],
-    "movies": [
-      {
-        "title": "Wisconsin Dells, Baraboo & Devil's Lake Highlight Reel",
-        "type": "template",
-        "src": "",
-        "poster": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1200&q=80",
-        "duration": "2:00",
-        "description": "Drop a .mp4 in media/wisconsin/wisconsin-dells-baraboo-wi/movies/ or link a YouTube/Vimeo video in data/wisconsin.json."
-      }
-    ],
+    "movies": [],
     "yearsVisited": [
       2026,
       2025,
@@ -356,16 +311,7 @@
         "date": "2013 \u2013 2026 (14 years)"
       }
     ],
-    "movies": [
-      {
-        "title": "Fox Valley & Lake Winnebago Highlight Reel",
-        "type": "template",
-        "src": "",
-        "poster": "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=1200&q=80",
-        "duration": "2:00",
-        "description": "Drop a .mp4 in media/wisconsin/fox-valley-winnebago-wi/movies/ or link a YouTube/Vimeo video in data/wisconsin.json."
-      }
-    ],
+    "movies": [],
     "yearsVisited": [
       2026,
       2025,
@@ -424,16 +370,7 @@
         "date": "2014 \u2013 2026 (12 years)"
       }
     ],
-    "movies": [
-      {
-        "title": "Shawano & Wolf River Country Highlight Reel",
-        "type": "template",
-        "src": "",
-        "poster": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1200&q=80",
-        "duration": "2:00",
-        "description": "Drop a .mp4 in media/wisconsin/shawano-wolf-river-wi/movies/ or link a YouTube/Vimeo video in data/wisconsin.json."
-      }
-    ],
+    "movies": [],
     "yearsVisited": [
       2026,
       2025,
@@ -490,16 +427,7 @@
         "date": "2015 \u2013 2026 (10 years)"
       }
     ],
-    "movies": [
-      {
-        "title": "Madison & The Isthmus Highlight Reel",
-        "type": "template",
-        "src": "",
-        "poster": "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=1200&q=80",
-        "duration": "2:00",
-        "description": "Drop a .mp4 in media/wisconsin/madison-dane-county-wi/movies/ or link a YouTube/Vimeo video in data/wisconsin.json."
-      }
-    ],
+    "movies": [],
     "yearsVisited": [
       2026,
       2025,
@@ -554,16 +482,7 @@
         "date": "2015 \u2013 2026 (11 years)"
       }
     ],
-    "movies": [
-      {
-        "title": "Manitowoc & Lake Michigan Shore Highlight Reel",
-        "type": "template",
-        "src": "",
-        "poster": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1200&q=80",
-        "duration": "2:00",
-        "description": "Drop a .mp4 in media/wisconsin/manitowoc-lake-michigan-wi/movies/ or link a YouTube/Vimeo video in data/wisconsin.json."
-      }
-    ],
+    "movies": [],
     "yearsVisited": [
       2026,
       2025,
@@ -619,16 +538,7 @@
         "date": "2014 \u2013 2026 (9 years)"
       }
     ],
-    "movies": [
-      {
-        "title": "Green Bay & Bayshore Highlight Reel",
-        "type": "template",
-        "src": "",
-        "poster": "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=1200&q=80",
-        "duration": "2:00",
-        "description": "Drop a .mp4 in media/wisconsin/green-bay-wi/movies/ or link a YouTube/Vimeo video in data/wisconsin.json."
-      }
-    ],
+    "movies": [],
     "yearsVisited": [
       2026,
       2025,
@@ -682,16 +592,7 @@
         "date": "2014, 2017, 2024 & 2026"
       }
     ],
-    "movies": [
-      {
-        "title": "Wausau & Rib Mountain Highlight Reel",
-        "type": "template",
-        "src": "",
-        "poster": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1200&q=80",
-        "duration": "2:00",
-        "description": "Drop a .mp4 in media/wisconsin/wausau-rib-mountain-wi/movies/ or link a YouTube/Vimeo video in data/wisconsin.json."
-      }
-    ],
+    "movies": [],
     "yearsVisited": [
       2026,
       2024,
@@ -740,16 +641,7 @@
         "date": "2013 \u2013 2026 (11 years)"
       }
     ],
-    "movies": [
-      {
-        "title": "Eau Claire & Chippewa Valley Highlight Reel",
-        "type": "template",
-        "src": "",
-        "poster": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=80",
-        "duration": "2:00",
-        "description": "Drop a .mp4 in media/wisconsin/eau-claire-chippewa-valley-wi/movies/ or link a YouTube/Vimeo video in data/wisconsin.json."
-      }
-    ],
+    "movies": [],
     "yearsVisited": [
       2026,
       2025,
@@ -805,16 +697,7 @@
         "date": "2015 \u2013 2026 (9 years)"
       }
     ],
-    "movies": [
-      {
-        "title": "Kettle Moraine & Fond du Lac Highlight Reel",
-        "type": "template",
-        "src": "",
-        "poster": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=80",
-        "duration": "2:00",
-        "description": "Drop a .mp4 in media/wisconsin/kettle-moraine-fond-du-lac-wi/movies/ or link a YouTube/Vimeo video in data/wisconsin.json."
-      }
-    ],
+    "movies": [],
     "yearsVisited": [
       2026,
       2025,
