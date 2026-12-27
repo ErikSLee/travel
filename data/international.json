@@ -421,20 +421,22 @@
     "year": 2024,
     "dates": "Sep 19 \u2013 29, 2024",
     "duration": "10 days",
-    "travelStyle": "Caucasus Heritage",
+    "travelStyle": "Volunteer Build & Caucasus Heritage",
     "coordinates": {
       "lat": 40.172,
       "lng": 44.5368
     },
-    "coverImage": "https://images.unsplash.com/photo-1565008576549-57569a49371d?auto=format&fit=crop&w=1200&q=80",
-    "summary": "Ten days based in Armenia's rose-stone capital with excursions to Lake Sevan and highland monasteries.",
+    "coverImage": "media/international/yerevan-armenia-2024/photos/cover.jpg",
+    "summary": "Ten days in Armenia combining a Fuller Center Global Builders home build with Yerevan's rose-stone streets, ancient khachkars, and views of Mount Ararat.",
     "story": [
-      "After crossing south from Georgia, we spent ten days exploring Yerevan's cafes, plazas, and surrounding Armenian highlands including Lake Sevan."
+      "After crossing south from Georgia in September 2024, we spent ten days in Armenia \u2014 exploring Yerevan's pink volcanic-tuff architecture, parks, monuments, and restaurants while working alongside a Fuller Center Global Builders team.",
+      "Days on the build site hoisting materials and plastering walls were balanced with sweeping drives across the Armenian highlands gazing out toward Mount Ararat and Lake Sevan."
     ],
     "highlights": [
-      "10 days exploring Yerevan",
-      "Excursion to alpine Lake Sevan",
-      "Overland Caucasus crossing from Georgia"
+      "Fuller Center Global Builders home build alongside local families",
+      "Panoramic views across the Armenian highlands toward Mount Ararat",
+      "Exploring Yerevan's pink-tuff plazas, monuments, and ancient khachkars",
+      "Excursion to alpine Lake Sevan"
     ],
     "favoriteSpots": [
       {
@@ -445,15 +447,46 @@
     ],
     "tags": [
       "Caucasus",
+      "Volunteer",
       "History",
-      "Food",
-      "Mountains"
+      "Mountains",
+      "Food"
     ],
     "photos": [
       {
-        "src": "https://images.unsplash.com/photo-1565008576549-57569a49371d?auto=format&fit=crop&w=1200&q=80",
-        "caption": "Yerevan & Lake Sevan \u2014 replace with your personal photos in media/international/yerevan-armenia-2024/photos/",
-        "date": "Sep 19 \u2013 29, 2024"
+        "src": "media/international/yerevan-armenia-2024/photos/cover.jpg",
+        "caption": "Sweeping Armenian highlands looking toward Mount Ararat under dramatic clouds",
+        "date": "Sep 24, 2024"
+      },
+      {
+        "src": "media/international/yerevan-armenia-2024/photos/yerevan-skyline.jpg",
+        "caption": "Yerevan's signature pink volcanic tuff architecture and city parks",
+        "date": "Sep 20, 2024"
+      },
+      {
+        "src": "media/international/yerevan-armenia-2024/photos/khachkar-stone.jpg",
+        "caption": "Intricately carved traditional Armenian khachkar cross-stone",
+        "date": "Sep 21, 2024"
+      },
+      {
+        "src": "media/international/yerevan-armenia-2024/photos/global-builders-house.jpg",
+        "caption": "Hoisting materials during our Fuller Center Global Builders home build in Armenia",
+        "date": "Sep 23, 2024"
+      },
+      {
+        "src": "media/international/yerevan-armenia-2024/photos/builders-team.jpg",
+        "caption": "Team portrait inside the newly plastered home with the local family",
+        "date": "Sep 24, 2024"
+      },
+      {
+        "src": "media/international/yerevan-armenia-2024/photos/armenian-dinner.jpg",
+        "caption": "Sharing a traditional Armenian meal with our travel crew in Yerevan",
+        "date": "Sep 21, 2024"
+      },
+      {
+        "src": "media/international/yerevan-armenia-2024/photos/saroyan-monument.jpg",
+        "caption": "William Saroyan monument in central Yerevan",
+        "date": "Sep 22, 2024"
       }
     ],
     "movies": [
@@ -461,7 +494,7 @@
         "title": "Yerevan & Lake Sevan Highlight Reel",
         "type": "template",
         "src": "",
-        "poster": "https://images.unsplash.com/photo-1565008576549-57569a49371d?auto=format&fit=crop&w=1200&q=80",
+        "poster": "media/international/yerevan-armenia-2024/photos/cover.jpg",
         "duration": "2:00",
         "description": "Drop a .mp4 in media/international/yerevan-armenia-2024/movies/ or link a YouTube/Vimeo video in data/international.json."
       }
