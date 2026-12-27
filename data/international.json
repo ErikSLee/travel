@@ -1690,25 +1690,27 @@
   },
   {
     "id": "el-salvador-2009",
-    "name": "Northern Highlands",
+    "name": "La Palma & Northern Highlands",
     "region": "El Salvador",
     "year": 2009,
-    "dates": "Feb 9 \u2013 13, 2009",
-    "duration": "4 days",
-    "travelStyle": "Central America",
+    "dates": "2007, 2008 & 2009",
+    "duration": "3 trips",
+    "travelStyle": "Volunteer Build & Mountain Culture",
     "coordinates": {
       "lat": 14.3151,
       "lng": -89.1681
     },
-    "coverImage": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1200&q=80",
-    "summary": "February 2009 trip to El Salvador's northern mountain highlands near Chalatenango.",
+    "coverImage": "media/international/el-salvador-2009/photos/cover.jpg",
+    "summary": "Three consecutive years of home-building trips in El Salvador's pine-covered Chalatenango highlands \u2014 vibrant La Palma folk art, hand-dug foundations, and joyful village pi\u00f1atas.",
     "story": [
-      "The earliest recorded trip in the Timeline archive \u2014 four days in northern El Salvador in February 2009."
+      "Returned to El Salvador's northern highlands three years running (May 2007, January 2008, and February 2009) to dig foundations, haul concrete blocks, and build homes alongside local families.",
+      "Based around the colorful mountain artisan town of La Palma, each trip blended hard work in the pine hills with unforgettable warmth, laughter, and community pi\u00f1ata celebrations."
     ],
     "highlights": [
-      "Northern El Salvador mountain scenery",
-      "Earliest milestone in the travel atlas",
-      "Central America exploration"
+      "Three annual home-building trips in 2007, 2008, and 2009",
+      "Colorful Fernando Llort folk-art murals of La Palma",
+      "Pine-covered mountain ridges of the Chalatenango highlands",
+      "Village pi\u00f1ata celebrations and lasting friendships with local families"
     ],
     "favoriteSpots": [
       {
@@ -1719,14 +1721,40 @@
     ],
     "tags": [
       "Central America",
+      "Volunteer",
       "Mountains",
       "Culture"
     ],
     "photos": [
       {
-        "src": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1200&q=80",
-        "caption": "Northern Highlands \u2014 replace with your personal photos in media/international/el-salvador-2009/photos/",
-        "date": "Feb 9 \u2013 13, 2009"
+        "src": "media/international/el-salvador-2009/photos/cover.jpg",
+        "caption": "Sweeping mountain ridge views across El Salvador's northern Chalatenango highlands",
+        "date": "Feb 10, 2009"
+      },
+      {
+        "src": "media/international/el-salvador-2009/photos/la-palma-mural.jpg",
+        "caption": "Vibrant Fernando Llort-style folk-art mural in La Palma",
+        "date": "Jan 08, 2008"
+      },
+      {
+        "src": "media/international/el-salvador-2009/photos/hauling-blocks.jpg",
+        "caption": "Volunteers hauling concrete blocks up the pine-covered hillside (2007)",
+        "date": "May 16, 2007"
+      },
+      {
+        "src": "media/international/el-salvador-2009/photos/foundation-trenches.jpg",
+        "caption": "Hand-digging home foundation trenches alongside local masons (2008)",
+        "date": "Jan 06, 2008"
+      },
+      {
+        "src": "media/international/el-salvador-2009/photos/village-pinata.jpg",
+        "caption": "Celebrating with a village pi\u00f1ata and local kids",
+        "date": "May 19, 2007"
+      },
+      {
+        "src": "media/international/el-salvador-2009/photos/doorstep-smiles.jpg",
+        "caption": "Sharing laughs on the front steps during our February 2009 build",
+        "date": "Feb 09, 2009"
       }
     ],
     "movies": [
@@ -1734,10 +1762,15 @@
         "title": "Northern Highlands Highlight Reel",
         "type": "template",
         "src": "",
-        "poster": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1200&q=80",
+        "poster": "media/international/el-salvador-2009/photos/cover.jpg",
         "duration": "2:00",
         "description": "Drop a .mp4 in media/international/el-salvador-2009/movies/ or link a YouTube/Vimeo video in data/international.json."
       }
+    ],
+    "yearsVisited": [
+      2009,
+      2008,
+      2007
     ]
   }
 ]
