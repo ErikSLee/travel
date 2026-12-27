@@ -445,25 +445,26 @@
   },
   {
     "id": "theodore-roosevelt-nd-2025",
-    "name": "Theodore Roosevelt NP & Badlands",
+    "name": "Theodore Roosevelt NP, Badlands & Enchanted Highway",
     "region": "North Dakota",
     "year": 2025,
-    "dates": "Sep 3 \u2013 4, 2025",
-    "duration": "2 days",
+    "dates": "Sep 2 \u2013 5, 2025",
+    "duration": "4 days",
     "travelStyle": "National Park & Badlands",
     "coordinates": {
       "lat": 46.9045,
       "lng": -102.9898
     },
-    "coverImage": "https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=1200&q=80",
-    "summary": "Painted badlands canyons and wild bison along the westbound drive toward Montana.",
+    "coverImage": "media/us/theodore-roosevelt-nd-2025/photos/cover.jpg",
+    "summary": "Camping from the Missouri River and Fort Abraham Lincoln to Theodore Roosevelt National Park's bison and badlands, plus the giant sculptures of the Enchanted Highway.",
     "story": [
-      "A two-day badlands stop near Dickinson and Medora on the westbound leg of the September 2025 road trip across the Northern Plains."
+      "Four-day North Dakota road trip in September 2025 \u2014 starting with riverside camping at Fort Abraham Lincoln State Park near Mandan, exploring the On-A-Slant Mandan Earthlodge Village and North Dakota's Gateway to Science in Bismarck.",
+      "Continued west into Theodore Roosevelt National Park for Painted Canyon overlooks, Badlands ridge hikes, prairie dog towns, and wild bison \u2014 with a detour down the quirky Enchanted Highway to Regent."
     ],
     "highlights": [
-      "Rugged North Dakota Badlands",
-      "Wildlife and wide-open prairie skies",
-      "Westbound kickoff to the Montana trip"
+      "Wild American bison, prairie dogs, and Painted Canyon in Theodore Roosevelt National Park",
+      "Riverside camping and Mandan Earthlodge Village at Fort Abraham Lincoln State Park",
+      "Giant metal sculptures along the Enchanted Highway to Regent"
     ],
     "favoriteSpots": [
       {
@@ -479,9 +480,64 @@
     ],
     "photos": [
       {
-        "src": "https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=1200&q=80",
-        "caption": "Theodore Roosevelt NP & Badlands \u2014 replace with your personal photos in media/us/theodore-roosevelt-nd-2025/photos/",
-        "date": "Sep 3 \u2013 4, 2025"
+        "src": "media/us/theodore-roosevelt-nd-2025/photos/cover.jpg",
+        "caption": "Wild American bison grazing across the Badlands prairie under dramatic skies",
+        "date": "Sep 05, 2025"
+      },
+      {
+        "src": "media/us/theodore-roosevelt-nd-2025/photos/trnp-entrance-sign.jpg",
+        "caption": "Arriving at the Theodore Roosevelt National Park entrance sign",
+        "date": "Sep 03, 2025"
+      },
+      {
+        "src": "media/us/theodore-roosevelt-nd-2025/photos/painted-canyon-buttes.jpg",
+        "caption": "Layered sedimentary bands and red scoria caps across the Badlands buttes",
+        "date": "Sep 03, 2025"
+      },
+      {
+        "src": "media/us/theodore-roosevelt-nd-2025/photos/painted-canyon-overlook.jpg",
+        "caption": "Overlooking the sweeping expanse of Painted Canyon in Theodore Roosevelt National Park",
+        "date": "Sep 03, 2025"
+      },
+      {
+        "src": "media/us/theodore-roosevelt-nd-2025/photos/badlands-ridge-hike.jpg",
+        "caption": "Hiking a scenic ridge trail winding through the North Dakota Badlands",
+        "date": "Sep 04, 2025"
+      },
+      {
+        "src": "media/us/theodore-roosevelt-nd-2025/photos/prairie-dog.jpg",
+        "caption": "Black-tailed prairie dog keeping watch beside its burrow",
+        "date": "Sep 04, 2025"
+      },
+      {
+        "src": "media/us/theodore-roosevelt-nd-2025/photos/prickly-pear-cactus.jpg",
+        "caption": "Wild prickly pear cactus thriving along a sunny Badlands ridge",
+        "date": "Sep 03, 2025"
+      },
+      {
+        "src": "media/us/theodore-roosevelt-nd-2025/photos/badlands-camp.jpg",
+        "caption": "Camping beneath the rolling North Dakota Badlands hills",
+        "date": "Sep 03, 2025"
+      },
+      {
+        "src": "media/us/theodore-roosevelt-nd-2025/photos/mandan-earthlodges.jpg",
+        "caption": "On-A-Slant Mandan Earthlodge Village overlooking the Missouri River at Fort Abraham Lincoln State Park",
+        "date": "Sep 02, 2025"
+      },
+      {
+        "src": "media/us/theodore-roosevelt-nd-2025/photos/missouri-river-sunrise.jpg",
+        "caption": "Misty morning sunrise reflected on the calm Missouri River",
+        "date": "Sep 03, 2025"
+      },
+      {
+        "src": "media/us/theodore-roosevelt-nd-2025/photos/enchanted-highway-fish.jpg",
+        "caption": "Giant metal \"Fisherman's Dream\" sculpture along North Dakota's Enchanted Highway",
+        "date": "Sep 04, 2025"
+      },
+      {
+        "src": "media/us/theodore-roosevelt-nd-2025/photos/teddy-rides-again.jpg",
+        "caption": "\"Teddy Rides Again\" giant sculpture and stagecoach near Regent on the Enchanted Highway",
+        "date": "Sep 04, 2025"
       }
     ],
     "movies": []

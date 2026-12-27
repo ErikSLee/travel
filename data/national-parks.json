@@ -76,22 +76,22 @@
     "region": "North Dakota",
     "year": 2025,
     "dates": "Sep 3 \u2013 5, 2025",
-    "duration": "2 days",
+    "duration": "3 days",
     "travelStyle": "Badlands & Prairie Wildlife",
     "coordinates": {
       "lat": 46.979,
       "lng": -103.5387
     },
-    "coverImage": "https://www.nps.gov/common/uploads/banner_image/mwr/homepage/2118F52C-1DD8-B71B-0B0713EA8F3E1AEA.jpg",
-    "summary": "Sculpted North Dakota badlands, painted canyons, and wide-open prairie skies on the westbound drive to Montana.",
+    "coverImage": "media/us/theodore-roosevelt-nd-2025/photos/cover.jpg",
+    "summary": "Wild American bison grazing beneath dramatic skies, layered Painted Canyon badlands, prairie dog towns, and ridge-top camping.",
     "story": [
-      "Stopped in the North Dakota Badlands near Medora on the westbound leg of our September 2025 Western road trip.",
-      "Layered canyon walls, sweeping Little Missouri River overlooks, and prairie wildlife made it a memorable kickoff before Montana."
+      "Camped and hiked across Theodore Roosevelt National Park in September 2025 \u2014 taking in sweeping views of Painted Canyon, layered sedimentary buttes capped with red scoria, and wild prickly pear along the trails.",
+      "Spotted black-tailed prairie dogs popping up from their burrows and watched a lone American bison grazing across the wide-open prairie under dramatic storm clouds."
     ],
     "highlights": [
-      "Painted Canyon and South Unit scenic loop",
-      "Wide-open Northern Plains skies and wildlife",
-      "Westbound kickoff to the September 2025 Montana road trip"
+      "Wild American bison grazing across the Badlands under moody skies",
+      "Painted Canyon overlooks and ridge-top Badlands hiking",
+      "Black-tailed prairie dog towns and tent camping in the hills"
     ],
     "favoriteSpots": [
       {
@@ -108,9 +108,44 @@
     ],
     "photos": [
       {
-        "src": "https://www.nps.gov/common/uploads/banner_image/mwr/homepage/2118F52C-1DD8-B71B-0B0713EA8F3E1AEA.jpg",
-        "caption": "Theodore Roosevelt National Park \u2014 official park photo (replace with your personal photos anytime)",
+        "src": "media/us/theodore-roosevelt-nd-2025/photos/cover.jpg",
+        "caption": "Wild American bison grazing across the Badlands prairie under dramatic skies",
+        "date": "Sep 05, 2025"
+      },
+      {
+        "src": "media/us/theodore-roosevelt-nd-2025/photos/trnp-entrance-sign.jpg",
+        "caption": "Arriving at the Theodore Roosevelt National Park entrance sign",
+        "date": "Sep 03, 2025"
+      },
+      {
+        "src": "media/us/theodore-roosevelt-nd-2025/photos/painted-canyon-buttes.jpg",
+        "caption": "Layered sedimentary bands and red scoria caps across the Badlands buttes",
+        "date": "Sep 03, 2025"
+      },
+      {
+        "src": "media/us/theodore-roosevelt-nd-2025/photos/painted-canyon-overlook.jpg",
+        "caption": "Overlooking the sweeping expanse of Painted Canyon in Theodore Roosevelt National Park",
+        "date": "Sep 03, 2025"
+      },
+      {
+        "src": "media/us/theodore-roosevelt-nd-2025/photos/badlands-ridge-hike.jpg",
+        "caption": "Hiking a scenic ridge trail winding through the North Dakota Badlands",
         "date": "Sep 04, 2025"
+      },
+      {
+        "src": "media/us/theodore-roosevelt-nd-2025/photos/prairie-dog.jpg",
+        "caption": "Black-tailed prairie dog keeping watch beside its burrow",
+        "date": "Sep 04, 2025"
+      },
+      {
+        "src": "media/us/theodore-roosevelt-nd-2025/photos/prickly-pear-cactus.jpg",
+        "caption": "Wild prickly pear cactus thriving along a sunny Badlands ridge",
+        "date": "Sep 03, 2025"
+      },
+      {
+        "src": "media/us/theodore-roosevelt-nd-2025/photos/badlands-camp.jpg",
+        "caption": "Camping beneath the rolling North Dakota Badlands hills",
+        "date": "Sep 03, 2025"
       }
     ],
     "movies": [],
