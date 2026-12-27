@@ -49,6 +49,10 @@
           <span class="nav-dot dot-us"></span>
           United States
         </button>
+        <button class="nav-tab" data-section="national-parks" type="button">
+          <span class="nav-dot dot-national-parks"></span>
+          National Parks
+        </button>
         <button class="nav-tab" data-section="wisconsin" type="button">
           <span class="nav-dot dot-wisconsin"></span>
           Wisconsin
@@ -129,6 +133,7 @@
           <div class="map-legend" id="map-legend">
             <span class="legend-item" data-scope="international"><span class="legend-dot dot-international"></span>International</span>
             <span class="legend-item" data-scope="us"><span class="legend-dot dot-us"></span>United States</span>
+            <span class="legend-item" data-scope="national-parks"><span class="legend-dot dot-national-parks"></span>National Parks</span>
             <span class="legend-item" data-scope="wisconsin"><span class="legend-dot dot-wisconsin"></span>Wisconsin</span>
             <span class="legend-divider"></span>
             <span class="legend-count" id="map-visible-count">0 pins</span>
@@ -347,6 +352,7 @@
             <select id="b-section" required>
               <option value="international">International (data/international.json)</option>
               <option value="us">United States (data/us.json)</option>
+              <option value="national-parks">US National Parks (data/national-parks.json)</option>
               <option value="wisconsin">Wisconsin (data/wisconsin.json)</option>
             </select>
           </label>

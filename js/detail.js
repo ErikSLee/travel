@@ -5,6 +5,7 @@ import { FALLBACK_SVG } from './map.js';
 const SCOPE_LABELS = {
   international: 'International',
   us: 'United States',
+  'national-parks': 'National Park',
   wisconsin: 'Wisconsin',
 };
 

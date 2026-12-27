@@ -21,6 +21,8 @@
   --accent-international-soft: #e6f3f4;
   --accent-us: #c45d3e;
   --accent-us-soft: #faece7;
+  --accent-parks: #b5651d;
+  --accent-parks-soft: #fbf0e4;
   --accent-wisconsin: #2e6b47;
   --accent-wisconsin-soft: #e7f3ec;
   --accent-gold: #c8923b;
@@ -191,6 +193,7 @@ textarea {
 .dot-all { background: var(--accent-all); }
 .dot-international { background: var(--accent-international); }
 .dot-us { background: var(--accent-us); }
+.dot-national-parks { background: var(--accent-parks); }
 .dot-wisconsin { background: var(--accent-wisconsin); }
 
 .btn-primary,
@@ -241,6 +244,7 @@ textarea {
 
 .section-hero[data-theme="international"] { --active-accent: var(--accent-international); }
 .section-hero[data-theme="us"] { --active-accent: var(--accent-us); }
+.section-hero[data-theme="national-parks"] { --active-accent: var(--accent-parks); }
 .section-hero[data-theme="wisconsin"] { --active-accent: var(--accent-wisconsin); }
 
 .hero-inner {
@@ -478,6 +482,7 @@ textarea {
 
 .atlas-pin.pin-international { background: var(--accent-international); }
 .atlas-pin.pin-us { background: var(--accent-us); }
+.atlas-pin.pin-national-parks { background: var(--accent-parks); }
 .atlas-pin.pin-wisconsin { background: var(--accent-wisconsin); }
 
 .atlas-pin.is-highlighted {
@@ -814,6 +819,7 @@ textarea {
 
 .scope-international { background: var(--accent-international); }
 .scope-us { background: var(--accent-us); }
+.scope-national-parks { background: var(--accent-parks); }
 .scope-wisconsin { background: var(--accent-wisconsin); }
 
 .year-badge {

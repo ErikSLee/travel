@@ -1,0 +1,325 @@
+[
+  {
+    "id": "np-glacier",
+    "name": "Glacier National Park",
+    "region": "Montana",
+    "year": 2025,
+    "yearsVisited": [2025, 2012],
+    "dates": "Jul 2012 & Sep 2025",
+    "duration": "2 visits",
+    "travelStyle": "Alpine Peaks & Wildlife",
+    "coordinates": { "lat": 48.7596, "lng": -113.787 },
+    "coverImage": "media/us/glacier-flathead-montana-2025/photos/cover.jpg",
+    "summary": "Glacial peaks rising above a sea of morning valley clouds, Going-to-the-Sun Road, and wild moose along quiet willow creeks.",
+    "story": [
+      "Visited Glacier National Park across two unforgettable trips: riding the Amtrak Empire Builder west with family in July 2012 to spot moose along quiet creeks, and returning in September 2025 on an epic Western road trip.",
+      "Standing above a blanket of morning clouds filling the valleys while sunlight hit the massive limestone peaks was pure Crown of the Continent magic."
+    ],
+    "highlights": [
+      "Morning sea-of-clouds overlook beneath towering alpine walls (Sep 2025)",
+      "Spotting a wild moose wading through a willow creek (Jul 2012)",
+      "Arriving by Amtrak Empire Builder in 2012 and road-tripping back in 2025"
+    ],
+    "favoriteSpots": [
+      { "name": "Going-to-the-Sun Road", "type": "Scenic Drive", "note": "Dramatic alpine switchbacks crossing the Continental Divide." }
+    ],
+    "tags": ["National Park", "Mountains", "Wildlife", "Road Trip"],
+    "photos": [
+      {
+        "src": "media/us/glacier-flathead-montana-2025/photos/cover.jpg",
+        "caption": "Glacier National Park peaks rising above a sea of morning valley clouds",
+        "date": "Sep 16, 2025"
+      },
+      {
+        "src": "media/us/glacier-flathead-montana-2025/photos/alpine-wall.jpg",
+        "caption": "Morning sunlight illuminating a massive glacial rock face above the pines",
+        "date": "Sep 16, 2025"
+      },
+      {
+        "src": "media/us/glacier-flathead-montana-2025/photos/glacier-entrance.jpg",
+        "caption": "Arriving at the Glacier National Park entrance sign",
+        "date": "Sep 16, 2025"
+      },
+      {
+        "src": "media/us/glacier-flathead-montana-2025/photos/glacier-moose.jpg",
+        "caption": "Wild moose wading through a quiet willow creek in Glacier",
+        "date": "Jul 03, 2012"
+      }
+    ],
+    "movies": []
+  },
+  {
+    "id": "np-theodore-roosevelt",
+    "name": "Theodore Roosevelt National Park",
+    "region": "North Dakota",
+    "year": 2025,
+    "dates": "Sep 3 – 5, 2025",
+    "duration": "2 days",
+    "travelStyle": "Badlands & Prairie Wildlife",
+    "coordinates": { "lat": 46.979, "lng": -103.5387 },
+    "coverImage": "https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=1200&q=80",
+    "summary": "Sculpted North Dakota badlands, painted canyons, and wide-open prairie skies on the westbound drive to Montana.",
+    "story": [
+      "Stopped in the North Dakota Badlands near Medora on the westbound leg of our September 2025 Western road trip.",
+      "Layered canyon walls, sweeping Little Missouri River overlooks, and prairie wildlife made it a memorable kickoff before Montana."
+    ],
+    "highlights": [
+      "Painted Canyon and South Unit scenic loop",
+      "Wide-open Northern Plains skies and wildlife",
+      "Westbound kickoff to the September 2025 Montana road trip"
+    ],
+    "favoriteSpots": [
+      { "name": "Painted Canyon Overlook", "type": "Overlook", "note": "Sweeping panoramic view across the colorful badlands." }
+    ],
+    "tags": ["National Park", "Badlands", "Road Trip", "Nature"],
+    "photos": [
+      {
+        "src": "https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Theodore Roosevelt National Park — replace with your personal photos anytime",
+        "date": "Sep 04, 2025"
+      }
+    ],
+    "movies": []
+  },
+  {
+    "id": "np-bryce-canyon",
+    "name": "Bryce Canyon National Park",
+    "region": "Utah",
+    "year": 2014,
+    "dates": "Dec 28, 2014",
+    "duration": "1 day",
+    "travelStyle": "Winter Canyon Overlooks",
+    "coordinates": { "lat": 37.593, "lng": -112.1871 },
+    "coverImage": "media/us/st-george-zion-utah-2019/photos/cover.jpg",
+    "summary": "Snow-dusted orange sandstone hoodoos glowing beneath a crystal-clear December sky.",
+    "story": [
+      "Visiting Bryce Canyon in late December delivered one of the sharpest contrasts in nature: bright white snow rimming thousands of fiery orange sandstone hoodoos under a deep blue winter sky."
+    ],
+    "highlights": [
+      "Snow-dusted hoodoos across Bryce Amphitheater",
+      "Crisp winter rim walks with family",
+      "Paired with Zion National Park and snowboarding at Brian Head"
+    ],
+    "favoriteSpots": [
+      { "name": "Bryce Amphitheater Rim", "type": "Overlook", "note": "Unforgettable winter contrast of snow and orange spires." }
+    ],
+    "tags": ["National Park", "Desert", "Winter", "Family"],
+    "photos": [
+      {
+        "src": "media/us/st-george-zion-utah-2019/photos/cover.jpg",
+        "caption": "Snow-dusted orange sandstone hoodoos across Bryce Canyon Amphitheater",
+        "date": "Dec 28, 2014"
+      },
+      {
+        "src": "media/us/st-george-zion-utah-2019/photos/bryce-canyon-sign.jpg",
+        "caption": "Family arrival at the Bryce Canyon National Park entrance sign",
+        "date": "Dec 28, 2014"
+      },
+      {
+        "src": "media/us/st-george-zion-utah-2019/photos/bryce-rim-family.jpg",
+        "caption": "Along the snowy rim overlooking the spires of Bryce Canyon",
+        "date": "Dec 28, 2014"
+      }
+    ],
+    "movies": []
+  },
+  {
+    "id": "np-zion",
+    "name": "Zion National Park",
+    "region": "Utah",
+    "year": 2019,
+    "yearsVisited": [2019, 2016, 2015, 2014],
+    "dates": "2014, 2015, 2016 & 2019",
+    "duration": "4 years",
+    "travelStyle": "Red Rock Canyons",
+    "coordinates": { "lat": 37.2982, "lng": -113.0263 },
+    "coverImage": "media/us/st-george-zion-utah-2019/photos/zion-mule-deer.jpg",
+    "summary": "Towering Navajo sandstone canyon walls, the Virgin River, and repeated returns across four different years.",
+    "story": [
+      "With St. George and Cedar City as a frequent base across 2014–2019, Zion National Park became a favorite Southwest return — spotting mule deer along the canyon floor and watching evening alpenglow light up the red cliffs."
+    ],
+    "highlights": [
+      "Visited across four separate years (2014, 2015, 2016, and 2019)",
+      "Spotting mule deer right along the Zion Canyon floor",
+      "Towering red Navajo sandstone cliffs and evening alpenglow"
+    ],
+    "favoriteSpots": [
+      { "name": "Zion Canyon Scenic Drive", "type": "Canyon", "note": "Massive sandstone walls towering above the Virgin River." }
+    ],
+    "tags": ["National Park", "Desert", "Wildlife", "Hiking"],
+    "photos": [
+      {
+        "src": "media/us/st-george-zion-utah-2019/photos/zion-mule-deer.jpg",
+        "caption": "Mule deer buck spotted along the canyon floor in Zion",
+        "date": "Dec 30, 2014"
+      },
+      {
+        "src": "media/us/st-george-zion-utah-2019/photos/red-rock-alpenglow.jpg",
+        "caption": "Evening alpenglow illuminating red sandstone ridges above the pines",
+        "date": "Aug 26, 2015"
+      }
+    ],
+    "movies": []
+  },
+  {
+    "id": "np-grand-canyon",
+    "name": "Grand Canyon National Park",
+    "region": "Arizona",
+    "year": 2015,
+    "dates": "Oct 3 – 4, 2015",
+    "duration": "2 days",
+    "travelStyle": "South Rim Overlooks",
+    "coordinates": { "lat": 36.0544, "lng": -112.1401 },
+    "coverImage": "https://images.unsplash.com/photo-1474044159687-1ee9f3a51722?auto=format&fit=crop&w=1200&q=80",
+    "summary": "Standing along the South Rim gazing down into a mile of layered desert geology under clear October skies.",
+    "story": [
+      "An October 2015 Southwest excursion to the Grand Canyon's South Rim, taking in sweeping overlooks across the Colorado River gorge."
+    ],
+    "highlights": [
+      "South Rim panoramic viewpoints",
+      "Crisp October desert light across the layered canyon walls",
+      "Paired with southern Utah travels"
+    ],
+    "favoriteSpots": [
+      { "name": "Mather Point & Rim Trail", "type": "Overlook", "note": "Unmatched scale looking straight down into the canyon." }
+    ],
+    "tags": ["National Park", "Desert", "Road Trip"],
+    "photos": [
+      {
+        "src": "https://images.unsplash.com/photo-1474044159687-1ee9f3a51722?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Grand Canyon South Rim — replace with your personal photos anytime",
+        "date": "Oct 03, 2015"
+      }
+    ],
+    "movies": []
+  },
+  {
+    "id": "np-everglades",
+    "name": "Everglades National Park",
+    "region": "Florida",
+    "year": 2018,
+    "dates": "Apr 2, 2018",
+    "duration": "Day trip",
+    "travelStyle": "Subtropical Wetlands",
+    "coordinates": { "lat": 25.2866, "lng": -80.8987 },
+    "coverImage": "https://images.unsplash.com/photo-1535498730771-e735b998cd64?auto=format&fit=crop&w=1200&q=80",
+    "summary": "Sawgrass marshes, boardwalk trails, and subtropical wildlife on a spring excursion from Miami Beach.",
+    "story": [
+      "Drove south from Miami Beach in April 2018 into the vast 'River of Grass' of Everglades National Park to explore its marshes and wildlife."
+    ],
+    "highlights": [
+      "Subtropical sawgrass prairies and mangrove waterways",
+      "Wildlife spotting along the park boardwalks",
+      "Spring escape from Wisconsin winter"
+    ],
+    "favoriteSpots": [
+      { "name": "Anhinga Trail", "type": "Boardwalk", "note": "Close-up views of alligators, wading birds, and clear slough waters." }
+    ],
+    "tags": ["National Park", "Wildlife", "Wetlands", "Nature"],
+    "photos": [
+      {
+        "src": "https://images.unsplash.com/photo-1535498730771-e735b998cd64?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Everglades National Park — replace with your personal photos anytime",
+        "date": "Apr 02, 2018"
+      }
+    ],
+    "movies": []
+  },
+  {
+    "id": "np-cuyahoga-valley",
+    "name": "Cuyahoga Valley National Park",
+    "region": "Ohio",
+    "year": 2024,
+    "yearsVisited": [2024, 2022],
+    "dates": "Aug 2022 & Aug 2024",
+    "duration": "2 visits",
+    "travelStyle": "River Valley & Waterfalls",
+    "coordinates": { "lat": 41.2808, "lng": -81.5678 },
+    "coverImage": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1200&q=80",
+    "summary": "Forested ravines, the historic Towpath Trail, and Brandywine Falls between Cleveland and Akron.",
+    "story": [
+      "Stopped through Cuyahoga Valley National Park in both August 2022 and August 2024 on East Coast road-trip corridors — a peaceful green oasis of forested trails and river bends."
+    ],
+    "highlights": [
+      "Visited in both August 2022 and August 2024",
+      "Wooded valley trails and Ohio & Erie Canal Towpath",
+      "Great scenic break along East Coast road trips"
+    ],
+    "favoriteSpots": [
+      { "name": "Brandywine Falls", "type": "Waterfall", "note": "60-foot sandstone cascade tucked inside the forest." }
+    ],
+    "tags": ["National Park", "Forest", "Road Trip"],
+    "photos": [
+      {
+        "src": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Cuyahoga Valley National Park — replace with your personal photos anytime",
+        "date": "Aug 2024"
+      }
+    ],
+    "movies": []
+  },
+  {
+    "id": "np-gateway-arch",
+    "name": "Gateway Arch National Park",
+    "region": "Missouri",
+    "year": 2026,
+    "yearsVisited": [2026, 2017, 2015, 2014],
+    "dates": "2014, 2015, 2017 & 2026",
+    "duration": "4 visits",
+    "travelStyle": "Historic Monument & Riverfront",
+    "coordinates": { "lat": 38.6247, "lng": -90.1848 },
+    "coverImage": "https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=1200&q=80",
+    "summary": "Eero Saarinen's 630-foot stainless-steel arch soaring above the Mississippi riverfront in St. Louis.",
+    "story": [
+      "Visited St. Louis and the Gateway Arch riverfront across four separate years from 2014 through April 2026."
+    ],
+    "highlights": [
+      "Visited across 2014, 2015, 2017, and April 2026",
+      "Iconic 630-foot stainless-steel monument on the Mississippi River",
+      "Riverfront park grounds and westward expansion museum"
+    ],
+    "favoriteSpots": [
+      { "name": "Gateway Arch Riverfront", "type": "Monument", "note": "Striking views looking straight up the gleaming steel legs." }
+    ],
+    "tags": ["National Park", "City", "History", "Midwest"],
+    "photos": [
+      {
+        "src": "https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Gateway Arch National Park — replace with your personal photos anytime",
+        "date": "Apr 2026"
+      }
+    ],
+    "movies": []
+  },
+  {
+    "id": "np-indiana-dunes",
+    "name": "Indiana Dunes National Park",
+    "region": "Indiana",
+    "year": 2022,
+    "dates": "Aug 6, 2022",
+    "duration": "Stopover",
+    "travelStyle": "Great Lakes Dunes",
+    "coordinates": { "lat": 41.6533, "lng": -87.0524 },
+    "coverImage": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1200&q=80",
+    "summary": "Towering Lake Michigan sand dunes, oak savannas, and beaches along the southern tip of the lake.",
+    "story": [
+      "Passed along the southern shore of Lake Michigan through Indiana Dunes National Park on the outbound leg of our August 2022 Great Lakes & Northeast road trip."
+    ],
+    "highlights": [
+      "Lake Michigan sandy beaches and rolling coastal dunes",
+      "Close-to-home Great Lakes National Park"
+    ],
+    "favoriteSpots": [
+      { "name": "West Beach & Dune Succession Trail", "type": "Dunes", "note": "Boardwalk climb over sweeping Lake Michigan dunes." }
+    ],
+    "tags": ["National Park", "Great Lakes", "Coastline", "Road Trip"],
+    "photos": [
+      {
+        "src": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Indiana Dunes National Park — replace with your personal photos anytime",
+        "date": "Aug 06, 2022"
+      }
+    ],
+    "movies": []
+  }
+]

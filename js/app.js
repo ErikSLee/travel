@@ -26,6 +26,13 @@ const SECTION_META = {
       'National parks, iconic road trips, rugged coastlines, and memorable American cities explored over the years.',
     regionLabel: 'States',
   },
+  'national-parks': {
+    eyebrow: 'US National Parks',
+    title: "America's National Parks",
+    description:
+      'Tracking every US National Park explored over the years — alpine glaciers, red-rock canyons, badlands, wetlands, and scenic valleys.',
+    regionLabel: 'States',
+  },
   wisconsin: {
     eyebrow: 'Wisconsin Travel',
     title: 'Home State: Exploring Wisconsin',
@@ -38,6 +45,7 @@ const SECTION_META = {
 const SCOPE_LABELS = {
   international: 'International',
   us: 'United States',
+  'national-parks': 'National Park',
   wisconsin: 'Wisconsin',
 };
 
@@ -58,6 +66,7 @@ async function loadData() {
   const sources = [
     { section: 'international', path: 'data/international.json' },
     { section: 'us', path: 'data/us.json' },
+    { section: 'national-parks', path: 'data/national-parks.json' },
     { section: 'wisconsin', path: 'data/wisconsin.json' },
   ];
 
@@ -77,7 +86,9 @@ async function loadData() {
 }
 
 function getSectionDestinations() {
-  if (state.section === 'all') return state.allDestinations;
+  if (state.section === 'all') {
+    return state.allDestinations.filter((d) => d.section !== 'national-parks');
+  }
   return state.allDestinations.filter((d) => d.section === state.section);
 }
 

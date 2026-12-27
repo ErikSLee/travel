@@ -23,6 +23,7 @@ const SECTION_VIEWS = {
   all: { center: [28, -20], zoom: 2 },
   international: { center: [24, 15], zoom: 2 },
   us: { center: [39.5, -98.35], zoom: 4 },
+  'national-parks': { center: [39.5, -98.35], zoom: 4 },
   wisconsin: { center: [44.65, -89.65], zoom: 7 },
 };
 
@@ -161,7 +162,7 @@ export class TravelMap {
     const maxZoom =
       this.currentSection === 'wisconsin'
         ? 8
-        : this.currentSection === 'us'
+        : this.currentSection === 'us' || this.currentSection === 'national-parks'
           ? 5
           : 4;
 
@@ -192,7 +193,9 @@ export class TravelMap {
     const items = document.querySelectorAll('.map-legend .legend-item');
     items.forEach((item) => {
       const scope = item.dataset.scope;
-      item.style.display = section === 'all' || section === scope ? 'inline-flex' : 'none';
+      const show =
+        section === 'all' ? scope !== 'national-parks' : section === scope;
+      item.style.display = show ? 'inline-flex' : 'none';
     });
   }
 
