@@ -152,6 +152,12 @@ export class DetailController {
     document.getElementById('detail-coords').textContent =
       `${dest.coordinates.lat.toFixed(4)}°, ${dest.coordinates.lng.toFixed(4)}°`;
 
+    const gmapsLink = document.getElementById('detail-gmaps-link');
+    if (gmapsLink) {
+      gmapsLink.href = `https://www.google.com/maps/search/?api=1&query=${dest.coordinates.lat},${dest.coordinates.lng}`;
+      gmapsLink.setAttribute('aria-label', `Open ${dest.name} in Google Maps`);
+    }
+
     // Tab counts
     const photos = dest.photos || [];
     const movies = dest.movies || [];
