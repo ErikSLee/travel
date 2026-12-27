@@ -931,15 +931,17 @@
       "lat": 9.5223,
       "lng": 100.0498
     },
-    "coverImage": "https://images.unsplash.com/photo-1537956965359-7573183d1f57?auto=format&fit=crop&w=1200&q=80",
-    "summary": "Warm Gulf of Thailand beaches on Koh Samui paired with Bangkok transit stops.",
+    "coverImage": "media/international/koh-samui-thailand-2022/photos/cover.jpg",
+    "summary": "Warm Gulf of Thailand coastlines on Koh Samui \u2014 hand-feeding rescued elephants at Samui Elephant Sanctuary, seaside temples, and Thai feasts.",
     "story": [
-      "Following Siem Reap with four relaxing days on Koh Samui's palm-lined beaches before flying home via Bangkok."
+      "Following our December 2022 Cambodia trip with four sunny days on Koh Samui \u2014 exploring rocky turquoise headlands, seaside Buddhist temples overlooking the bay, and vibrant night-time Thai dinners with friends.",
+      "The highlight was spending a day at Samui Elephant Sanctuary hand-feeding bananas to rescued Asian elephants and watching a young calf roam the green hills."
     ],
     "highlights": [
-      "Four days on Koh Samui",
-      "Gulf of Thailand beaches and sunsets",
-      "Paired with Cambodia temple adventure"
+      "Spending the day with rescued elephants at Samui Elephant Sanctuary",
+      "Sea views from Wat Phra Yai's red-tiled temple colonnade",
+      "Rocky turquoise Gulf of Thailand coastline on Koh Samui",
+      "Group Thai dinners before flying home via Bangkok"
     ],
     "favoriteSpots": [
       {
@@ -951,13 +953,45 @@
     "tags": [
       "Asia",
       "Islands",
-      "Coastline"
+      "Wildlife",
+      "Coastline",
+      "Food"
     ],
     "photos": [
       {
-        "src": "https://images.unsplash.com/photo-1537956965359-7573183d1f57?auto=format&fit=crop&w=1200&q=80",
-        "caption": "Koh Samui & Bangkok \u2014 replace with your personal photos in media/international/koh-samui-thailand-2022/photos/",
-        "date": "Dec 17 \u2013 20, 2022"
+        "src": "media/international/koh-samui-thailand-2022/photos/cover.jpg",
+        "caption": "Turquoise Gulf of Thailand surf crashing below the rocky Koh Samui coastline",
+        "date": "Dec 20, 2022"
+      },
+      {
+        "src": "media/international/koh-samui-thailand-2022/photos/big-buddha-colonnade.jpg",
+        "caption": "Ornate temple colonnade overlooking the emerald bay and boats of Koh Samui",
+        "date": "Dec 20, 2022"
+      },
+      {
+        "src": "media/international/koh-samui-thailand-2022/photos/elephant-sanctuary.jpg",
+        "caption": "Rescued Asian elephants roaming the lush hills of Samui Elephant Sanctuary",
+        "date": "Dec 19, 2022"
+      },
+      {
+        "src": "media/international/koh-samui-thailand-2022/photos/feeding-elephants.jpg",
+        "caption": "Hand-feeding bananas to gentle elephants at the sanctuary",
+        "date": "Dec 19, 2022"
+      },
+      {
+        "src": "media/international/koh-samui-thailand-2022/photos/sanctuary-group.jpg",
+        "caption": "With friends beside the elephants at Samui Elephant Sanctuary",
+        "date": "Dec 19, 2022"
+      },
+      {
+        "src": "media/international/koh-samui-thailand-2022/photos/baby-elephant.jpg",
+        "caption": "Young elephant exploring the green hillside at the sanctuary",
+        "date": "Dec 19, 2022"
+      },
+      {
+        "src": "media/international/koh-samui-thailand-2022/photos/koh-samui-dinner.jpg",
+        "caption": "Evening Thai feast with the travel crew on Koh Samui",
+        "date": "Dec 19, 2022"
       }
     ],
     "movies": [
@@ -965,7 +999,7 @@
         "title": "Koh Samui & Bangkok Highlight Reel",
         "type": "template",
         "src": "",
-        "poster": "https://images.unsplash.com/photo-1537956965359-7573183d1f57?auto=format&fit=crop&w=1200&q=80",
+        "poster": "media/international/koh-samui-thailand-2022/photos/cover.jpg",
         "duration": "2:00",
         "description": "Drop a .mp4 in media/international/koh-samui-thailand-2022/movies/ or link a YouTube/Vimeo video in data/international.json."
       }
