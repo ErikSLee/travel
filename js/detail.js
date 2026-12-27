@@ -158,6 +158,24 @@ export class DetailController {
       gmapsLink.setAttribute('aria-label', `Open ${dest.name} in Google Maps`);
     }
 
+    const officialLink = document.getElementById('detail-official-link');
+    if (officialLink) {
+      if (dest.officialUrl) {
+        officialLink.href = dest.officialUrl;
+        officialLink.textContent =
+          dest.section === 'national-parks'
+            ? 'Official NPS Site \u2197'
+            : dest.section === 'wisconsin-parks'
+              ? 'Official WI DNR Site \u2197'
+              : 'Official Website \u2197';
+        officialLink.setAttribute('aria-label', `Open official website for ${dest.name}`);
+        officialLink.classList.remove('hidden');
+      } else {
+        officialLink.href = '#';
+        officialLink.classList.add('hidden');
+      }
+    }
+
     // Tab counts
     const photos = dest.photos || [];
     const movies = dest.movies || [];

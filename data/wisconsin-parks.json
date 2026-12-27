@@ -42,7 +42,8 @@
       }
     ],
     "movies": [],
-    "visited": true
+    "visited": true,
+    "officialUrl": "https://dnr.wisconsin.gov/topic/parks/brunetisland"
   },
   {
     "id": "wisp-interstate",
@@ -87,7 +88,8 @@
       }
     ],
     "movies": [],
-    "visited": true
+    "visited": true,
+    "officialUrl": "https://dnr.wisconsin.gov/topic/parks/interstate"
   },
   {
     "id": "wisp-devils-lake",
@@ -132,7 +134,8 @@
       }
     ],
     "movies": [],
-    "visited": true
+    "visited": true,
+    "officialUrl": "https://dnr.wisconsin.gov/topic/parks/devilslake"
   },
   {
     "id": "wisp-lakeshore",
@@ -193,7 +196,8 @@
       }
     ],
     "movies": [],
-    "visited": true
+    "visited": true,
+    "officialUrl": "https://dnr.wisconsin.gov/topic/parks/lakeshore"
   },
   {
     "id": "wisp-point-beach",
@@ -248,7 +252,8 @@
       }
     ],
     "movies": [],
-    "visited": true
+    "visited": true,
+    "officialUrl": "https://dnr.wisconsin.gov/topic/parks/pointbeach"
   },
   {
     "id": "wisp-kohler-andrae",
@@ -297,7 +302,8 @@
       }
     ],
     "movies": [],
-    "visited": true
+    "visited": true,
+    "officialUrl": "https://dnr.wisconsin.gov/topic/parks/kohlerandrae"
   },
   {
     "id": "wisp-mirror-lake",
@@ -356,7 +362,8 @@
       }
     ],
     "movies": [],
-    "visited": true
+    "visited": true,
+    "officialUrl": "https://dnr.wisconsin.gov/topic/parks/mirrorlake"
   },
   {
     "id": "wisp-rocky-arbor",
@@ -413,7 +420,8 @@
       }
     ],
     "movies": [],
-    "visited": true
+    "visited": true,
+    "officialUrl": "https://dnr.wisconsin.gov/topic/parks/rockyarbor"
   },
   {
     "id": "wisp-high-cliff",
@@ -458,7 +466,8 @@
       }
     ],
     "movies": [],
-    "visited": true
+    "visited": true,
+    "officialUrl": "https://dnr.wisconsin.gov/topic/parks/highcliff"
   },
   {
     "id": "wisp-rib-mountain",
@@ -506,7 +515,8 @@
       }
     ],
     "movies": [],
-    "visited": true
+    "visited": true,
+    "officialUrl": "https://dnr.wisconsin.gov/topic/parks/ribmt"
   },
   {
     "id": "wisp-kettle-moraine-south",
@@ -555,7 +565,8 @@
       }
     ],
     "movies": [],
-    "visited": true
+    "visited": true,
+    "officialUrl": "https://dnr.wisconsin.gov/topic/parks/kms"
   },
   {
     "id": "wisp-kettle-moraine-north",
@@ -599,7 +610,8 @@
       }
     ],
     "movies": [],
-    "visited": true
+    "visited": true,
+    "officialUrl": "https://dnr.wisconsin.gov/topic/parks/kmn"
   },
   {
     "id": "wisp-pike-lake",
@@ -649,7 +661,8 @@
       }
     ],
     "movies": [],
-    "visited": true
+    "visited": true,
+    "officialUrl": "https://dnr.wisconsin.gov/topic/parks/pikelake"
   },
   {
     "id": "wisp-perrot",
@@ -694,7 +707,8 @@
       }
     ],
     "movies": [],
-    "visited": true
+    "visited": true,
+    "officialUrl": "https://dnr.wisconsin.gov/topic/parks/perrot"
   },
   {
     "id": "wisp-aztalan",
@@ -742,7 +756,8 @@
       }
     ],
     "movies": [],
-    "visited": true
+    "visited": true,
+    "officialUrl": "https://dnr.wisconsin.gov/topic/parks/aztalan"
   },
   {
     "id": "wisp-mill-bluff",
@@ -786,7 +801,8 @@
       }
     ],
     "movies": [],
-    "visited": true
+    "visited": true,
+    "officialUrl": "https://dnr.wisconsin.gov/topic/parks/millbluff"
   },
   {
     "id": "wisp-heritage-hill",
@@ -840,7 +856,8 @@
       }
     ],
     "movies": [],
-    "visited": true
+    "visited": true,
+    "officialUrl": "https://dnr.wisconsin.gov/topic/parks/heritagehill"
   },
   {
     "id": "wisp-amnicon-falls",
@@ -871,7 +888,8 @@
       "Not Visited"
     ],
     "photos": [],
-    "movies": []
+    "movies": [],
+    "officialUrl": "https://dnr.wisconsin.gov/topic/parks/amnicon"
   },
   {
     "id": "wisp-belmont-mound",
@@ -902,7 +920,8 @@
       "Not Visited"
     ],
     "photos": [],
-    "movies": []
+    "movies": [],
+    "officialUrl": "https://dnr.wisconsin.gov/topic/parks/belmont"
   },
   {
     "id": "wisp-big-bay",
@@ -933,7 +952,8 @@
       "Not Visited"
     ],
     "photos": [],
-    "movies": []
+    "movies": [],
+    "officialUrl": "https://dnr.wisconsin.gov/topic/parks/bigbay"
   },
   {
     "id": "wisp-big-foot-beach",
@@ -964,7 +984,8 @@
       "Not Visited"
     ],
     "photos": [],
-    "movies": []
+    "movies": [],
+    "officialUrl": "https://dnr.wisconsin.gov/topic/parks/bigfoot"
   },
   {
     "id": "wisp-blue-mound",
@@ -995,7 +1016,8 @@
       "Not Visited"
     ],
     "photos": [],
-    "movies": []
+    "movies": [],
+    "officialUrl": "https://dnr.wisconsin.gov/topic/parks/bluemound"
   },
   {
     "id": "wisp-buckhorn",
@@ -1026,7 +1048,8 @@
       "Not Visited"
     ],
     "photos": [],
-    "movies": []
+    "movies": [],
+    "officialUrl": "https://dnr.wisconsin.gov/topic/parks/buckhorn"
   },
   {
     "id": "wisp-campbellsport-drumlins",
@@ -1057,7 +1080,8 @@
       "Not Visited"
     ],
     "photos": [],
-    "movies": []
+    "movies": [],
+    "officialUrl": "https://dnr.wisconsin.gov/topic/parks/kmn"
   },
   {
     "id": "wisp-copper-culture",
@@ -1088,7 +1112,8 @@
       "Not Visited"
     ],
     "photos": [],
-    "movies": []
+    "movies": [],
+    "officialUrl": "https://dnr.wisconsin.gov/topic/parks/copperculture"
   },
   {
     "id": "wisp-copper-falls",
@@ -1119,7 +1144,8 @@
       "Not Visited"
     ],
     "photos": [],
-    "movies": []
+    "movies": [],
+    "officialUrl": "https://dnr.wisconsin.gov/topic/parks/copperfalls"
   },
   {
     "id": "wisp-council-grounds",
@@ -1150,7 +1176,8 @@
       "Not Visited"
     ],
     "photos": [],
-    "movies": []
+    "movies": [],
+    "officialUrl": "https://dnr.wisconsin.gov/topic/parks/councilgrounds"
   },
   {
     "id": "wisp-cross-plains",
@@ -1181,7 +1208,8 @@
       "Not Visited"
     ],
     "photos": [],
-    "movies": []
+    "movies": [],
+    "officialUrl": "https://dnr.wisconsin.gov/topic/parks/crossplains"
   },
   {
     "id": "wisp-governor-dodge",
@@ -1212,7 +1240,8 @@
       "Not Visited"
     ],
     "photos": [],
-    "movies": []
+    "movies": [],
+    "officialUrl": "https://dnr.wisconsin.gov/topic/parks/govdodge"
   },
   {
     "id": "wisp-governor-nelson",
@@ -1243,7 +1272,8 @@
       "Not Visited"
     ],
     "photos": [],
-    "movies": []
+    "movies": [],
+    "officialUrl": "https://dnr.wisconsin.gov/topic/parks/govnelson"
   },
   {
     "id": "wisp-governor-thompson",
@@ -1274,7 +1304,8 @@
       "Not Visited"
     ],
     "photos": [],
-    "movies": []
+    "movies": [],
+    "officialUrl": "https://dnr.wisconsin.gov/topic/parks/govthompson"
   },
   {
     "id": "wisp-grand-traverse-island",
@@ -1305,7 +1336,8 @@
       "Not Visited"
     ],
     "photos": [],
-    "movies": []
+    "movies": [],
+    "officialUrl": "https://dnr.wisconsin.gov/topic/parks/rockisland"
   },
   {
     "id": "wisp-harrington-beach",
@@ -1336,7 +1368,8 @@
       "Not Visited"
     ],
     "photos": [],
-    "movies": []
+    "movies": [],
+    "officialUrl": "https://dnr.wisconsin.gov/topic/parks/harrington"
   },
   {
     "id": "wisp-hartman-creek",
@@ -1367,7 +1400,8 @@
       "Not Visited"
     ],
     "photos": [],
-    "movies": []
+    "movies": [],
+    "officialUrl": "https://dnr.wisconsin.gov/topic/parks/hartmancreek"
   },
   {
     "id": "wisp-kinnickinnic",
@@ -1398,7 +1432,8 @@
       "Not Visited"
     ],
     "photos": [],
-    "movies": []
+    "movies": [],
+    "officialUrl": "https://dnr.wisconsin.gov/topic/parks/kinnickinnic"
   },
   {
     "id": "wisp-lake-kegonsa",
@@ -1429,7 +1464,8 @@
       "Not Visited"
     ],
     "photos": [],
-    "movies": []
+    "movies": [],
+    "officialUrl": "https://dnr.wisconsin.gov/topic/parks/lakekegonsa"
   },
   {
     "id": "wisp-lake-wissota",
@@ -1460,7 +1496,8 @@
       "Not Visited"
     ],
     "photos": [],
-    "movies": []
+    "movies": [],
+    "officialUrl": "https://dnr.wisconsin.gov/topic/parks/lakewissota"
   },
   {
     "id": "wisp-lizard-mound",
@@ -1491,7 +1528,8 @@
       "Not Visited"
     ],
     "photos": [],
-    "movies": []
+    "movies": [],
+    "officialUrl": "https://dnr.wisconsin.gov/topic/parks/lizardmound"
   },
   {
     "id": "wisp-menominee-river",
@@ -1522,7 +1560,8 @@
       "Not Visited"
     ],
     "photos": [],
-    "movies": []
+    "movies": [],
+    "officialUrl": "https://dnr.wisconsin.gov/topic/parks/menominee"
   },
   {
     "id": "wisp-merrick",
@@ -1553,7 +1592,8 @@
       "Not Visited"
     ],
     "photos": [],
-    "movies": []
+    "movies": [],
+    "officialUrl": "https://dnr.wisconsin.gov/topic/parks/merrick"
   },
   {
     "id": "wisp-natural-bridge",
@@ -1584,7 +1624,8 @@
       "Not Visited"
     ],
     "photos": [],
-    "movies": []
+    "movies": [],
+    "officialUrl": "https://dnr.wisconsin.gov/topic/parks/naturalbridge"
   },
   {
     "id": "wisp-nelson-dewey",
@@ -1615,7 +1656,8 @@
       "Not Visited"
     ],
     "photos": [],
-    "movies": []
+    "movies": [],
+    "officialUrl": "https://dnr.wisconsin.gov/topic/parks/nelsondewey"
   },
   {
     "id": "wisp-new-glarus-woods",
@@ -1646,7 +1688,8 @@
       "Not Visited"
     ],
     "photos": [],
-    "movies": []
+    "movies": [],
+    "officialUrl": "https://dnr.wisconsin.gov/topic/parks/ngwoods"
   },
   {
     "id": "wisp-newport",
@@ -1677,7 +1720,8 @@
       "Not Visited"
     ],
     "photos": [],
-    "movies": []
+    "movies": [],
+    "officialUrl": "https://dnr.wisconsin.gov/topic/parks/newport"
   },
   {
     "id": "wisp-pattison",
@@ -1708,7 +1752,8 @@
       "Not Visited"
     ],
     "photos": [],
-    "movies": []
+    "movies": [],
+    "officialUrl": "https://dnr.wisconsin.gov/topic/parks/pattison"
   },
   {
     "id": "wisp-peninsula",
@@ -1739,7 +1784,8 @@
       "Not Visited"
     ],
     "photos": [],
-    "movies": []
+    "movies": [],
+    "officialUrl": "https://dnr.wisconsin.gov/topic/parks/peninsula"
   },
   {
     "id": "wisp-potawatomi",
@@ -1770,7 +1816,8 @@
       "Not Visited"
     ],
     "photos": [],
-    "movies": []
+    "movies": [],
+    "officialUrl": "https://dnr.wisconsin.gov/topic/parks/potawatomi"
   },
   {
     "id": "wisp-roche-a-cri",
@@ -1801,7 +1848,8 @@
       "Not Visited"
     ],
     "photos": [],
-    "movies": []
+    "movies": [],
+    "officialUrl": "https://dnr.wisconsin.gov/topic/parks/rocheacri"
   },
   {
     "id": "wisp-rock-island",
@@ -1832,7 +1880,8 @@
       "Not Visited"
     ],
     "photos": [],
-    "movies": []
+    "movies": [],
+    "officialUrl": "https://dnr.wisconsin.gov/topic/parks/rockisland"
   },
   {
     "id": "wisp-straight-lake",
@@ -1863,7 +1912,8 @@
       "Not Visited"
     ],
     "photos": [],
-    "movies": []
+    "movies": [],
+    "officialUrl": "https://dnr.wisconsin.gov/topic/parks/straightlake"
   },
   {
     "id": "wisp-tower-hill",
@@ -1894,7 +1944,8 @@
       "Not Visited"
     ],
     "photos": [],
-    "movies": []
+    "movies": [],
+    "officialUrl": "https://dnr.wisconsin.gov/topic/parks/towerhill"
   },
   {
     "id": "wisp-whitefish-dunes",
@@ -1925,7 +1976,8 @@
       "Not Visited"
     ],
     "photos": [],
-    "movies": []
+    "movies": [],
+    "officialUrl": "https://dnr.wisconsin.gov/topic/parks/whitefish"
   },
   {
     "id": "wisp-wildcat-mountain",
@@ -1956,7 +2008,8 @@
       "Not Visited"
     ],
     "photos": [],
-    "movies": []
+    "movies": [],
+    "officialUrl": "https://dnr.wisconsin.gov/topic/parks/wildcat"
   },
   {
     "id": "wisp-willow-river",
@@ -1987,7 +2040,8 @@
       "Not Visited"
     ],
     "photos": [],
-    "movies": []
+    "movies": [],
+    "officialUrl": "https://dnr.wisconsin.gov/topic/parks/willowriver"
   },
   {
     "id": "wisp-wyalusing",
@@ -2018,7 +2072,8 @@
       "Not Visited"
     ],
     "photos": [],
-    "movies": []
+    "movies": [],
+    "officialUrl": "https://dnr.wisconsin.gov/topic/parks/wyalusing"
   },
   {
     "id": "wisp-yellowstone-lake",
@@ -2049,6 +2104,7 @@
       "Not Visited"
     ],
     "photos": [],
-    "movies": []
+    "movies": [],
+    "officialUrl": "https://dnr.wisconsin.gov/topic/parks/yellowstone"
   }
 ]

@@ -67,7 +67,8 @@
       }
     ],
     "movies": [],
-    "visited": true
+    "visited": true,
+    "officialUrl": "https://www.nps.gov/glac/index.htm"
   },
   {
     "id": "np-theodore-roosevelt",
@@ -113,7 +114,8 @@
       }
     ],
     "movies": [],
-    "visited": true
+    "visited": true,
+    "officialUrl": "https://www.nps.gov/thro/index.htm"
   },
   {
     "id": "np-bryce-canyon",
@@ -168,7 +170,8 @@
       }
     ],
     "movies": [],
-    "visited": true
+    "visited": true,
+    "officialUrl": "https://www.nps.gov/brca/index.htm"
   },
   {
     "id": "np-zion",
@@ -224,7 +227,8 @@
       }
     ],
     "movies": [],
-    "visited": true
+    "visited": true,
+    "officialUrl": "https://www.nps.gov/zion/index.htm"
   },
   {
     "id": "np-grand-canyon",
@@ -268,7 +272,8 @@
       }
     ],
     "movies": [],
-    "visited": true
+    "visited": true,
+    "officialUrl": "https://www.nps.gov/grca/index.htm"
   },
   {
     "id": "np-everglades",
@@ -313,7 +318,8 @@
       }
     ],
     "movies": [],
-    "visited": true
+    "visited": true,
+    "officialUrl": "https://www.nps.gov/ever/index.htm"
   },
   {
     "id": "np-cuyahoga-valley",
@@ -361,7 +367,8 @@
       }
     ],
     "movies": [],
-    "visited": true
+    "visited": true,
+    "officialUrl": "https://www.nps.gov/cuva/index.htm"
   },
   {
     "id": "np-gateway-arch",
@@ -427,7 +434,8 @@
       }
     ],
     "movies": [],
-    "visited": true
+    "visited": true,
+    "officialUrl": "https://www.nps.gov/jeff/index.htm"
   },
   {
     "id": "np-indiana-dunes",
@@ -471,7 +479,8 @@
       }
     ],
     "movies": [],
-    "visited": true
+    "visited": true,
+    "officialUrl": "https://www.nps.gov/indu/index.htm"
   },
   {
     "id": "np-yellowstone",
@@ -516,7 +525,8 @@
       }
     ],
     "movies": [],
-    "visited": true
+    "visited": true,
+    "officialUrl": "https://www.nps.gov/yell/index.htm"
   },
   {
     "id": "np-acadia",
@@ -547,7 +557,8 @@
       "Bucket List"
     ],
     "photos": [],
-    "movies": []
+    "movies": [],
+    "officialUrl": "https://www.nps.gov/acad/index.htm"
   },
   {
     "id": "np-american-samoa",
@@ -578,7 +589,8 @@
       "Bucket List"
     ],
     "photos": [],
-    "movies": []
+    "movies": [],
+    "officialUrl": "https://www.nps.gov/npsa/index.htm"
   },
   {
     "id": "np-arches",
@@ -659,7 +671,8 @@
         "date": "Nov 07, 2015"
       }
     ],
-    "movies": []
+    "movies": [],
+    "officialUrl": "https://www.nps.gov/arch/index.htm"
   },
   {
     "id": "np-badlands",
@@ -690,7 +703,8 @@
       "Bucket List"
     ],
     "photos": [],
-    "movies": []
+    "movies": [],
+    "officialUrl": "https://www.nps.gov/badl/index.htm"
   },
   {
     "id": "np-big-bend",
@@ -721,7 +735,8 @@
       "Bucket List"
     ],
     "photos": [],
-    "movies": []
+    "movies": [],
+    "officialUrl": "https://www.nps.gov/bibe/index.htm"
   },
   {
     "id": "np-biscayne",
@@ -752,7 +767,8 @@
       "Bucket List"
     ],
     "photos": [],
-    "movies": []
+    "movies": [],
+    "officialUrl": "https://www.nps.gov/bisc/index.htm"
   },
   {
     "id": "np-black-canyon",
@@ -783,7 +799,8 @@
       "Bucket List"
     ],
     "photos": [],
-    "movies": []
+    "movies": [],
+    "officialUrl": "https://www.nps.gov/blca/index.htm"
   },
   {
     "id": "np-canyonlands",
@@ -814,7 +831,8 @@
       "Bucket List"
     ],
     "photos": [],
-    "movies": []
+    "movies": [],
+    "officialUrl": "https://www.nps.gov/cany/index.htm"
   },
   {
     "id": "np-capitol-reef",
@@ -845,7 +863,8 @@
       "Bucket List"
     ],
     "photos": [],
-    "movies": []
+    "movies": [],
+    "officialUrl": "https://www.nps.gov/care/index.htm"
   },
   {
     "id": "np-carlsbad-caverns",
@@ -876,7 +895,8 @@
       "Bucket List"
     ],
     "photos": [],
-    "movies": []
+    "movies": [],
+    "officialUrl": "https://www.nps.gov/cave/index.htm"
   },
   {
     "id": "np-channel-islands",
@@ -907,7 +927,8 @@
       "Bucket List"
     ],
     "photos": [],
-    "movies": []
+    "movies": [],
+    "officialUrl": "https://www.nps.gov/chis/index.htm"
   },
   {
     "id": "np-congaree",
@@ -938,7 +959,8 @@
       "Bucket List"
     ],
     "photos": [],
-    "movies": []
+    "movies": [],
+    "officialUrl": "https://www.nps.gov/cong/index.htm"
   },
   {
     "id": "np-crater-lake",
@@ -969,7 +991,8 @@
       "Bucket List"
     ],
     "photos": [],
-    "movies": []
+    "movies": [],
+    "officialUrl": "https://www.nps.gov/crla/index.htm"
   },
   {
     "id": "np-death-valley",
@@ -1000,7 +1023,8 @@
       "Bucket List"
     ],
     "photos": [],
-    "movies": []
+    "movies": [],
+    "officialUrl": "https://www.nps.gov/deva/index.htm"
   },
   {
     "id": "np-denali",
@@ -1031,7 +1055,8 @@
       "Bucket List"
     ],
     "photos": [],
-    "movies": []
+    "movies": [],
+    "officialUrl": "https://www.nps.gov/dena/index.htm"
   },
   {
     "id": "np-dry-tortugas",
@@ -1062,7 +1087,8 @@
       "Bucket List"
     ],
     "photos": [],
-    "movies": []
+    "movies": [],
+    "officialUrl": "https://www.nps.gov/drto/index.htm"
   },
   {
     "id": "np-gates-of-the-arctic",
@@ -1093,7 +1119,8 @@
       "Bucket List"
     ],
     "photos": [],
-    "movies": []
+    "movies": [],
+    "officialUrl": "https://www.nps.gov/gaar/index.htm"
   },
   {
     "id": "np-glacier-bay",
@@ -1124,7 +1151,8 @@
       "Bucket List"
     ],
     "photos": [],
-    "movies": []
+    "movies": [],
+    "officialUrl": "https://www.nps.gov/glba/index.htm"
   },
   {
     "id": "np-grand-teton",
@@ -1168,7 +1196,8 @@
         "date": "Visited"
       }
     ],
-    "movies": []
+    "movies": [],
+    "officialUrl": "https://www.nps.gov/grte/index.htm"
   },
   {
     "id": "np-great-basin",
@@ -1199,7 +1228,8 @@
       "Bucket List"
     ],
     "photos": [],
-    "movies": []
+    "movies": [],
+    "officialUrl": "https://www.nps.gov/grba/index.htm"
   },
   {
     "id": "np-great-sand-dunes",
@@ -1230,7 +1260,8 @@
       "Bucket List"
     ],
     "photos": [],
-    "movies": []
+    "movies": [],
+    "officialUrl": "https://www.nps.gov/grsa/index.htm"
   },
   {
     "id": "np-great-smoky-mountains",
@@ -1261,7 +1292,8 @@
       "Bucket List"
     ],
     "photos": [],
-    "movies": []
+    "movies": [],
+    "officialUrl": "https://www.nps.gov/grsm/index.htm"
   },
   {
     "id": "np-guadalupe-mountains",
@@ -1292,7 +1324,8 @@
       "Bucket List"
     ],
     "photos": [],
-    "movies": []
+    "movies": [],
+    "officialUrl": "https://www.nps.gov/gumo/index.htm"
   },
   {
     "id": "np-haleakala",
@@ -1323,7 +1356,8 @@
       "Bucket List"
     ],
     "photos": [],
-    "movies": []
+    "movies": [],
+    "officialUrl": "https://www.nps.gov/hale/index.htm"
   },
   {
     "id": "np-hawaii-volcanoes",
@@ -1354,7 +1388,8 @@
       "Bucket List"
     ],
     "photos": [],
-    "movies": []
+    "movies": [],
+    "officialUrl": "https://www.nps.gov/havo/index.htm"
   },
   {
     "id": "np-hot-springs",
@@ -1385,7 +1420,8 @@
       "Bucket List"
     ],
     "photos": [],
-    "movies": []
+    "movies": [],
+    "officialUrl": "https://www.nps.gov/hosp/index.htm"
   },
   {
     "id": "np-isle-royale",
@@ -1416,7 +1452,8 @@
       "Bucket List"
     ],
     "photos": [],
-    "movies": []
+    "movies": [],
+    "officialUrl": "https://www.nps.gov/isro/index.htm"
   },
   {
     "id": "np-joshua-tree",
@@ -1447,7 +1484,8 @@
       "Bucket List"
     ],
     "photos": [],
-    "movies": []
+    "movies": [],
+    "officialUrl": "https://www.nps.gov/jotr/index.htm"
   },
   {
     "id": "np-katmai",
@@ -1478,7 +1516,8 @@
       "Bucket List"
     ],
     "photos": [],
-    "movies": []
+    "movies": [],
+    "officialUrl": "https://www.nps.gov/katm/index.htm"
   },
   {
     "id": "np-kenai-fjords",
@@ -1509,7 +1548,8 @@
       "Bucket List"
     ],
     "photos": [],
-    "movies": []
+    "movies": [],
+    "officialUrl": "https://www.nps.gov/kefj/index.htm"
   },
   {
     "id": "np-kings-canyon",
@@ -1540,7 +1580,8 @@
       "Bucket List"
     ],
     "photos": [],
-    "movies": []
+    "movies": [],
+    "officialUrl": "https://www.nps.gov/seki/index.htm"
   },
   {
     "id": "np-kobuk-valley",
@@ -1571,7 +1612,8 @@
       "Bucket List"
     ],
     "photos": [],
-    "movies": []
+    "movies": [],
+    "officialUrl": "https://www.nps.gov/kova/index.htm"
   },
   {
     "id": "np-lake-clark",
@@ -1602,7 +1644,8 @@
       "Bucket List"
     ],
     "photos": [],
-    "movies": []
+    "movies": [],
+    "officialUrl": "https://www.nps.gov/lacl/index.htm"
   },
   {
     "id": "np-lassen-volcanic",
@@ -1633,7 +1676,8 @@
       "Bucket List"
     ],
     "photos": [],
-    "movies": []
+    "movies": [],
+    "officialUrl": "https://www.nps.gov/lavo/index.htm"
   },
   {
     "id": "np-mammoth-cave",
@@ -1664,7 +1708,8 @@
       "Bucket List"
     ],
     "photos": [],
-    "movies": []
+    "movies": [],
+    "officialUrl": "https://www.nps.gov/maca/index.htm"
   },
   {
     "id": "np-mesa-verde",
@@ -1695,7 +1740,8 @@
       "Bucket List"
     ],
     "photos": [],
-    "movies": []
+    "movies": [],
+    "officialUrl": "https://www.nps.gov/meve/index.htm"
   },
   {
     "id": "np-mount-rainier",
@@ -1726,7 +1772,8 @@
       "Bucket List"
     ],
     "photos": [],
-    "movies": []
+    "movies": [],
+    "officialUrl": "https://www.nps.gov/mora/index.htm"
   },
   {
     "id": "np-new-river-gorge",
@@ -1757,7 +1804,8 @@
       "Bucket List"
     ],
     "photos": [],
-    "movies": []
+    "movies": [],
+    "officialUrl": "https://www.nps.gov/neri/index.htm"
   },
   {
     "id": "np-north-cascades",
@@ -1788,7 +1836,8 @@
       "Bucket List"
     ],
     "photos": [],
-    "movies": []
+    "movies": [],
+    "officialUrl": "https://www.nps.gov/noca/index.htm"
   },
   {
     "id": "np-olympic",
@@ -1819,7 +1868,8 @@
       "Bucket List"
     ],
     "photos": [],
-    "movies": []
+    "movies": [],
+    "officialUrl": "https://www.nps.gov/olym/index.htm"
   },
   {
     "id": "np-petrified-forest",
@@ -1850,7 +1900,8 @@
       "Bucket List"
     ],
     "photos": [],
-    "movies": []
+    "movies": [],
+    "officialUrl": "https://www.nps.gov/pefo/index.htm"
   },
   {
     "id": "np-pinnacles",
@@ -1881,7 +1932,8 @@
       "Bucket List"
     ],
     "photos": [],
-    "movies": []
+    "movies": [],
+    "officialUrl": "https://www.nps.gov/pinn/index.htm"
   },
   {
     "id": "np-redwood",
@@ -1912,7 +1964,8 @@
       "Bucket List"
     ],
     "photos": [],
-    "movies": []
+    "movies": [],
+    "officialUrl": "https://www.nps.gov/redw/index.htm"
   },
   {
     "id": "np-rocky-mountain",
@@ -1943,7 +1996,8 @@
       "Bucket List"
     ],
     "photos": [],
-    "movies": []
+    "movies": [],
+    "officialUrl": "https://www.nps.gov/romo/index.htm"
   },
   {
     "id": "np-saguaro",
@@ -1974,7 +2028,8 @@
       "Bucket List"
     ],
     "photos": [],
-    "movies": []
+    "movies": [],
+    "officialUrl": "https://www.nps.gov/sagu/index.htm"
   },
   {
     "id": "np-sequoia",
@@ -2005,7 +2060,8 @@
       "Bucket List"
     ],
     "photos": [],
-    "movies": []
+    "movies": [],
+    "officialUrl": "https://www.nps.gov/seki/index.htm"
   },
   {
     "id": "np-shenandoah",
@@ -2036,7 +2092,8 @@
       "Bucket List"
     ],
     "photos": [],
-    "movies": []
+    "movies": [],
+    "officialUrl": "https://www.nps.gov/shen/index.htm"
   },
   {
     "id": "np-virgin-islands",
@@ -2067,7 +2124,8 @@
       "Bucket List"
     ],
     "photos": [],
-    "movies": []
+    "movies": [],
+    "officialUrl": "https://www.nps.gov/viis/index.htm"
   },
   {
     "id": "np-voyageurs",
@@ -2098,7 +2156,8 @@
       "Bucket List"
     ],
     "photos": [],
-    "movies": []
+    "movies": [],
+    "officialUrl": "https://www.nps.gov/voya/index.htm"
   },
   {
     "id": "np-white-sands",
@@ -2129,7 +2188,8 @@
       "Bucket List"
     ],
     "photos": [],
-    "movies": []
+    "movies": [],
+    "officialUrl": "https://www.nps.gov/whsa/index.htm"
   },
   {
     "id": "np-wind-cave",
@@ -2160,7 +2220,8 @@
       "Bucket List"
     ],
     "photos": [],
-    "movies": []
+    "movies": [],
+    "officialUrl": "https://www.nps.gov/wica/index.htm"
   },
   {
     "id": "np-wrangell-st-elias",
@@ -2191,7 +2252,8 @@
       "Bucket List"
     ],
     "photos": [],
-    "movies": []
+    "movies": [],
+    "officialUrl": "https://www.nps.gov/wrst/index.htm"
   },
   {
     "id": "np-yosemite",
@@ -2235,6 +2297,7 @@
         "date": "Visited"
       }
     ],
-    "movies": []
+    "movies": [],
+    "officialUrl": "https://www.nps.gov/yose/index.htm"
   }
 ]
