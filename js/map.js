@@ -1,14 +1,14 @@
 // Interactive Leaflet Map Controller for Erik's Travel Atlas
 
 const BASEMAPS = {
-  voyager: {
-    url: 'https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png',
-    attribution: '&copy; OpenStreetMap contributors &copy; CARTO',
+  atlas: {
+    url: 'https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}',
+    attribution: 'Tiles &copy; Esri &mdash; Source: Esri, DeLorme, NAVTEQ, TomTom, Intermap, USGS, FAO, NPS',
     maxZoom: 19,
   },
-  light: {
-    url: 'https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png',
-    attribution: '&copy; OpenStreetMap contributors &copy; CARTO',
+  osm: {
+    url: 'https://tile.openstreetmap.org/{z}/{x}/{y}.png',
+    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
     maxZoom: 19,
   },
   satellite: {
@@ -64,8 +64,8 @@ export class TravelMap {
       });
     });
 
-    this.activeLayerKey = 'voyager';
-    this.tileLayers.voyager.addTo(this.map);
+    this.activeLayerKey = 'atlas';
+    this.tileLayers.atlas.addTo(this.map);
 
     this.markersLayer = L.layerGroup().addTo(this.map);
     this.markerById = new Map();

@@ -10,7 +10,7 @@ An interactive personal travel journal and cartographic atlas showcasing destina
   - **United States Travel** — Focused on US trips with state tracking and US map bounds.
   - **Wisconsin Travel** — Focused on home-state journeys across Lake Superior, Door County, the Driftless Area, State Parks, and the Lakefront.
 - **Interactive Maps (Leaflet)**:
-  - Switch between **Atlas**, **Light**, and **Satellite** basemaps.
+  - Switch between **Atlas** (Esri World Street Map), **OSM** (OpenStreetMap), and **Satellite** (Esri World Imagery) basemaps — zero API key required.
   - Hovering destination cards highlights pins on the map; clicking pins opens quick previews; clicking **Locate on Map** flies straight to the destination.
 - **Organized Media & Experiences per Location**:
   - **Experiences Tab**: Narrative stories, trip metadata, highlights, and favorite spots.
