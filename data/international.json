@@ -1155,20 +1155,22 @@
     "year": 2019,
     "dates": "Dec 5 \u2013 16, 2019",
     "duration": "11 days",
-    "travelStyle": "Temples & Heritage",
+    "travelStyle": "Volunteer Build & Temples",
     "coordinates": {
       "lat": 16.8048,
       "lng": 96.1443
     },
-    "coverImage": "https://images.unsplash.com/photo-1528181304800-259b08848526?auto=format&fit=crop&w=1200&q=80",
-    "summary": "Eleven days in southern Myanmar exploring Yangon's golden pagodas and historic Bago.",
+    "coverImage": "media/international/yangon-myanmar-2019/photos/cover.jpg",
+    "summary": "Eleven days in Myanmar \u2014 gleaming golden spires of Shwedagon and Sule Pagodas, vibrant Yangon produce markets, and a bamboo home build in Bago.",
     "story": [
-      "Spending eleven days in Myanmar in December 2019, dividing time between Yangon's colonial streets and golden stupas and a multi-day visit to Bago."
+      "Spending eleven days in Myanmar in December 2019 offered an unforgettable blend of ancient heritage and hands-on community service \u2014 walking barefoot across the sunlit marble terraces of Shwedagon Pagoda and weaving through colorful wholesale produce markets in Yangon.",
+      "Outside the city in Bago, we spent days working with structural bamboo alongside local builders and families (with occasional visits from curious village animals!)."
     ],
     "highlights": [
-      "Golden pagodas and street life in Yangon",
-      "Multi-day stay in historic Bago",
-      "11-day Southeast Asia journey"
+      "Walking the sunlit marble courtyard of Shwedagon Pagoda in Yangon",
+      "Exploring Sule Pagoda and bustling morning produce markets",
+      "Bamboo volunteer home build in Bago alongside local families",
+      "Eleven days immersed in Myanmar's warmth and traditions"
     ],
     "favoriteSpots": [
       {
@@ -1179,14 +1181,46 @@
     ],
     "tags": [
       "Asia",
+      "Volunteer",
       "Culture",
-      "History"
+      "History",
+      "Food"
     ],
     "photos": [
       {
-        "src": "https://images.unsplash.com/photo-1528181304800-259b08848526?auto=format&fit=crop&w=1200&q=80",
-        "caption": "Yangon & Bago \u2014 replace with your personal photos in media/international/yangon-myanmar-2019/photos/",
-        "date": "Dec 5 \u2013 16, 2019"
+        "src": "media/international/yangon-myanmar-2019/photos/cover.jpg",
+        "caption": "Sunlight gleaming off the golden stupa and pavilions of Shwedagon Pagoda in Yangon",
+        "date": "Dec 07, 2019"
+      },
+      {
+        "src": "media/international/yangon-myanmar-2019/photos/sule-pagoda.jpg",
+        "caption": "Golden spires of Sule Pagoda rising in the heart of downtown Yangon",
+        "date": "Dec 06, 2019"
+      },
+      {
+        "src": "media/international/yangon-myanmar-2019/photos/yangon-produce-market.jpg",
+        "caption": "Baskets of colorful fruit and fresh produce at a bustling Yangon market",
+        "date": "Dec 06, 2019"
+      },
+      {
+        "src": "media/international/yangon-myanmar-2019/photos/morning-market.jpg",
+        "caption": "Rows of fresh daikon and yardlong beans at the morning market",
+        "date": "Dec 06, 2019"
+      },
+      {
+        "src": "media/international/yangon-myanmar-2019/photos/yangon-lake.jpg",
+        "caption": "Peaceful afternoon breeze along the shaded lakeside in Yangon",
+        "date": "Dec 07, 2019"
+      },
+      {
+        "src": "media/international/yangon-myanmar-2019/photos/bamboo-build-site.jpg",
+        "caption": "Bundles of structural bamboo prepped for the volunteer home build in Bago",
+        "date": "Dec 09, 2019"
+      },
+      {
+        "src": "media/international/yangon-myanmar-2019/photos/build-site-visitor.jpg",
+        "caption": "A friendly village pig dropping by the bamboo build site in Bago",
+        "date": "Dec 09, 2019"
       }
     ],
     "movies": [
@@ -1194,7 +1228,7 @@
         "title": "Yangon & Bago Highlight Reel",
         "type": "template",
         "src": "",
-        "poster": "https://images.unsplash.com/photo-1528181304800-259b08848526?auto=format&fit=crop&w=1200&q=80",
+        "poster": "media/international/yangon-myanmar-2019/photos/cover.jpg",
         "duration": "2:00",
         "description": "Drop a .mp4 in media/international/yangon-myanmar-2019/movies/ or link a YouTube/Vimeo video in data/international.json."
       }
