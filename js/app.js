@@ -40,6 +40,13 @@ const SECTION_META = {
       'From the sea caves of the Apostle Islands and Door County bluffs to the Driftless valleys, state parks, and lakefront favorites.',
     regionLabel: 'WI Regions',
   },
+  'wisconsin-parks': {
+    eyebrow: 'Wisconsin State Parks',
+    title: 'Wisconsin State Parks & Forests',
+    description:
+      'Tracking Wisconsin State Parks and State Forests explored across the state — quartzite bluffs, Lake Michigan dunes, sandstone gorges, glacial moraines, and river valleys.',
+    regionLabel: 'WI Regions',
+  },
 };
 
 const SCOPE_LABELS = {
@@ -47,6 +54,7 @@ const SCOPE_LABELS = {
   us: 'United States',
   'national-parks': 'National Park',
   wisconsin: 'Wisconsin',
+  'wisconsin-parks': 'WI State Park',
 };
 
 const state = {
@@ -68,6 +76,7 @@ async function loadData() {
     { section: 'us', path: 'data/us.json' },
     { section: 'national-parks', path: 'data/national-parks.json' },
     { section: 'wisconsin', path: 'data/wisconsin.json' },
+    { section: 'wisconsin-parks', path: 'data/wisconsin-parks.json' },
   ];
 
   const results = await Promise.all(
@@ -87,7 +96,9 @@ async function loadData() {
 
 function getSectionDestinations() {
   if (state.section === 'all') {
-    return state.allDestinations.filter((d) => d.section !== 'national-parks');
+    return state.allDestinations.filter(
+      (d) => d.section !== 'national-parks' && d.section !== 'wisconsin-parks'
+    );
   }
   return state.allDestinations.filter((d) => d.section === state.section);
 }

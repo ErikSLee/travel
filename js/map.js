@@ -25,6 +25,7 @@ const SECTION_VIEWS = {
   us: { center: [39.5, -98.35], zoom: 4 },
   'national-parks': { center: [39.5, -98.35], zoom: 4 },
   wisconsin: { center: [44.65, -89.65], zoom: 7 },
+  'wisconsin-parks': { center: [44.65, -89.65], zoom: 7 },
 };
 
 const FALLBACK_SVG =
@@ -160,7 +161,7 @@ export class TravelMap {
     );
 
     const maxZoom =
-      this.currentSection === 'wisconsin'
+      this.currentSection === 'wisconsin' || this.currentSection === 'wisconsin-parks'
         ? 8
         : this.currentSection === 'us' || this.currentSection === 'national-parks'
           ? 5
@@ -194,7 +195,9 @@ export class TravelMap {
     items.forEach((item) => {
       const scope = item.dataset.scope;
       const show =
-        section === 'all' ? scope !== 'national-parks' : section === scope;
+        section === 'all'
+          ? scope !== 'national-parks' && scope !== 'wisconsin-parks'
+          : section === scope;
       item.style.display = show ? 'inline-flex' : 'none';
     });
   }

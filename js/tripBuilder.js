@@ -77,7 +77,7 @@ export class TripBuilder {
   }
 
   open(defaultSection) {
-    if (defaultSection && ['international', 'us', 'national-parks', 'wisconsin'].includes(defaultSection)) {
+    if (defaultSection && ['international', 'us', 'national-parks', 'wisconsin', 'wisconsin-parks'].includes(defaultSection)) {
       this.fields.section.value = defaultSection;
     }
     this.updatePreview();

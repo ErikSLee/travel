@@ -1,0 +1,556 @@
+[
+  {
+    "id": "wisp-brunet-island",
+    "name": "Brunet Island State Park",
+    "region": "Northwest Wisconsin",
+    "year": 2026,
+    "dates": "May 2026",
+    "duration": "Overnight",
+    "travelStyle": "Island Camping & Rivers",
+    "coordinates": { "lat": 45.1822, "lng": -91.1583 },
+    "coverImage": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1200&q=80",
+    "summary": "Timbered island where the Fisher and Chippewa Rivers meet, with quiet lagoons, hemlock trails, and pine-shaded campsites.",
+    "story": [
+      "Visited Brunet Island State Park near Cornell in May 2026 — exploring the peaceful wooded island trails and calm river lagoons at the confluence of the Chippewa and Fisher Rivers."
+    ],
+    "highlights": [
+      "Island trails beneath tall hemlocks and pines",
+      "Quiet paddling lagoons at the Chippewa & Fisher River confluence",
+      "Spring 2026 Northwest Wisconsin state park trip"
+    ],
+    "favoriteSpots": [
+      { "name": "Jean Brunet Nature Trail", "type": "Hike", "note": "Scenic loop winding along the island shoreline." }
+    ],
+    "tags": ["State Park", "Northwoods", "River", "Camping"],
+    "photos": [
+      {
+        "src": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Brunet Island State Park — add your own photos anytime",
+        "date": "May 2026"
+      }
+    ],
+    "movies": []
+  },
+  {
+    "id": "wisp-interstate",
+    "name": "Interstate State Park",
+    "region": "Northwest Wisconsin",
+    "year": 2026,
+    "dates": "May 2026",
+    "duration": "Day trip",
+    "travelStyle": "Gorge Bluffs & Ice Age Trail",
+    "coordinates": { "lat": 45.3944, "lng": -92.6486 },
+    "coverImage": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1200&q=80",
+    "summary": "Wisconsin's oldest state park — dramatic basalt cliffs of the St. Croix Dalles and the western terminus of the Ice Age Trail.",
+    "story": [
+      "Explored Interstate State Park at St. Croix Falls in May 2026 — gazing down into the deep basalt gorge carved by glacial meltwaters along the St. Croix National Scenic Riverway."
+    ],
+    "highlights": [
+      "Wisconsin's oldest state park (established 1900)",
+      "Towering basalt cliffs of the Dalles of the St. Croix",
+      "Western terminus of the 1,200-mile Ice Age National Scenic Trail"
+    ],
+    "favoriteSpots": [
+      { "name": "Pothole Trail", "type": "Hike", "note": "Clifftop trail above ancient glacial potholes and river narrows." }
+    ],
+    "tags": ["State Park", "Ice Age Trail", "Hiking", "River"],
+    "photos": [
+      {
+        "src": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Interstate State Park — add your own photos anytime",
+        "date": "May 2026"
+      }
+    ],
+    "movies": []
+  },
+  {
+    "id": "wisp-devils-lake",
+    "name": "Devil's Lake State Park",
+    "region": "South Central Wisconsin",
+    "year": 2026,
+    "dates": "2026",
+    "duration": "Day / Weekend",
+    "travelStyle": "Quartzite Bluffs & Hiking",
+    "coordinates": { "lat": 43.4214, "lng": -89.7311 },
+    "coverImage": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1200&q=80",
+    "summary": "500-foot purple Baraboo quartzite bluffs towering above a spring-fed glacial lake along the Ice Age Trail.",
+    "story": [
+      "Wisconsin's most iconic state park — climbing stone staircases up the East and West Bluffs past Balanced Rock and Devil's Doorway for sweeping views across the lake and Baraboo Hills."
+    ],
+    "highlights": [
+      "East Bluff Trail past Balanced Rock and Devil's Doorway",
+      "500-foot quartzite talus slopes above Devil's Lake",
+      "Segment of the Ice Age National Scenic Trail"
+    ],
+    "favoriteSpots": [
+      { "name": "Devil's Doorway", "type": "Overlook", "note": "Natural quartzite arch framing the lake 500 feet below." }
+    ],
+    "tags": ["State Park", "Hiking", "Ice Age Trail", "Bluffs"],
+    "photos": [
+      {
+        "src": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Devil's Lake State Park — add your own photos anytime",
+        "date": "2026"
+      }
+    ],
+    "movies": []
+  },
+  {
+    "id": "wisp-lakeshore",
+    "name": "Lakeshore State Park",
+    "region": "Southeast Wisconsin / Milwaukee",
+    "year": 2026,
+    "yearsVisited": [2026, 2025, 2024, 2023, 2022, 2021, 2020, 2019, 2018, 2017, 2016, 2015, 2014, 2013],
+    "dates": "2013 – 2026 (Every year)",
+    "duration": "Frequent visits",
+    "travelStyle": "Urban Prairie & Lakefront",
+    "coordinates": { "lat": 43.0339, "lng": -87.8944 },
+    "coverImage": "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=1200&q=80",
+    "summary": "Wisconsin's only urban state park — a prairie-covered island right on Lake Michigan with unbeatable Milwaukee skyline views.",
+    "story": [
+      "Right in our backyard on the Milwaukee lakefront — visited every single year since 2013 for breezy bike rides, lakeside walks, and watching sailboats glide past the Art Museum."
+    ],
+    "highlights": [
+      "Visited every year from 2013 through 2026",
+      "Native prairie loop and pedestrian bridges over the lagoon",
+      "Panoramic views of the Milwaukee skyline and Lake Michigan"
+    ],
+    "favoriteSpots": [
+      { "name": "South Island Overlook", "type": "Viewpoint", "note": "Unobstructed skyline views across the harbor." }
+    ],
+    "tags": ["State Park", "Great Lakes", "Biking", "City"],
+    "photos": [
+      {
+        "src": "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Lakeshore State Park — add your own photos anytime",
+        "date": "2026"
+      }
+    ],
+    "movies": []
+  },
+  {
+    "id": "wisp-point-beach",
+    "name": "Point Beach State Forest",
+    "region": "Lake Michigan Shore",
+    "year": 2026,
+    "yearsVisited": [2026, 2025, 2024, 2023, 2021, 2019, 2018, 2017],
+    "dates": "2017 – 2026 (8 years)",
+    "duration": "Frequent visits",
+    "travelStyle": "Lighthouse & Sandy Shoreline",
+    "coordinates": { "lat": 44.2128, "lng": -87.5094 },
+    "coverImage": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1200&q=80",
+    "summary": "Six miles of sandy Lake Michigan shoreline, ancient ridge-and-swale forest, and the historic Rawley Point Lighthouse.",
+    "story": [
+      "A favorite Lake Michigan escape near Two Rivers visited across eight years — combining sandy beach walks with shaded forest trails and views of Rawley Point Lighthouse."
+    ],
+    "highlights": [
+      "Visited across 8 years (2017–2026)",
+      "Historic 1894 Rawley Point Lighthouse on the peninsula",
+      "Six miles of wide sandy Lake Michigan beach"
+    ],
+    "favoriteSpots": [
+      { "name": "Rawley Point Lighthouse", "type": "Lighthouse", "note": "Iconic white skeletal tower standing watch over Lake Michigan." }
+    ],
+    "tags": ["State Park", "Great Lakes", "Coastline", "Ice Age Trail"],
+    "photos": [
+      {
+        "src": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Point Beach State Forest — add your own photos anytime",
+        "date": "2026"
+      }
+    ],
+    "movies": []
+  },
+  {
+    "id": "wisp-kohler-andrae",
+    "name": "Kohler-Andrae State Park",
+    "region": "Lake Michigan Shore",
+    "year": 2024,
+    "yearsVisited": [2024, 2016],
+    "dates": "2016 & 2024",
+    "duration": "2 visits",
+    "travelStyle": "Coastal Dunes & Boardwalks",
+    "coordinates": { "lat": 43.6647, "lng": -87.7178 },
+    "coverImage": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=80",
+    "summary": "Golden Lake Michigan beaches, rolling sand dunes, and the scenic elevated Dunes Cordwalk.",
+    "story": [
+      "Visited in both 2016 and 2024 — strolling the winding wooden cordwalk across fragile Lake Michigan sand dunes framed by beach grass and pine forest."
+    ],
+    "highlights": [
+      "Dunes Cordwalk winding over Lake Michigan coastal dunes",
+      "Two miles of golden Lake Michigan beach",
+      "Visited in 2016 and 2024"
+    ],
+    "favoriteSpots": [
+      { "name": "Dunes Cordwalk", "type": "Boardwalk", "note": "Elevated timber walkway across rare Great Lakes dunes." }
+    ],
+    "tags": ["State Park", "Great Lakes", "Coastline", "Hiking"],
+    "photos": [
+      {
+        "src": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Kohler-Andrae State Park — add your own photos anytime",
+        "date": "2024"
+      }
+    ],
+    "movies": []
+  },
+  {
+    "id": "wisp-mirror-lake",
+    "name": "Mirror Lake State Park",
+    "region": "South Central Wisconsin",
+    "year": 2026,
+    "yearsVisited": [2026, 2025, 2024, 2023, 2022, 2021, 2020, 2019, 2018, 2017, 2014, 2013],
+    "dates": "2013 – 2026 (12 years)",
+    "duration": "Frequent visits",
+    "travelStyle": "Sandstone Gorge & Paddling",
+    "coordinates": { "lat": 43.5681, "lng": -89.8114 },
+    "coverImage": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1200&q=80",
+    "summary": "Glass-calm water nestled between 50-foot wooded sandstone cliffs just south of Wisconsin Dells.",
+    "story": [
+      "Visited across twelve years — Mirror Lake lives up to its name with sheltered, mirror-still water reflecting pine-topped sandstone gorges and the Frank Lloyd Wright Seth Peterson Cottage."
+    ],
+    "highlights": [
+      "Visited across 12 years (2013–2026)",
+      "No-wake paddling between 50-foot sandstone cliffs",
+      "Home to Frank Lloyd Wright's Seth Peterson Cottage"
+    ],
+    "favoriteSpots": [
+      { "name": "Echo Rock Trail", "type": "Hike", "note": "Overlooks above the narrow sandstone gorge." }
+    ],
+    "tags": ["State Park", "Lakes", "Kayaking", "Hiking"],
+    "photos": [
+      {
+        "src": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Mirror Lake State Park — add your own photos anytime",
+        "date": "2026"
+      }
+    ],
+    "movies": []
+  },
+  {
+    "id": "wisp-rocky-arbor",
+    "name": "Rocky Arbor State Park",
+    "region": "South Central Wisconsin",
+    "year": 2026,
+    "yearsVisited": [2026, 2025, 2024, 2023, 2022, 2021, 2020, 2019, 2018, 2017, 2013],
+    "dates": "2013 – 2026 (11 years)",
+    "duration": "Frequent stops",
+    "travelStyle": "Sandstone Ledges & Pines",
+    "coordinates": { "lat": 43.6431, "lng": -89.8058 },
+    "coverImage": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1200&q=80",
+    "summary": "Quiet pine-shaded gorge with dramatic weathered sandstone ledges just north of Wisconsin Dells.",
+    "story": [
+      "A peaceful sandstone canyon tucked right off the Dells corridor — shaded by tall white pines and moss-draped rock walls."
+    ],
+    "highlights": [
+      "Weathered Cambrian sandstone gorge walls",
+      "Shaded pine nature trail loop",
+      "Visited across 11 years along the central Wisconsin corridor"
+    ],
+    "favoriteSpots": [
+      { "name": "Sandstone Gorge Loop", "type": "Hike", "note": "Short, serene walk beneath towering rock ledges." }
+    ],
+    "tags": ["State Park", "Nature", "Hiking"],
+    "photos": [
+      {
+        "src": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Rocky Arbor State Park — add your own photos anytime",
+        "date": "2026"
+      }
+    ],
+    "movies": []
+  },
+  {
+    "id": "wisp-high-cliff",
+    "name": "High Cliff State Park",
+    "region": "Lake Winnebago",
+    "year": 2021,
+    "dates": "2021",
+    "duration": "Day trip",
+    "travelStyle": "Niagara Escarpment Bluffs",
+    "coordinates": { "lat": 44.1614, "lng": -88.2947 },
+    "coverImage": "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=1200&q=80",
+    "summary": "Limestone cliffs of the Niagara Escarpment overlooking Lake Winnebago, effigy mounds, and observation tower.",
+    "story": [
+      "Visited High Cliff State Park on the northeast shore of Lake Winnebago in 2021 — enjoying panoramic views from the limestone escarpment and walking the historic lime kiln trails."
+    ],
+    "highlights": [
+      "Limestone cliffs of the Niagara Escarpment",
+      "Sweeping views across Lake Winnebago from the observation tower",
+      "Ancient effigy mounds and historic lime kiln ruins"
+    ],
+    "favoriteSpots": [
+      { "name": "Red Bird Trail", "type": "Hike", "note": "Scenic ridge walk right along the limestone bluff edge." }
+    ],
+    "tags": ["State Park", "Lakes", "Bluffs", "History"],
+    "photos": [
+      {
+        "src": "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=1200&q=80",
+        "caption": "High Cliff State Park — add your own photos anytime",
+        "date": "2021"
+      }
+    ],
+    "movies": []
+  },
+  {
+    "id": "wisp-rib-mountain",
+    "name": "Rib Mountain State Park",
+    "region": "Central Wisconsin",
+    "year": 2017,
+    "yearsVisited": [2017, 2014],
+    "dates": "2014 & 2017",
+    "duration": "2 visits",
+    "travelStyle": "Summit Overlooks",
+    "coordinates": { "lat": 44.9206, "lng": -89.6939 },
+    "coverImage": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1200&q=80",
+    "summary": "Billion-year-old quartzite summit rising 700 feet above Wausau with a 60-foot observation tower.",
+    "story": [
+      "Visited in both 2014 and 2017 — climbing the observation tower atop one of Wisconsin's highest points for 360-degree views across the Wisconsin River valley."
+    ],
+    "highlights": [
+      "60-foot observation tower at the 1,924-foot summit",
+      "Quartzite rock outcrops and wooded trails",
+      "Panoramic views over Wausau and the Wisconsin River"
+    ],
+    "favoriteSpots": [
+      { "name": "Summit Observation Tower", "type": "Overlook", "note": "Sweeping central Wisconsin panorama." }
+    ],
+    "tags": ["State Park", "Hiking", "Bluffs"],
+    "photos": [
+      {
+        "src": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Rib Mountain State Park — add your own photos anytime",
+        "date": "2017"
+      }
+    ],
+    "movies": []
+  },
+  {
+    "id": "wisp-kettle-moraine-south",
+    "name": "Kettle Moraine State Forest — Southern Unit",
+    "region": "Southeast Wisconsin",
+    "year": 2025,
+    "yearsVisited": [2025, 2020],
+    "dates": "2020 & 2025",
+    "duration": "2 visits",
+    "travelStyle": "Glacial Ridges & Trails",
+    "coordinates": { "lat": 42.845, "lng": -88.555 },
+    "coverImage": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=80",
+    "summary": "Glacial kames, rolling oak savannas, Scuppernong trails, and mountain biking close to home.",
+    "story": [
+      "Visited in 2020 and 2025 — exploring the rolling glacial topography, pine plantations, and Ice Age Trail loops of the Southern Kettle Moraine."
+    ],
+    "highlights": [
+      "Ice Age Trail winding across glacial moraines and kettles",
+      "Scuppernong and John Muir trail networks",
+      "Easy outdoor escape from Milwaukee"
+    ],
+    "favoriteSpots": [
+      { "name": "Scuppernong Trails", "type": "Hike", "note": "Rolling glacial ridge loops through pine and oak woods." }
+    ],
+    "tags": ["State Park", "Ice Age Trail", "Hiking", "Biking"],
+    "photos": [
+      {
+        "src": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Kettle Moraine Southern Unit — add your own photos anytime",
+        "date": "2025"
+      }
+    ],
+    "movies": []
+  },
+  {
+    "id": "wisp-kettle-moraine-north",
+    "name": "Kettle Moraine State Forest — Northern Unit",
+    "region": "Southeast Wisconsin",
+    "year": 2016,
+    "dates": "2016",
+    "duration": "Day trip",
+    "travelStyle": "Glacial Geology & Lakes",
+    "coordinates": { "lat": 43.635, "lng": -88.165 },
+    "coverImage": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=80",
+    "summary": "World-famous glacial landforms — Parnell Tower, Mauthe Lake, and Dundee Mountain along the Ice Age Trail.",
+    "story": [
+      "Explored the Northern Unit of the Kettle Moraine State Forest — home to textbook glacial kames, eskers, and wooded kettle lakes."
+    ],
+    "highlights": [
+      "Parnell Observation Tower views over the glacial hills",
+      "Mauthe Lake and Long Lake recreation areas",
+      "Classic Ice Age National Scientific Reserve"
+    ],
+    "favoriteSpots": [
+      { "name": "Parnell Tower", "type": "Overlook", "note": "60-foot wooden tower perched on the highest point in the forest." }
+    ],
+    "tags": ["State Park", "Ice Age Trail", "Nature"],
+    "photos": [
+      {
+        "src": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Kettle Moraine Northern Unit — add your own photos anytime",
+        "date": "2016"
+      }
+    ],
+    "movies": []
+  },
+  {
+    "id": "wisp-pike-lake",
+    "name": "Pike Lake Unit — Kettle Moraine",
+    "region": "Southeast Wisconsin",
+    "year": 2018,
+    "yearsVisited": [2018, 2017, 2016, 2015],
+    "dates": "2015 – 2018 (4 years)",
+    "duration": "4 visits",
+    "travelStyle": "Glacial Lake & Observation Tower",
+    "coordinates": { "lat": 43.3097, "lng": -88.3347 },
+    "coverImage": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1200&q=80",
+    "summary": "Spring-fed kettle lake and Powder Hill — one of the highest points in southeastern Wisconsin.",
+    "story": [
+      "Visited across four consecutive years (2015–2018) for walks up Powder Hill observation tower and lakeside time on Pike Lake."
+    ],
+    "highlights": [
+      "Powder Hill 60-foot observation tower",
+      "Visited four consecutive years (2015–2018)",
+      "Spring-fed swimming beach and Ice Age Trail segment"
+    ],
+    "favoriteSpots": [
+      { "name": "Powder Hill Tower", "type": "Overlook", "note": "Views stretching all the way to Holy Hill." }
+    ],
+    "tags": ["State Park", "Lakes", "Ice Age Trail"],
+    "photos": [
+      {
+        "src": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Pike Lake Unit — add your own photos anytime",
+        "date": "2018"
+      }
+    ],
+    "movies": []
+  },
+  {
+    "id": "wisp-perrot",
+    "name": "Perrot State Park",
+    "region": "Driftless Area / Mississippi",
+    "year": 2019,
+    "dates": "2019",
+    "duration": "Day trip",
+    "travelStyle": "Mississippi River Bluffs",
+    "coordinates": { "lat": 44.0119, "lng": -91.4714 },
+    "coverImage": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1200&q=80",
+    "summary": "Towering Brady's Bluff overlooking Trempealeau Mountain and the wide Mississippi River valley.",
+    "story": [
+      "Visited Perrot State Park near Trempealeau in 2019 — taking in dramatic Driftless river bluffs where the Trempealeau and Mississippi Rivers converge."
+    ],
+    "highlights": [
+      "Brady's Bluff overlook 520 feet above the Mississippi",
+      "Views of iconic Trempealeau Mountain rising from the water",
+      "Access to the Great River State Trail"
+    ],
+    "favoriteSpots": [
+      { "name": "Brady's Bluff Trail", "type": "Hike", "note": "Steep climb rewarded with one of Wisconsin's best river panoramas." }
+    ],
+    "tags": ["State Park", "Driftless", "Bluffs", "River"],
+    "photos": [
+      {
+        "src": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Perrot State Park — add your own photos anytime",
+        "date": "2019"
+      }
+    ],
+    "movies": []
+  },
+  {
+    "id": "wisp-aztalan",
+    "name": "Aztalan State Park",
+    "region": "Southeast Wisconsin",
+    "year": 2026,
+    "yearsVisited": [2026, 2017],
+    "dates": "2017 & 2026",
+    "duration": "2 visits",
+    "travelStyle": "Ancient Heritage & River",
+    "coordinates": { "lat": 43.0669, "lng": -88.8617 },
+    "coverImage": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=80",
+    "summary": "National Historic Landmark preserving an ancient Mississippian platform-mound village along the Crawfish River.",
+    "story": [
+      "Visited in 2017 and 2026 — walking among the reconstructed stockade walls and flat-topped platform mounds of Wisconsin's most significant archaeological site."
+    ],
+    "highlights": [
+      "Ancient Mississippian platform mounds (c. AD 1000–1300)",
+      "Peaceful Crawfish River shoreline and prairie trails",
+      "National Historic Landmark between Milwaukee and Madison"
+    ],
+    "favoriteSpots": [
+      { "name": "Platform Mounds Overlook", "type": "History", "note": "Views across the ancient stockaded village site." }
+    ],
+    "tags": ["State Park", "History", "Nature"],
+    "photos": [
+      {
+        "src": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Aztalan State Park — add your own photos anytime",
+        "date": "2026"
+      }
+    ],
+    "movies": []
+  },
+  {
+    "id": "wisp-mill-bluff",
+    "name": "Mill Bluff State Park",
+    "region": "Central Wisconsin",
+    "year": 2024,
+    "dates": "2024",
+    "duration": "Stopover",
+    "travelStyle": "Glacial Sea Stacks",
+    "coordinates": { "lat": 43.9633, "lng": -90.3039 },
+    "coverImage": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1200&q=80",
+    "summary": "Dramatic flat-topped sandstone mesas that once stood as islands in ancient Glacial Lake Wisconsin.",
+    "story": [
+      "Stopped at Mill Bluff State Park in 2024 — a striking unit of the Ice Age National Scientific Reserve where sandstone buttes rise straight out of the flat central sands."
+    ],
+    "highlights": [
+      "200+ stone steps climbing straight up Mill Bluff",
+      "Ancient sea-stack mesas of Glacial Lake Wisconsin",
+      "Ice Age National Scientific Reserve unit"
+    ],
+    "favoriteSpots": [
+      { "name": "Mill Bluff Summit", "type": "Overlook", "note": "360-degree view of surrounding sandstone buttes." }
+    ],
+    "tags": ["State Park", "Bluffs", "Ice Age Trail"],
+    "photos": [
+      {
+        "src": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Mill Bluff State Park — add your own photos anytime",
+        "date": "2024"
+      }
+    ],
+    "movies": []
+  },
+  {
+    "id": "wisp-heritage-hill",
+    "name": "Heritage Hill State Historical Park",
+    "region": "Northeast Wisconsin",
+    "year": 2026,
+    "yearsVisited": [2026, 2025, 2024, 2021, 2019, 2018, 2016, 2014],
+    "dates": "2014 – 2026 (8 years)",
+    "duration": "Frequent visits",
+    "travelStyle": "Living History & Fox River",
+    "coordinates": { "lat": 44.4778, "lng": -88.0369 },
+    "coverImage": "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=1200&q=80",
+    "summary": "56-acre living history state park overlooking the Fox River in Green Bay with 26 historic Wisconsin buildings.",
+    "story": [
+      "Visited across eight years along the Fox River in Green Bay — stepping back through Wisconsin's fur-trade, frontier, and small-town heritage."
+    ],
+    "highlights": [
+      "26 historic buildings spanning 1672 to 1905",
+      "Scenic hillside overlooking the Fox River in Green Bay",
+      "Visited across 8 years (2014–2026)"
+    ],
+    "favoriteSpots": [
+      { "name": "Fort Howard Grounds", "type": "History", "note": "Historic frontier buildings overlooking the river." }
+    ],
+    "tags": ["State Park", "History", "River"],
+    "photos": [
+      {
+        "src": "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Heritage Hill State Historical Park — add your own photos anytime",
+        "date": "2026"
+      }
+    ],
+    "movies": []
+  }
+]

@@ -7,6 +7,7 @@ const SCOPE_LABELS = {
   us: 'United States',
   'national-parks': 'National Park',
   wisconsin: 'Wisconsin',
+  'wisconsin-parks': 'WI State Park',
 };
 
 function getYouTubeEmbedUrl(urlOrId) {
