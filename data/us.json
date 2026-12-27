@@ -731,7 +731,7 @@
   },
   {
     "id": "st-george-zion-utah-2019",
-    "name": "St. George, Zion & Cedar City",
+    "name": "Bryce Canyon, Zion & St. George",
     "region": "Utah",
     "year": 2019,
     "dates": "2014, 2015, 2016 & 2019",
@@ -741,15 +741,17 @@
       "lat": 37.133,
       "lng": -113.5018
     },
-    "coverImage": "https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=1200&q=80",
-    "summary": "Over 580 hours across four years exploring southern Utah's red sandstone canyons, Zion, and Bryce.",
+    "coverImage": "media/us/st-george-zion-utah-2019/photos/cover.jpg",
+    "summary": "Four years exploring southern Utah \u2014 snow-dusted Bryce Canyon hoodoos, snowboarding at Brian Head, Zion mule deer, and red-rock desert foothills around St. George.",
     "story": [
-      "Southern Utah is one of the most-visited corners of the US map \u2014 with repeated trips to St. George, Cedar City, Zion National Park, and Bryce Canyon between 2014 and 2019."
+      "Southern Utah is one of the most-visited corners of the US map \u2014 spanning repeated trips to St. George, Cedar City, Zion National Park, and Bryce Canyon between 2014 and 2019.",
+      "Highlights ranged from winter bluebird days gazing over snow-rimmed orange hoodoos at Bryce Canyon and snowboarding at Brian Head to autumn evenings watching mule deer and red-rock alpenglow."
     ],
     "highlights": [
-      "Visited across 2014, 2015, 2016, and 2019",
-      "Zion National Park & Bryce Canyon",
-      "Red rock desert landscapes around St. George"
+      "Snow-dusted sandstone hoodoos at Bryce Canyon National Park",
+      "Bluebird snowboarding runs at Brian Head near Cedar City",
+      "Spotting mule deer in Zion Canyon and southern Utah foothills",
+      "Visited across four years (2014, 2015, 2016, and 2019)"
     ],
     "favoriteSpots": [
       {
@@ -761,14 +763,45 @@
     "tags": [
       "National Park",
       "Desert",
-      "Hiking",
+      "Snowboarding",
+      "Wildlife",
       "Road Trip"
     ],
     "photos": [
       {
-        "src": "https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=1200&q=80",
-        "caption": "St. George, Zion & Cedar City \u2014 replace with your personal photos in media/us/st-george-zion-utah-2019/photos/",
-        "date": "2014, 2015, 2016 & 2019"
+        "src": "media/us/st-george-zion-utah-2019/photos/cover.jpg",
+        "caption": "Snow-dusted orange sandstone hoodoos across the Bryce Canyon amphitheater under crisp winter skies",
+        "date": "Dec 28, 2014"
+      },
+      {
+        "src": "media/us/st-george-zion-utah-2019/photos/bryce-canyon-sign.jpg",
+        "caption": "Family arrival at the Bryce Canyon National Park entrance sign in December snow",
+        "date": "Dec 28, 2014"
+      },
+      {
+        "src": "media/us/st-george-zion-utah-2019/photos/bryce-rim-family.jpg",
+        "caption": "Along the snowy rim overlooking the spires of Bryce Canyon",
+        "date": "Dec 28, 2014"
+      },
+      {
+        "src": "media/us/st-george-zion-utah-2019/photos/brian-head-snowboarding.jpg",
+        "caption": "Carving bluebird runs on a snowboard at Brian Head near Cedar City",
+        "date": "Dec 29, 2014"
+      },
+      {
+        "src": "media/us/st-george-zion-utah-2019/photos/zion-mule-deer.jpg",
+        "caption": "Mule deer buck spotted along the canyon floor in Zion",
+        "date": "Dec 30, 2014"
+      },
+      {
+        "src": "media/us/st-george-zion-utah-2019/photos/utah-foothills-deer.jpg",
+        "caption": "Mule deer grazing along the southern Utah foothills",
+        "date": "Oct 27, 2015"
+      },
+      {
+        "src": "media/us/st-george-zion-utah-2019/photos/red-rock-alpenglow.jpg",
+        "caption": "Evening alpenglow illuminating red sandstone ridges above the pines",
+        "date": "Aug 26, 2015"
       }
     ],
     "movies": [],
