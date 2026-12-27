@@ -6,21 +6,22 @@
     "year": 2026,
     "dates": "Sep 26 \u2013 Oct 9, 2026",
     "duration": "13 days",
-    "travelStyle": "Island Exploration",
+    "travelStyle": "Volunteer Build & Island Exploration",
     "coordinates": {
       "lat": -2.5855,
       "lng": 150.8184
     },
-    "coverImage": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=80",
-    "summary": "Nearly two weeks in New Ireland Province and Port Moresby at the edge of the Bismarck Sea.",
+    "coverImage": "media/international/kavieng-papua-new-guinea-2026/photos/cover.jpg",
+    "summary": "Two unforgettable weeks in New Ireland Province \u2014 a community volunteer build, warm village welcomes, and turquoise Bismarck Sea lagoons.",
     "story": [
-      "From late September through early October 2026, this journey took us deep into Papua New Guinea \u2014 spending twelve days around Kavieng in New Ireland Province alongside stops in Port Moresby.",
-      "Add your personal journal notes, dive or island memories, and photos/movies from this trip in data/international.json."
+      "From late September through early October 2026, we traveled to Papua New Guinea \u2014 spending twelve days in Kavieng and New Ireland Province alongside transit stops in Port Moresby.",
+      "Highlights included being greeted with traditional song and fresh flower leis, working side-by-side with local villagers to prep and pour a new building foundation under the coconut palms, and unwinding in thatched overwater bungalows overlooking the turquoise reef."
     ],
     "highlights": [
-      "12 days exploring Kavieng and New Ireland",
-      "Port Moresby gateway stops",
-      "Pacific island coastlines and reefs"
+      "Traditional village welcome ceremony and fresh flower leis",
+      "Community volunteer build \u2014 formwork, sifting coral sand, and teamwork",
+      "Staying in thatched-roof bungalows above the Bismarck Sea",
+      "Exploring New Ireland's coral reefs, tidal flats, and lush tropical interior"
     ],
     "favoriteSpots": [
       {
@@ -32,13 +33,60 @@
     "tags": [
       "Pacific",
       "Islands",
+      "Volunteer",
+      "Culture",
       "Adventure"
     ],
     "photos": [
       {
-        "src": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=80",
-        "caption": "Kavieng & New Ireland \u2014 replace with your personal photos in media/international/kavieng-papua-new-guinea-2026/photos/",
-        "date": "Sep 26 \u2013 Oct 9, 2026"
+        "src": "media/international/kavieng-papua-new-guinea-2026/photos/cover.jpg",
+        "caption": "Thatched-roof island bungalows along the shoreline near Kavieng at dusk",
+        "date": "Oct 04, 2026"
+      },
+      {
+        "src": "media/international/kavieng-papua-new-guinea-2026/photos/bismarck-sea.jpg",
+        "caption": "Turquoise waters and palm-lined islands off New Ireland",
+        "date": "Oct 02, 2026"
+      },
+      {
+        "src": "media/international/kavieng-papua-new-guinea-2026/photos/village-welcome-leis.jpg",
+        "caption": "Welcomed to the village with fresh flower leis",
+        "date": "Sep 27, 2026"
+      },
+      {
+        "src": "media/international/kavieng-papua-new-guinea-2026/photos/welcome-ceremony.jpg",
+        "caption": "Traditional village welcome ceremony beneath the shade trees",
+        "date": "Sep 27, 2026"
+      },
+      {
+        "src": "media/international/kavieng-papua-new-guinea-2026/photos/volunteer-build-foundation.jpg",
+        "caption": "Working alongside the community on the building foundation",
+        "date": "Sep 28, 2026"
+      },
+      {
+        "src": "media/international/kavieng-papua-new-guinea-2026/photos/sifting-sand.jpg",
+        "caption": "Sifting coral sand under the palms during the volunteer build",
+        "date": "Sep 29, 2026"
+      },
+      {
+        "src": "media/international/kavieng-papua-new-guinea-2026/photos/jungle-overlook.jpg",
+        "caption": "Lush tropical canopy across New Ireland",
+        "date": "Oct 01, 2026"
+      },
+      {
+        "src": "media/international/kavieng-papua-new-guinea-2026/photos/hammock-dusk.jpg",
+        "caption": "Evening hammock under the thatched porch overlooking the tidal flats",
+        "date": "Oct 03, 2026"
+      },
+      {
+        "src": "media/international/kavieng-papua-new-guinea-2026/photos/coral-shoreline.jpg",
+        "caption": "Low-tide coral reef flats along the New Ireland coast",
+        "date": "Sep 27, 2026"
+      },
+      {
+        "src": "media/international/kavieng-papua-new-guinea-2026/photos/welcome-png.jpg",
+        "caption": "Arriving in Papua New Guinea",
+        "date": "Sep 25, 2026"
       }
     ],
     "movies": [
@@ -46,7 +94,7 @@
         "title": "Kavieng & New Ireland Highlight Reel",
         "type": "template",
         "src": "",
-        "poster": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=80",
+        "poster": "media/international/kavieng-papua-new-guinea-2026/photos/cover.jpg",
         "duration": "2:00",
         "description": "Drop a .mp4 in media/international/kavieng-papua-new-guinea-2026/movies/ or link a YouTube/Vimeo video in data/international.json."
       }
