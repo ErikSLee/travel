@@ -44,6 +44,23 @@ const FALLBACK_SVG =
     </svg>`
   );
 
+const UNVISITED_FALLBACK_SVG =
+  'data:image/svg+xml;charset=UTF-8,' +
+  encodeURIComponent(
+    `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+      <defs>
+        <linearGradient id="gu" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stop-color="#4a1d1a"/>
+          <stop offset="100%" stop-color="#241615"/>
+        </linearGradient>
+      </defs>
+      <rect width="800" height="500" fill="url(#gu)"/>
+      <circle cx="400" cy="220" r="44" fill="none" stroke="#f87171" stroke-opacity="0.55" stroke-width="3" stroke-dasharray="8 6"/>
+      <path d="M385 205 L415 235 M415 205 L385 235" stroke="#f87171" stroke-opacity="0.75" stroke-width="3.5" stroke-linecap="round"/>
+      <text x="400" y="308" fill="#fecaca" fill-opacity="0.92" font-family="sans-serif" font-weight="600" font-size="24" text-anchor="middle">Not Visited Yet</text>
+    </svg>`
+  );
+
 export class TravelMap {
   constructor(elementId, { onOpenDestination, onPickCoordinates }) {
     this.elementId = elementId;
@@ -121,7 +138,7 @@ export class TravelMap {
 
       const marker = L.marker([dest.coordinates.lat, dest.coordinates.lng], {
         icon,
-        title: isUnvisited ? `${dest.name} (Not Yet Visited)` : `${dest.name} (${dest.year})`,
+        title: isUnvisited ? `${dest.name} — Not Visited` : `${dest.name} (${dest.year})`,
         zIndexOffset: isUnvisited ? 0 : 300,
       });
 
@@ -230,25 +247,25 @@ export class TravelMap {
     const isUnvisited = dest.visited === false;
     const badgeText = isUnvisited ? 'Not Visited' : String(dest.year);
     const countsText = isUnvisited
-      ? 'Bucket List Park'
+      ? 'Have not visited yet'
       : `${photoCount} photos · ${movieCount} ${movieCount === 1 ? 'movie' : 'movies'}`;
 
     wrap.innerHTML = `
       ${
         isUnvisited
-          ? ''
+          ? `<div class="popup-unvisited-banner">Not Visited Yet</div>`
           : `<div class="popup-img-wrap">
         <img src="${dest.coverImage || FALLBACK_SVG}" alt="${dest.name}" />
         <span class="popup-year">${badgeText}</span>
       </div>`
       }
       <div class="popup-body">
-        <div class="popup-region">${dest.region}${isUnvisited ? ' · <span style="color:#d6362c">Not Yet Visited</span>' : ''}</div>
+        <div class="popup-region">${dest.region}</div>
         <h3 class="popup-title">${dest.name}</h3>
         <p class="popup-summary">${dest.summary}</p>
         <div class="popup-footer">
-          <span class="popup-counts">${countsText}</span>
-          <button type="button" class="popup-open-btn">${isUnvisited ? 'Details' : 'Explore'} &rarr;</button>
+          <span class="popup-counts ${isUnvisited ? 'is-unvisited-text' : ''}">${countsText}</span>
+          <button type="button" class="popup-open-btn">${isUnvisited ? 'View Park' : 'Explore'} &rarr;</button>
         </div>
       </div>
     `;
@@ -271,4 +288,4 @@ export class TravelMap {
   }
 }
 
-export { FALLBACK_SVG };
+export { FALLBACK_SVG, UNVISITED_FALLBACK_SVG };

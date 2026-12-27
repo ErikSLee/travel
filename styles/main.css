@@ -841,8 +841,67 @@ textarea {
 .scope-wisconsin-parks { background: var(--accent-wi-parks); }
 .scope-unvisited { background: var(--accent-unvisited); }
 
+.dest-card.is-unvisited {
+  border-color: rgba(214, 54, 44, 0.28);
+}
+
 .dest-card.is-unvisited .dest-card-media {
-  background: linear-gradient(135deg, #2b2623 0%, #5a2520 100%);
+  background: linear-gradient(135deg, #4a1d1a 0%, #241615 100%);
+}
+
+.timeline-card.is-unvisited {
+  border-color: rgba(214, 54, 44, 0.28);
+}
+
+.unvisited-status-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.74rem;
+  font-weight: 700;
+  color: #b91c1c;
+  background: rgba(214, 54, 44, 0.1);
+  border: 1px solid rgba(214, 54, 44, 0.25);
+  padding: 0.2rem 0.6rem;
+  border-radius: var(--radius-pill);
+}
+
+.unvisited-status-pill::before {
+  content: '';
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--accent-unvisited);
+}
+
+.popup-unvisited-banner {
+  background: var(--accent-unvisited);
+  color: #ffffff;
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.09em;
+  padding: 0.38rem 0.9rem;
+}
+
+.is-unvisited-text {
+  color: #b91c1c !important;
+  font-weight: 600;
+}
+
+.is-unvisited-heading {
+  color: var(--accent-unvisited) !important;
+  font-size: 1.45rem !important;
+}
+
+.unvisited-notice {
+  background: rgba(214, 54, 44, 0.08);
+  border-left: 4px solid var(--accent-unvisited);
+  color: #7f1d1d;
+  padding: 0.85rem 1rem;
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+  margin-bottom: 1.15rem;
+  font-size: 0.92rem;
 }
 
 .year-badge {

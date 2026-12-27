@@ -1,6 +1,6 @@
 // Destination Detail Modal, Photo Lightbox & Video Theater Player
 
-import { FALLBACK_SVG } from './map.js';
+import { FALLBACK_SVG, UNVISITED_FALLBACK_SVG } from './map.js';
 
 const SCOPE_LABELS = {
   international: 'International',
@@ -121,23 +121,25 @@ export class DetailController {
   open(dest, initialTab = 'experiences') {
     this.currentDest = dest;
 
+    const isUnvisited = dest.visited === false;
+    const fallbackImg = isUnvisited ? UNVISITED_FALLBACK_SVG : FALLBACK_SVG;
+
     // Cover & header
     const coverImg = document.getElementById('detail-cover-img');
-    coverImg.src = dest.coverImage || FALLBACK_SVG;
+    coverImg.src = dest.coverImage || fallbackImg;
     coverImg.alt = dest.name;
     coverImg.onerror = () => {
-      coverImg.src = FALLBACK_SVG;
+      coverImg.src = fallbackImg;
     };
 
-    const isUnvisited = dest.visited === false;
     const scopeBadge = document.getElementById('detail-scope-badge');
     scopeBadge.textContent = isUnvisited
-      ? 'Not Yet Visited'
+      ? 'Not Visited'
       : SCOPE_LABELS[dest.section] || dest.section;
     scopeBadge.className = `scope-badge ${isUnvisited ? 'scope-unvisited' : `scope-${dest.section}`}`;
 
     const yearsText = isUnvisited
-      ? 'Bucket List'
+      ? 'Unvisited'
       : dest.yearsVisited && dest.yearsVisited.length > 1
         ? dest.yearsVisited.join(', ')
         : String(dest.year);
@@ -186,13 +188,20 @@ export class DetailController {
   }
 
   _renderExperiences(dest) {
+    const isUnvisited = dest.visited === false;
     const metaStrip = document.getElementById('detail-meta-strip');
-    const metaItems = [
-      { label: 'When', value: dest.dates || String(dest.year) },
-      { label: 'Duration', value: dest.duration || 'Multi-day trip' },
-      { label: 'Travel Style', value: dest.travelStyle || 'Exploration' },
-    ];
-    if (dest.companions) {
+    const metaItems = isUnvisited
+      ? [
+          { label: 'Status', value: 'Not Visited Yet' },
+          { label: 'State / Territory', value: dest.region },
+          { label: 'Category', value: 'US National Park' },
+        ]
+      : [
+          { label: 'When', value: dest.dates || String(dest.year) },
+          { label: 'Duration', value: dest.duration || 'Multi-day trip' },
+          { label: 'Travel Style', value: dest.travelStyle || 'Exploration' },
+        ];
+    if (!isUnvisited && dest.companions) {
       metaItems.push({ label: 'With', value: dest.companions });
     }
 
@@ -201,14 +210,17 @@ export class DetailController {
         (m) => `
       <div class="meta-item">
         <span class="meta-item-label">${m.label}</span>
-        <span class="meta-item-value">${m.value}</span>
+        <span class="meta-item-value ${isUnvisited && m.label === 'Status' ? 'is-unvisited-text' : ''}">${m.value}</span>
       </div>`
       )
       .join('');
 
     const storyEl = document.getElementById('detail-story');
     const paragraphs = Array.isArray(dest.story) ? dest.story : [dest.story || dest.summary];
-    storyEl.innerHTML = paragraphs.map((p) => `<p>${p}</p>`).join('');
+    const noticeHtml = isUnvisited
+      ? `<div class="unvisited-notice"><strong>Not Visited Yet:</strong> I have not visited ${dest.name} yet. It is marked in red on the National Parks map.</div>`
+      : '';
+    storyEl.innerHTML = noticeHtml + paragraphs.map((p) => `<p>${p}</p>`).join('');
 
     const highlightsEl = document.getElementById('detail-highlights');
     const highlights = dest.highlights || [];

@@ -1,6 +1,6 @@
 // Main Application Controller for Erik's Travel Atlas
 
-import { TravelMap, FALLBACK_SVG } from './map.js';
+import { TravelMap, FALLBACK_SVG, UNVISITED_FALLBACK_SVG } from './map.js';
 import { DetailController } from './detail.js';
 import { TripBuilder } from './tripBuilder.js';
 
@@ -30,7 +30,7 @@ const SECTION_META = {
     eyebrow: 'US National Parks',
     title: "America's National Parks",
     description:
-      'Tracking every US National Park explored over the years — alpine glaciers, red-rock canyons, badlands, wetlands, and scenic valleys.',
+      'Tracking all 63 US National Parks — gold markers show parks visited over the years, and red markers indicate parks not yet visited.',
     regionLabel: 'States',
   },
   wisconsin: {
@@ -281,12 +281,13 @@ function createDestinationCard(dest) {
   const photoCount = dest.photos?.length || 0;
   const movieCount = dest.movies?.length || 0;
   const scopeClass = isUnvisited ? 'scope-unvisited' : `scope-${dest.section}`;
-  const scopeText = isUnvisited ? 'Not Yet Visited' : SCOPE_LABELS[dest.section];
-  const yearText = isUnvisited ? 'Bucket List' : dest.year;
+  const scopeText = isUnvisited ? 'Not Visited' : SCOPE_LABELS[dest.section];
+  const yearText = isUnvisited ? 'Unvisited' : dest.year;
+  const fallbackImg = isUnvisited ? UNVISITED_FALLBACK_SVG : FALLBACK_SVG;
 
   card.innerHTML = `
     <div class="dest-card-media">
-      <img src="${dest.coverImage || FALLBACK_SVG}" alt="${dest.name}" loading="lazy" />
+      <img src="${dest.coverImage || fallbackImg}" alt="${dest.name}" loading="lazy" />
       <div class="dest-card-badges">
         <span class="scope-badge ${scopeClass}">${scopeText}</span>
         <span class="year-badge">${yearText}</span>
@@ -297,7 +298,10 @@ function createDestinationCard(dest) {
       <h3 class="dest-card-title">${dest.name}</h3>
       <p class="dest-card-summary">${dest.summary}</p>
       <div class="dest-card-footer">
-        <div class="media-pills">
+        ${
+          isUnvisited
+            ? `<span class="unvisited-status-pill">Not Visited Yet</span>`
+            : `<div class="media-pills">
           <span class="media-pill" title="Photos">
             <svg viewBox="0 0 20 20" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8">
               <rect x="2.5" y="4" width="15" height="12" rx="2" />
@@ -313,15 +317,16 @@ function createDestinationCard(dest) {
             </svg>
             ${movieCount}
           </span>
-        </div>
-        <span class="card-cta">Explore &rarr;</span>
+        </div>`
+        }
+        <span class="card-cta">${isUnvisited ? 'View Park' : 'Explore'} &rarr;</span>
       </div>
     </div>
   `;
 
   const img = card.querySelector('img');
   img.addEventListener('error', () => {
-    img.src = FALLBACK_SVG;
+    img.src = fallbackImg;
   });
 
   card.addEventListener('mouseenter', () => mapController.highlightMarker(dest.id, true));
@@ -366,49 +371,59 @@ function renderDestinations(filtered) {
   Array.from(grouped.entries())
     .sort((a, b) => b[0] - a[0])
     .forEach(([yearKey, items]) => {
-      const yearLabel = yearKey === 0 ? 'Bucket List' : String(yearKey);
+      const isUnvisitedGroup = yearKey === 0;
+      const yearLabel = isUnvisitedGroup ? 'Not Visited' : String(yearKey);
+      const countLabel = isUnvisitedGroup
+        ? `${items.length} unvisited`
+        : `${items.length} ${items.length === 1 ? 'trip' : 'trips'}`;
       const group = document.createElement('div');
       group.className = 'timeline-year-group';
       group.innerHTML = `
         <div class="timeline-year-marker">
-          <span class="timeline-year-num">${yearLabel}</span>
-          <span class="timeline-year-count">${items.length} ${items.length === 1 ? 'trip' : 'trips'}</span>
+          <span class="timeline-year-num ${isUnvisitedGroup ? 'is-unvisited-heading' : ''}">${yearLabel}</span>
+          <span class="timeline-year-count">${countLabel}</span>
         </div>
         <div class="timeline-items"></div>
       `;
 
       const listEl = group.querySelector('.timeline-items');
       items.forEach((dest) => {
+        const isUnvisited = dest.visited === false;
+        const fallbackImg = isUnvisited ? UNVISITED_FALLBACK_SVG : FALLBACK_SVG;
         const card = document.createElement('article');
-        card.className = 'timeline-card';
+        card.className = `timeline-card ${isUnvisited ? 'is-unvisited' : ''}`;
         const photoCount = dest.photos?.length || 0;
         const movieCount = dest.movies?.length || 0;
         card.innerHTML = `
           <div class="timeline-card-media">
-            <img src="${dest.coverImage || FALLBACK_SVG}" alt="${dest.name}" loading="lazy" />
+            <img src="${dest.coverImage || fallbackImg}" alt="${dest.name}" loading="lazy" />
           </div>
           <div class="timeline-card-body">
             <div>
               <div class="timeline-card-top">
-                <span class="scope-badge scope-${dest.section}">${SCOPE_LABELS[dest.section]}</span>
-                <span class="timeline-dates">${dest.dates || dest.year}</span>
+                <span class="scope-badge ${isUnvisited ? 'scope-unvisited' : `scope-${dest.section}`}">${isUnvisited ? 'Not Visited' : SCOPE_LABELS[dest.section]}</span>
+                <span class="timeline-dates">${isUnvisited ? 'Not visited yet' : dest.dates || dest.year}</span>
               </div>
               <h3 class="dest-card-title">${dest.name}</h3>
               <div class="dest-card-region">${dest.region}</div>
               <p class="dest-card-summary">${dest.summary}</p>
             </div>
             <div class="dest-card-footer">
-              <div class="media-pills">
+              ${
+                isUnvisited
+                  ? `<span class="unvisited-status-pill">Not Visited Yet</span>`
+                  : `<div class="media-pills">
                 <span class="media-pill">${photoCount} photos</span>
                 <span class="media-pill">${movieCount} ${movieCount === 1 ? 'movie' : 'movies'}</span>
-              </div>
-              <span class="card-cta">Open Story &rarr;</span>
+              </div>`
+              }
+              <span class="card-cta">${isUnvisited ? 'View Park' : 'Open Story'} &rarr;</span>
             </div>
           </div>
         `;
         const img = card.querySelector('img');
         img.addEventListener('error', () => {
-          img.src = FALLBACK_SVG;
+          img.src = fallbackImg;
         });
         card.addEventListener('mouseenter', () => mapController.highlightMarker(dest.id, true));
         card.addEventListener('mouseleave', () => mapController.highlightMarker(dest.id, false));
