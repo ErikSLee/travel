@@ -1303,30 +1303,43 @@
     "name": "Great Smoky Mountains National Park",
     "region": "Tennessee / North Carolina",
     "year": null,
-    "visited": false,
-    "dates": "Not yet visited",
-    "duration": "Bucket List",
-    "travelStyle": "Future Adventure",
+    "visited": true,
+    "dates": "Visited",
+    "duration": "Park visit",
+    "travelStyle": "Appalachian Ridges & Forests",
     "coordinates": {
       "lat": 35.6118,
       "lng": -83.4895
     },
     "coverImage": "https://www.nps.gov/common/uploads/banner_image/akr/homepage/747B3819-F172-2AEA-B362B1FC038D2106.jpg",
-    "summary": "Mist-shrouded Appalachian ridges, wildflowers, waterfalls, and historic Cades Cove.",
+    "summary": "Mist-shrouded ancient Appalachian ridges, biodiverse old-growth forests, historic cabins, and scenic mountain overlooks along the North Carolina\u2013Tennessee border.",
     "story": [
-      "Mist-shrouded Appalachian ridges, wildflowers, waterfalls, and historic Cades Cove.",
-      "On the US National Parks bucket list \u2014 flip visited to true in data/national-parks.json once you visit!"
+      "Visited Great Smoky Mountains National Park straddling North Carolina and Tennessee \u2014 taking in the blue-hazed Appalachian ridgelines, lush forest trails, and sweeping mountain overlooks."
     ],
     "highlights": [
-      "Located in Tennessee / North Carolina",
-      "Part of the 63 US National Parks checklist"
+      "Mist-shrouded Blue Ridge and Appalachian mountain overlooks",
+      "Biodiverse hardwood forests, waterfalls, and historic pioneer cabins"
     ],
-    "favoriteSpots": [],
+    "favoriteSpots": [
+      {
+        "name": "Newfound Gap & Smoky Mountain Overlooks",
+        "type": "Overlook",
+        "note": "Panoramic views across the layered blue ridges."
+      }
+    ],
     "tags": [
       "National Park",
-      "Bucket List"
+      "Mountains",
+      "Forest",
+      "Nature"
     ],
-    "photos": [],
+    "photos": [
+      {
+        "src": "https://www.nps.gov/common/uploads/banner_image/akr/homepage/747B3819-F172-2AEA-B362B1FC038D2106.jpg",
+        "caption": "Great Smoky Mountains National Park \u2014 official park photo (replace with your personal photos anytime)",
+        "date": "Visited"
+      }
+    ],
     "movies": [],
     "officialUrl": "https://www.nps.gov/grsm/index.htm"
   },
