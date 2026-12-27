@@ -8,10 +8,18 @@ function slugify(str) {
     .replace(/^-+|-+$/g, '');
 }
 
+function isAdminMode() {
+  const host = window.location.hostname;
+  if (host === 'localhost' || host === '127.0.0.1') return true;
+  const params = new URLSearchParams(window.location.search);
+  return params.get('admin') === '1';
+}
+
 export class TripBuilder {
   constructor({ onRequestMapPick, onCancelMapPick }) {
     this.onRequestMapPick = onRequestMapPick;
     this.onCancelMapPick = onCancelMapPick;
+    this.isAdmin = isAdminMode();
 
     this.modal = document.getElementById('builder-modal');
     this.openBtn = document.getElementById('open-builder-btn');
@@ -21,6 +29,10 @@ export class TripBuilder {
     this.copyBtn = document.getElementById('copy-json-btn');
     this.outputEl = document.getElementById('builder-json-output');
     this.targetFileEl = document.getElementById('builder-target-file');
+
+    if (this.openBtn) {
+      this.openBtn.classList.toggle('hidden', !this.isAdmin);
+    }
 
     this.fields = {
       section: document.getElementById('b-section'),
@@ -77,6 +89,7 @@ export class TripBuilder {
   }
 
   open(defaultSection) {
+    if (!this.isAdmin) return;
     if (defaultSection && ['international', 'us', 'national-parks', 'wisconsin', 'wisconsin-parks'].includes(defaultSection)) {
       this.fields.section.value = defaultSection;
     }
