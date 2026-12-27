@@ -410,7 +410,7 @@
       "lat": 0.0778,
       "lng": 32.4979
     },
-    "coverImage": "https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&w=1200&q=80",
+    "coverImage": "media/international/entebbe-jinja-uganda-2025/photos/cover.jpg",
     "summary": "Two weeks across Uganda \u2014 from Lake Victoria shores in Entebbe to Jinja and eastern Uganda.",
     "story": [
       "Two unforgettable weeks in Uganda in late May and early June 2025, spanning Entebbe on Lake Victoria, Jinja near the source of the Nile, and extended time in eastern Uganda."
@@ -434,9 +434,9 @@
     ],
     "photos": [
       {
-        "src": "https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&w=1200&q=80",
-        "caption": "Entebbe, Kampala & Jinja \u2014 replace with your personal photos in media/international/entebbe-jinja-uganda-2025/photos/",
-        "date": "May 25 \u2013 Jun 7, 2025"
+        "src": "media/international/entebbe-jinja-uganda-2025/photos/cover.jpg",
+        "caption": "Golden morning light over the hills and streets of Uganda",
+        "date": "May 25, 2025"
       }
     ],
     "movies": [
@@ -444,7 +444,7 @@
         "title": "Entebbe, Kampala & Jinja Highlight Reel",
         "type": "template",
         "src": "",
-        "poster": "https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&w=1200&q=80",
+        "poster": "media/international/entebbe-jinja-uganda-2025/photos/cover.jpg",
         "duration": "2:00",
         "description": "Drop a .mp4 in media/international/entebbe-jinja-uganda-2025/movies/ or link a YouTube/Vimeo video in data/international.json."
       }
@@ -457,20 +457,22 @@
     "year": 2025,
     "dates": "May 26 \u2013 29, 2025",
     "duration": "4 days",
-    "travelStyle": "Wildlife & Highlands",
+    "travelStyle": "Safari & Gorilla Trekking",
     "coordinates": {
       "lat": -0.1889,
       "lng": 29.9
     },
-    "coverImage": "https://images.unsplash.com/photo-1547471080-7cc2caa01a7e?auto=format&fit=crop&w=1200&q=80",
-    "summary": "Journeying into southwestern Uganda's rift valley parks and misty mountain rainforests.",
+    "coverImage": "media/international/western-uganda-2025/photos/cover.jpg",
+    "summary": "Trekking face-to-face with a wild silverback mountain gorilla in Bwindi, tree-climbing lions in Ishasha, and boat safaris along the Kazinga Channel.",
     "story": [
-      "Four days traveling through western Uganda across the Equator toward Queen Elizabeth National Park and the Bwindi highlands."
+      "Hopping aboard a small bush plane with our crew kicked off four unforgettable days across southwestern Uganda \u2014 from Queen Elizabeth National Park's open savannas to the misty ridges of Bwindi Impenetrable Forest.",
+      "We watched a mother elephant guide her tiny calf across the dirt track, spotted Ishasha's famous tree-climbing lions overhead, cruised past hippos, elephants, and Cape buffalo on the Kazinga Channel, and trekked into Bwindi to stand feet away from a wild silverback mountain gorilla."
     ],
     "highlights": [
-      "Crossing the Equator into western Uganda",
-      "Savanna and highland rainforest landscapes",
-      "Wildlife and scenic overland travel"
+      "Coming face-to-face with a wild silverback mountain gorilla in Bwindi Impenetrable Forest",
+      "Spotting Ishasha's famous tree-climbing lions in Queen Elizabeth National Park",
+      "Kazinga Channel boat safari alongside hippos, elephants, Cape buffalo, and waterbirds",
+      "Bush plane flight across Uganda with the whole crew"
     ],
     "favoriteSpots": [
       {
@@ -487,9 +489,44 @@
     ],
     "photos": [
       {
-        "src": "https://images.unsplash.com/photo-1547471080-7cc2caa01a7e?auto=format&fit=crop&w=1200&q=80",
-        "caption": "Queen Elizabeth & Bwindi \u2014 replace with your personal photos in media/international/western-uganda-2025/photos/",
-        "date": "May 26 \u2013 29, 2025"
+        "src": "media/international/western-uganda-2025/photos/cover.jpg",
+        "caption": "Wild silverback mountain gorilla in Bwindi Impenetrable National Park",
+        "date": "May 29, 2025"
+      },
+      {
+        "src": "media/international/western-uganda-2025/photos/elephant-calf.jpg",
+        "caption": "Mother elephant and baby calf crossing the safari road in Queen Elizabeth National Park",
+        "date": "May 26, 2025"
+      },
+      {
+        "src": "media/international/western-uganda-2025/photos/tree-climbing-lions.jpg",
+        "caption": "Famous Ishasha tree-climbing lions lounging in the branches above the savanna",
+        "date": "May 26, 2025"
+      },
+      {
+        "src": "media/international/western-uganda-2025/photos/kazinga-hippos.jpg",
+        "caption": "Pod of hippos surfacing in the Kazinga Channel with Cape buffalo along the bank",
+        "date": "May 27, 2025"
+      },
+      {
+        "src": "media/international/western-uganda-2025/photos/kazinga-wildlife.jpg",
+        "caption": "Yellow-billed stork, Egyptian geese, and Cape buffalo along the Kazinga Channel",
+        "date": "May 27, 2025"
+      },
+      {
+        "src": "media/international/western-uganda-2025/photos/boat-safari-elephant.jpg",
+        "caption": "Boat safari along the Kazinga Channel with a wild elephant on the shoreline",
+        "date": "May 27, 2025"
+      },
+      {
+        "src": "media/international/western-uganda-2025/photos/baboon-family.jpg",
+        "caption": "Olive baboon and young perched in the green savanna grass",
+        "date": "May 28, 2025"
+      },
+      {
+        "src": "media/international/western-uganda-2025/photos/bush-plane-crew.jpg",
+        "caption": "Flying by bush plane with our crew into western Uganda",
+        "date": "May 26, 2025"
       }
     ],
     "movies": [
@@ -497,7 +534,7 @@
         "title": "Queen Elizabeth & Bwindi Highlight Reel",
         "type": "template",
         "src": "",
-        "poster": "https://images.unsplash.com/photo-1547471080-7cc2caa01a7e?auto=format&fit=crop&w=1200&q=80",
+        "poster": "media/international/western-uganda-2025/photos/cover.jpg",
         "duration": "2:00",
         "description": "Drop a .mp4 in media/international/western-uganda-2025/movies/ or link a YouTube/Vimeo video in data/international.json."
       }
