@@ -68,11 +68,13 @@
     .dot-lakeside { background: #0d7c8a; }
     .dot-restaurant { background: #2d6a4f; }
     .dot-coffee { background: #7b4b94; }
+    .dot-unknown { background: #64748b; }
 
     .pin-bar { background: #c25934; }
     .pin-lakeside { background: #0d7c8a; }
     .pin-restaurant { background: #2d6a4f; }
     .pin-coffee { background: #7b4b94; }
+    .pin-unknown { background: #64748b; opacity: 0.85; }
 
     .spot-grid {
       display: grid;
@@ -194,6 +196,7 @@
           <span class="legend-item"><span class="legend-dot dot-lakeside"></span>Lakeside Resorts &amp; Bars</span>
           <span class="legend-item"><span class="legend-dot dot-restaurant"></span>Restaurants &amp; Supper Clubs</span>
           <span class="legend-item"><span class="legend-dot dot-coffee"></span>Coffee &amp; Treats</span>
+          <span class="legend-item"><span class="legend-dot dot-unknown"></span>Unidentified Visits</span>
           <span class="legend-divider"></span>
           <span class="legend-count" id="pin-count">18 pins</span>
         </div>
@@ -232,14 +235,49 @@
       { name: "Backroads Coffee", category: "coffee", area: "Downtown Hayward", lat: 46.01352, lng: -91.48499, days: 4, dates: "Aug 2014 – Sep 2026" },
       { name: "West's Hayward Dairy", category: "coffee", area: "Downtown Hayward", lat: 46.01402, lng: -91.48555, days: 2, dates: "Aug 2024, Jul 2025" },
       { name: "Tremblay's Homemade Fudge", category: "coffee", area: "Downtown Hayward", lat: 46.01463, lng: -91.48526, days: 1, dates: "Aug 2025" },
+
+      // Unidentified Timeline Visits (click Google Maps link to see exact business name)
+      { name: "Unidentified — Downtown Hayward (Hwy 27)", category: "unknown", area: "Downtown Hayward", lat: 46.01256, lng: -91.48466, days: 7, dates: "Jul 2017 – May 2021", placeId: "ChIJ4WB0BegQrFIR5atDulGJ9Qw" },
+      { name: "Unidentified — NE Nelson Lake", category: "unknown", area: "Nelson Lake (Town of Lenroot)", lat: 46.10192, lng: -91.45787, days: 7, dates: "Nov 2020 – Jul 2026", placeId: "ChIJFQlP6bYbrFIRA7MQcj_DGUo" },
+      { name: "Unidentified — Hwy 27 North", category: "unknown", area: "North Hayward (Hwy 27)", lat: 46.03551, lng: -91.48841, days: 4, dates: "Jul 2020 – Jul 2026", placeId: "ChIJN0hELAMarFIR0fzmGPhQKyg" },
+      { name: "Unidentified — NW Nelson Lake / Cty T", category: "unknown", area: "Nelson Lake Dam / Cty Rd T", lat: 46.09910, lng: -91.51457, days: 4, dates: "May 2023 – Jul 2026", placeId: "ChIJf9Gsy-jvq1IRJa9uuDhkkT0" },
+      { name: "Unidentified — North Hayward (Edge Trail)", category: "unknown", area: "North Hayward", lat: 46.03308, lng: -91.47880, days: 3, dates: "Aug 2018 – Jul 2022", placeId: "ChIJ5f4fzb0QrFIRpNfB98razXI" },
+      { name: "Unidentified — East Nelson Lake", category: "unknown", area: "Nelson Lake", lat: 46.08211, lng: -91.46778, days: 3, dates: "Jul 2020 – Sep 2023", placeId: "ChIJpb5MW1IarFIRhnsQNMvVyQI" },
+      { name: "Unidentified — Downtown Hayward (South)", category: "unknown", area: "Downtown Hayward", lat: 46.01157, lng: -91.48436, days: 2, dates: "Jul 2014 – Nov 2020", placeId: "ChIJiUahodkQrFIRKeIDPfVZKu4" },
+      { name: "Unidentified — Downtown Hayward (SW)", category: "unknown", area: "Downtown Hayward", lat: 46.01111, lng: -91.48664, days: 2, dates: "Jul 2024 – May 2026", placeId: "ChIJ3810qsIQrFIRlmbHekaP6ro" },
+      { name: "Unidentified — East Hayward (near Riverstreet)", category: "unknown", area: "Hayward", lat: 46.01524, lng: -91.47684, days: 2, dates: "Jul 2026 – Sep 2026", placeId: "ChIJRbzLOJkRrFIROIrvjadm_ss" },
+      { name: "Unidentified — West Hayward (2014)", category: "unknown", area: "West Hayward", lat: 46.01128, lng: -91.49950, days: 2, dates: "Jul 1 – 2, 2014", placeId: "ChIJb8cPtysXrFIRQeg7nKZMplo" },
+      { name: "Unidentified — North Hayward (2014)", category: "unknown", area: "North Hayward", lat: 46.02480, lng: -91.48378, days: 2, dates: "Jun – Aug 2014", placeId: "ChIJN_sV9sYQrFIRz2I_Zy6Kcqw" },
+      { name: "Unidentified — Old 24 / SW Hayward", category: "unknown", area: "SW Hayward", lat: 45.99156, lng: -91.51622, days: 2, dates: "Sep 2020 – Sep 2023", placeId: "ChIJ-29gWOsWrFIRmkLLga9dbgM" },
+      { name: "Unidentified — Downtown Hayward (Main St)", category: "unknown", area: "Downtown Hayward", lat: 46.01405, lng: -91.48256, days: 1, dates: "Nov 3, 2020", placeId: "ChIJ3810qsIQrFIRJj6UgqERiD0" },
+      { name: "Unidentified — Downtown Hayward (West)", category: "unknown", area: "Downtown Hayward", lat: 46.01554, lng: -91.48839, days: 1, dates: "Sep 6, 2020", placeId: "ChIJG1Sq_9AQrFIR4JUMzaNJC18" },
+      { name: "Unidentified — Hayward (Hwy 63)", category: "unknown", area: "Hayward", lat: 46.01715, lng: -91.47959, days: 1, dates: "Sep 4, 2021", placeId: "ChIJHTEJGcMQrFIR4JVT-USyoc8" },
+      { name: "Unidentified — South Hayward", category: "unknown", area: "South Hayward", lat: 46.00083, lng: -91.49068, days: 1, dates: "May 23, 2023", placeId: "ChIJnXB7NTMRrFIRO1nv-3gEiUI" },
+      { name: "Unidentified — West Hayward #1", category: "unknown", area: "West Hayward", lat: 46.00899, lng: -91.50221, days: 1, dates: "Jul 9, 2025", placeId: "ChIJFZu7xSkXrFIR2ixjIcn8jys" },
+      { name: "Unidentified — West Hayward #2", category: "unknown", area: "West Hayward", lat: 46.00896, lng: -91.50330, days: 1, dates: "Jul 9, 2025", placeId: "ChIJaWKiMigXrFIRrg8tu7WSsPM" },
+      { name: "Unidentified — Nelson Lake (W Norway Pt)", category: "unknown", area: "Nelson Lake", lat: 46.08141, lng: -91.48148, days: 1, dates: "Nov 26, 2020", placeId: "ChIJLR9ItjUarFIRZKAiRlfBJ5w" },
+      { name: "Unidentified — Nelson Lake (Lodge Rd)", category: "unknown", area: "Nelson Lake", lat: 46.10220, lng: -91.51030, days: 1, dates: "May 22, 2023", placeId: "ChIJ1yzg2GcZrFIRUqXS1-x7suA" },
+      { name: "Unidentified — Nelson Lake (Dam Rd)", category: "unknown", area: "Nelson Lake", lat: 46.10427, lng: -91.51002, days: 1, dates: "May 25, 2023", placeId: "ChIJdRRiEmgZrFIRZHIdLdy_Ht0" },
+      { name: "Unidentified — Lac Courte Oreilles (North)", category: "unknown", area: "Lac Courte Oreilles", lat: 45.91346, lng: -91.41519, days: 1, dates: "Sep 5, 2026", placeId: "ChIJRzsF8bkPrFIRilVlqr-0WQU" },
+      { name: "Unidentified — Round Lake", category: "unknown", area: "Round Lake", lat: 46.04159, lng: -91.32644, days: 1, dates: "May 24, 2023", placeId: "ChIJjQPmJpcJrFIRx7VEhK-jVb4" },
+      { name: "Unidentified — Lac Courte Oreilles / Grindstone", category: "unknown", area: "Lac Courte Oreilles", lat: 45.92712, lng: -91.37886, days: 1, dates: "Sep 3, 2026", placeId: "ChIJyWApMyrwq1IRQgDfz6HHC2M" },
+      { name: "Unidentified — Seeley / Cable", category: "unknown", area: "Seeley / Cable", lat: 46.14729, lng: -91.33177, days: 1, dates: "Apr 12, 2021", placeId: "ChIJW7Lxm2gBrFIRRQhRx47u220" },
+      { name: "Unidentified — Minong / Hwy 53 #1", category: "unknown", area: "Minong / West", lat: 46.09579, lng: -91.82597, days: 1, dates: "Apr 13, 2021", placeId: "ChIJZ6vx2CAsrFIR7qQF8hQExh0" },
+      { name: "Unidentified — Minong / Hwy 53 #2", category: "unknown", area: "Minong / West", lat: 46.09123, lng: -91.82897, days: 1, dates: "Apr 13, 2021", placeId: "ChIJk6HlySUsrFIRmjpybQQhoKU" },
+      { name: "Unidentified — Spooner / Trego Area", category: "unknown", area: "Spooner / Trego", lat: 45.77959, lng: -91.82914, days: 1, dates: "Jul 13, 2022", placeId: "ChIJqYuluWJNrFIRzvW2PWi1F2U" },
+      { name: "Unidentified — Spooner #1", category: "unknown", area: "Spooner", lat: 45.82849, lng: -91.88727, days: 1, dates: "Sep 1, 2025", placeId: "ChIJA91-0LS0rVIR5TzTllc6A6I" },
+      { name: "Unidentified — Spooner #2", category: "unknown", area: "Spooner", lat: 45.82840, lng: -91.88756, days: 1, dates: "Sep 1, 2025", placeId: "ChIJAzaV0bS0rVIRnC5DepLNa84" },
+      { name: "Unidentified — Spooner #3", category: "unknown", area: "Spooner", lat: 45.82733, lng: -91.88803, days: 1, dates: "May 26, 2026", placeId: "ChIJxxFXxrS0rVIRWMGSoJ4DT1k" },
     ];
 
     const CAT_META = {
-      all: { label: "All Places", color: "#1c242b" },
+      all: { label: "Identified Food & Drink", color: "#1c242b" },
       bar: { label: "Bars & Breweries", color: "#c25934" },
       lakeside: { label: "Lakeside Resorts & Bars", color: "#0d7c8a" },
       restaurant: { label: "Restaurants & Supper Clubs", color: "#2d6a4f" },
       coffee: { label: "Coffee & Treats", color: "#7b4b94" },
+      unknown: { label: "Unidentified Visits", color: "#64748b" },
+      everything: { label: "Show All Pins", color: "#334155" },
     };
 
     const BASEMAPS = {
@@ -263,15 +301,26 @@
       });
     });
 
+    function getFiltered() {
+      if (currentCat === "everything") return SPOTS;
+      if (currentCat === "all") return SPOTS.filter((s) => s.category !== "unknown");
+      return SPOTS.filter((s) => s.category === currentCat);
+    }
+
     function renderPills() {
       const wrap = document.getElementById("cat-pills");
       wrap.innerHTML = "";
       Object.entries(CAT_META).forEach(([key, meta]) => {
-        const cnt = key === "all" ? SPOTS.length : SPOTS.filter((s) => s.category === key).length;
+        const cnt =
+          key === "everything"
+            ? SPOTS.length
+            : key === "all"
+              ? SPOTS.filter((s) => s.category !== "unknown").length
+              : SPOTS.filter((s) => s.category === key).length;
         const btn = document.createElement("button");
         btn.type = "button";
         btn.className = `cat-pill ${currentCat === key ? "active" : ""}`;
-        btn.innerHTML = `${key !== "all" ? `<span class="cat-dot dot-${key}"></span>` : ""}${meta.label} (${cnt})`;
+        btn.innerHTML = `${key !== "all" && key !== "everything" ? `<span class="cat-dot dot-${key}"></span>` : ""}${meta.label} (${cnt})`;
         btn.addEventListener("click", () => {
           currentCat = key;
           render();
@@ -288,7 +337,7 @@
 
     function render() {
       renderPills();
-      const filtered = currentCat === "all" ? SPOTS : SPOTS.filter((s) => s.category === currentCat);
+      const filtered = getFiltered();
       markersLayer.clearLayers();
       markersByName.clear();
 
@@ -296,7 +345,9 @@
       grid.innerHTML = "";
 
       filtered.forEach((s) => {
-        const gmapsUrl = `https://www.google.com/maps/search/?api=1&query=${s.lat},${s.lng}`;
+        const gmapsUrl = s.placeId
+          ? `https://www.google.com/maps/place/?q=place_id:${s.placeId}`
+          : `https://www.google.com/maps/search/?api=1&query=${s.lat},${s.lng}`;
         const icon = L.divIcon({
           className: "atlas-pin-wrapper",
           html: `<div class="atlas-pin pin-${s.category}"><span class="atlas-pin-inner"></span></div>`,
@@ -348,8 +399,7 @@
     }
 
     document.getElementById("fit-btn").addEventListener("click", () => {
-      const filtered = currentCat === "all" ? SPOTS : SPOTS.filter((s) => s.category === currentCat);
-      fitVisible(filtered);
+      fitVisible(getFiltered());
     });
 
     render();
