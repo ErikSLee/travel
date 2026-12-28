@@ -68,13 +68,34 @@
     .dot-lakeside { background: #0d7c8a; }
     .dot-restaurant { background: #2d6a4f; }
     .dot-coffee { background: #7b4b94; }
-    .dot-unknown { background: #64748b; }
+    .dot-unvisited { background: #d6362c; }
 
     .pin-bar { background: #c25934; }
     .pin-lakeside { background: #0d7c8a; }
     .pin-restaurant { background: #2d6a4f; }
     .pin-coffee { background: #7b4b94; }
-    .pin-unknown { background: #64748b; opacity: 0.85; }
+    .pin-unvisited { background: #d6362c; }
+
+    .spot-card.is-unvisited {
+      border-color: rgba(214, 54, 44, 0.32);
+      background: linear-gradient(180deg, rgba(214, 54, 44, 0.03) 0%, var(--bg-surface) 100%);
+    }
+    .filter-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      margin: 1.2rem 0 1.4rem;
+    }
+    .filter-row .cat-pills {
+      margin: 0;
+    }
+    .status-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+    }
 
     .spot-grid {
       display: grid;
@@ -171,12 +192,12 @@
     <div class="container">
       <div class="hayward-top-row">
         <a href="index.html#wisconsin" class="back-link">&larr; Back to Travel Atlas</a>
-        <span class="spot-days" id="total-count">26 places · 2014–2026</span>
+        <span class="spot-days" id="total-count">26 / 50 visited · 2014–2026</span>
       </div>
       <div class="hero-eyebrow">Hayward, WI &amp; Surrounding Lakes</div>
       <h1 class="hero-title" style="margin-bottom:0.4rem">Bars, Restaurants &amp; Lakeside Stops</h1>
-      <p class="hero-description" style="margin:0;max-width:72ch">
-        Every bar, brewery, lakeside resort tavern, restaurant, supper club, and coffee/treat stop visited around Hayward, Nelson Lake, Lost Land Lake, Seeley, Bass Lake, and Stone Lake (from Google Timeline, 2014–2026).
+      <p class="hero-description" style="margin:0;max-width:74ch">
+        Tracking bars, breweries, lakeside resort taverns, restaurants, supper clubs, and coffee/treat stops around Hayward and surrounding lakes — colored pins show places visited (2014–2026), and red pins indicate places not yet visited.
       </p>
     </div>
   </header>
@@ -202,12 +223,16 @@
           <span class="legend-item"><span class="legend-dot dot-lakeside"></span>Lakeside Resorts &amp; Bars</span>
           <span class="legend-item"><span class="legend-dot dot-restaurant"></span>Restaurants &amp; Supper Clubs</span>
           <span class="legend-item"><span class="legend-dot dot-coffee"></span>Coffee &amp; Treats</span>
+          <span class="legend-item"><span class="legend-dot dot-unvisited"></span>Not Yet Visited</span>
           <span class="legend-divider"></span>
-          <span class="legend-count" id="pin-count">26 pins</span>
+          <span class="legend-count" id="pin-count">50 pins</span>
         </div>
       </div>
 
-      <div class="cat-pills" id="cat-pills"></div>
+      <div class="filter-row">
+        <div class="status-pills" id="status-pills"></div>
+        <div class="cat-pills" id="cat-pills"></div>
+      </div>
       <div class="spot-grid" id="spot-grid"></div>
     </div>
   </main>
@@ -248,6 +273,32 @@
       { name: "Backroads Coffee", category: "coffee", area: "Downtown Hayward", lat: 46.01352, lng: -91.48499, days: 4, dates: "Aug 2014 – Sep 2026", description: "Hayward's beloved local roastery and coffeehouse on Main Street — fresh-roasted beans, espresso drinks, and bakery treats." },
       { name: "West's Hayward Dairy", category: "coffee", area: "Downtown Hayward", lat: 46.01402, lng: -91.48555, days: 2, dates: "Aug 2024, Jul 2025", description: "Classic 1930s Wisconsin ice cream parlor scooping rich homemade ice cream cones and malts in downtown Hayward." },
       { name: "Tremblay's Homemade Fudge", category: "coffee", area: "Downtown Hayward", lat: 46.01463, lng: -91.48526, days: 1, dates: "Aug 2025", description: "Longstanding Main Street sweet shop hand-paddling fresh fudge, caramel apples, and handmade chocolates." },
+
+      // Not Yet Visited — Hayward & Surrounding Lakes
+      { name: "The Steakhouse & Lodge", category: "restaurant", visited: false, area: "South Hayward", lat: 46.00253, lng: -91.48620, description: "Classic Northwoods steakhouse and lounge on T-Bone Lane known for char-broiled steaks, prime rib, and Old Fashioneds." },
+      { name: "Tally Ho Supper Club", category: "restaurant", visited: false, area: "Spider Lake / Hwy 77", lat: 46.06389, lng: -91.20905, description: "Beloved Northwoods supper club east of Hayward along Highway 77 serving prime rib, walleye, and classic cocktails." },
+      { name: "Blackiron Bar and Grill", category: "bar", visited: false, area: "Round Lake / Hwy 77", lat: 46.07293, lng: -91.29674, description: "Modern Northwoods bar and grill on Highway 77 near Round Lake with burgers, smoked meats, and craft beer." },
+      { name: "Tamarack Farms", category: "restaurant", visited: false, area: "County Rd B (East of Hayward)", lat: 45.98821, lng: -91.32662, description: "Popular outdoor/indoor spot on County Road B known for wood-fired pizzas, smoked barbecue, and Wisconsin craft brews." },
+      { name: "Main Street Taco", category: "restaurant", visited: false, area: "Downtown Hayward", lat: 46.01464, lng: -91.48448, description: "Fresh, lively Main Street taco shop and margarita bar right in the heart of downtown Hayward." },
+      { name: "The Boulevard Restaurant & Bar", category: "bar", visited: false, area: "South Hayward / Hwy 27", lat: 45.98060, lng: -91.48780, description: "Local favorite bar and dining spot south of Hayward along Highway 27." },
+      { name: "Pat's Landing Resort", category: "lakeside", visited: false, area: "Chippewa Flowage", lat: 45.94390, lng: -91.18560, description: "Iconic Chippewa Flowage waterfront bar, grill, and resort overlooking Chief Lake." },
+      { name: "R&R Bayview Resort & Restaurant", category: "lakeside", visited: false, area: "Chippewa Flowage", lat: 45.94780, lng: -91.19650, description: "Lakeside dining room and tavern perched above the Chippewa Flowage with panoramic water views." },
+      { name: "Deerfoot Lodge & Resort", category: "lakeside", visited: false, area: "Chippewa Flowage", lat: 45.91950, lng: -91.18250, description: "Rustic log-cabin lodge and waterfront bar tucked along the quiet bays of the Chippewa Flowage." },
+      { name: "Treeland Resorts", category: "lakeside", visited: false, area: "Chippewa Flowage", lat: 45.97966, lng: -91.19667, description: "Historic Chippewa Flowage resort property with lakeside dining and Northwoods hospitality." },
+      { name: "Reiske's Island View Resort", category: "lakeside", visited: false, area: "Nelson Lake", lat: 46.08860, lng: -91.50340, description: "Waterfront bar and classic cabin resort overlooking the islands of Nelson Lake." },
+      { name: "Angler's Haven Resort", category: "lakeside", visited: false, area: "Lac Courte Oreilles", lat: 45.89946, lng: -91.46640, description: "Casual lakeside bar and eatery on County Highway KK near Lac Courte Oreilles serving pizza, burgers, and fish fry." },
+      { name: "Powell's", category: "bar", visited: false, area: "County Rd B / Round Lake", lat: 45.99331, lng: -91.31104, description: "Laid-back Northwoods pub east of Hayward along the County Road B corridor." },
+      { name: "Old Chicago Club", category: "restaurant", visited: false, area: "Lac Courte Oreilles", lat: 45.91324, lng: -91.44081, description: "Classic Northwoods dining spot near the south shore of Lac Courte Oreilles." },
+      { name: "Los Portales", category: "restaurant", visited: false, area: "Hayward (County Rd B)", lat: 46.00553, lng: -91.46971, description: "Festive Mexican restaurant on County Road B serving fajitas, enchiladas, and margaritas." },
+      { name: "Mi Mexico Lindo", category: "restaurant", visited: false, area: "Downtown Hayward", lat: 46.01502, lng: -91.48199, description: "Neighborhood Mexican restaurant right along US-63 in Hayward." },
+      { name: "Panda House", category: "restaurant", visited: false, area: "Downtown Hayward", lat: 46.01434, lng: -91.48316, description: "Longstanding Main Street spot for Chinese-American takeout and dine-in." },
+      { name: "Hayward Family Restaurant", category: "restaurant", visited: false, area: "Hayward (Hwy 27)", lat: 46.01017, lng: -91.48147, description: "Casual local diner on Highway 27 serving classic breakfasts, burgers, and homestyle meals." },
+      { name: "Bomb Dog", category: "coffee", visited: false, area: "Downtown Hayward", lat: 46.01198, lng: -91.48662, description: "Fun local hot-dog and quick-bite stand right along US-63 in Hayward." },
+      { name: "Eddy's On Third", category: "coffee", visited: false, area: "Downtown Hayward", lat: 46.01425, lng: -91.48728, description: "Downtown Hayward sandwich and quick-lunch shop on West 3rd Street." },
+      { name: "Bakade Cafe", category: "coffee", visited: false, area: "Lac Courte Oreilles", lat: 45.94314, lng: -91.36505, description: "Community cafe in the Lac Courte Oreilles area serving coffee and homestyle bites." },
+      { name: "R Place Cafe", category: "restaurant", visited: false, area: "Cable (US-63)", lat: 46.17224, lng: -91.32097, description: "Friendly Cable diner on US-63 serving hearty Northwoods breakfasts, burgers, and lunch." },
+      { name: "Buck's Bar & Grill", category: "bar", visited: false, area: "Lake Namekagon / Cable", lat: 46.19822, lng: -91.12356, description: "Northwoods bar and grill out by Lake Namekagon east of Cable." },
+      { name: "Lakeside Restaurant", category: "restaurant", visited: false, area: "Lake Namekagon / Cable", lat: 46.19809, lng: -91.12328, description: "Scenic Northwoods dining near Lake Namekagon." },
     ];
 
     const CAT_META = {
@@ -269,6 +320,7 @@
     const markersLayer = L.layerGroup().addTo(map);
     const markersByName = new Map();
     let currentCat = "all";
+    let currentStatus = "all"; // 'all' | 'visited' | 'unvisited'
 
     document.querySelectorAll(".basemap-btn").forEach((btn) => {
       btn.addEventListener("click", () => {
@@ -280,25 +332,49 @@
     });
 
     function getFiltered() {
-      if (currentCat === "everything") return SPOTS;
-      if (currentCat === "all") return SPOTS.filter((s) => s.category !== "unknown");
-      return SPOTS.filter((s) => s.category === currentCat);
+      return SPOTS.filter((s) => {
+        const isUnvisited = s.visited === false;
+        if (currentStatus === "visited" && isUnvisited) return false;
+        if (currentStatus === "unvisited" && !isUnvisited) return false;
+        if (currentCat !== "all" && s.category !== currentCat) return false;
+        return true;
+      });
     }
 
     function renderPills() {
+      const statusWrap = document.getElementById("status-pills");
+      statusWrap.innerHTML = "";
+      const visitedCnt = SPOTS.filter((s) => s.visited !== false).length;
+      const unvisitedCnt = SPOTS.length - visitedCnt;
+      [
+        ["all", `All (${SPOTS.length})`],
+        ["visited", `Visited (${visitedCnt})`],
+        ["unvisited", `Not Visited (${unvisitedCnt})`],
+      ].forEach(([key, label]) => {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = `cat-pill ${currentStatus === key ? "active" : ""}`;
+        btn.innerHTML = `${key === "unvisited" ? '<span class="cat-dot dot-unvisited"></span>' : ""}${label}`;
+        btn.addEventListener("click", () => {
+          currentStatus = key;
+          render();
+        });
+        statusWrap.appendChild(btn);
+      });
+
       const wrap = document.getElementById("cat-pills");
       wrap.innerHTML = "";
+      const statusPool = SPOTS.filter((s) => {
+        if (currentStatus === "visited") return s.visited !== false;
+        if (currentStatus === "unvisited") return s.visited === false;
+        return true;
+      });
       Object.entries(CAT_META).forEach(([key, meta]) => {
-        const cnt =
-          key === "everything"
-            ? SPOTS.length
-            : key === "all"
-              ? SPOTS.filter((s) => s.category !== "unknown").length
-              : SPOTS.filter((s) => s.category === key).length;
+        const cnt = key === "all" ? statusPool.length : statusPool.filter((s) => s.category === key).length;
         const btn = document.createElement("button");
         btn.type = "button";
         btn.className = `cat-pill ${currentCat === key ? "active" : ""}`;
-        btn.innerHTML = `${key !== "all" && key !== "everything" ? `<span class="cat-dot dot-${key}"></span>` : ""}${meta.label} (${cnt})`;
+        btn.innerHTML = `${key !== "all" ? `<span class="cat-dot dot-${key}"></span>` : ""}${meta.label} (${cnt})`;
         btn.addEventListener("click", () => {
           currentCat = key;
           render();
@@ -323,24 +399,32 @@
       grid.innerHTML = "";
 
       filtered.forEach((s) => {
+        const isUnvisited = s.visited === false;
         const gmapsUrl = s.placeId
           ? `https://www.google.com/maps/place/?q=place_id:${s.placeId}`
           : `https://www.google.com/maps/search/?api=1&query=${s.lat},${s.lng}`;
+        const pinClass = isUnvisited ? "pin-unvisited" : `pin-${s.category}`;
+        const size = isUnvisited ? 22 : 26;
         const icon = L.divIcon({
           className: "atlas-pin-wrapper",
-          html: `<div class="atlas-pin pin-${s.category}"><span class="atlas-pin-inner"></span></div>`,
-          iconSize: [26, 26],
-          iconAnchor: [13, 26],
-          popupAnchor: [0, -26],
+          html: `<div class="atlas-pin ${pinClass}"><span class="atlas-pin-inner"></span></div>`,
+          iconSize: [size, size],
+          iconAnchor: [size / 2, size],
+          popupAnchor: [0, -size],
         });
-        const marker = L.marker([s.lat, s.lng], { icon, title: s.name });
-        const desc = s.description || "Recorded in Google Timeline — click Google Maps ↗ to view this exact location.";
+        const marker = L.marker([s.lat, s.lng], {
+          icon,
+          title: isUnvisited ? `${s.name} — Not Visited` : s.name,
+          zIndexOffset: isUnvisited ? 0 : 300,
+        });
+        const desc = s.description || "";
         marker.bindPopup(`
+          ${isUnvisited ? '<div class="popup-unvisited-banner">Not Visited Yet</div>' : ""}
           <div class="popup-body" style="min-width:230px">
             <div class="popup-region">${s.area}</div>
             <h3 class="popup-title" style="margin:0.15rem 0 0.35rem">${s.name}</h3>
             <p class="popup-summary" style="margin:0 0 0.45rem">${desc}</p>
-            <p class="popup-summary" style="margin:0 0 0.6rem;font-size:0.78rem;opacity:0.8">Visited ${s.days} ${s.days === 1 ? "day" : "days"} (${s.dates})</p>
+            <p class="popup-summary ${isUnvisited ? "is-unvisited-text" : ""}" style="margin:0 0 0.6rem;font-size:0.78rem;opacity:${isUnvisited ? "1" : "0.8"}">${isUnvisited ? "Have not visited yet" : `Visited ${s.days} ${s.days === 1 ? "day" : "days"} (${s.dates})`}</p>
             <div class="popup-footer">
               <span class="popup-counts">${CAT_META[s.category].label}</span>
               <a href="${gmapsUrl}" target="_blank" rel="noopener noreferrer" class="popup-open-btn" style="text-decoration:none">Google Maps &#8599;</a>
@@ -351,16 +435,16 @@
         markersByName.set(s.name, marker);
 
         const card = document.createElement("article");
-        card.className = "spot-card";
+        card.className = `spot-card ${isUnvisited ? "is-unvisited" : ""}`;
         card.innerHTML = `
           <div class="spot-card-top">
-            <span class="spot-badge" style="background:${CAT_META[s.category].color}">${CAT_META[s.category].label}</span>
-            <span class="spot-days">${s.days} ${s.days === 1 ? "day" : "days"}</span>
+            <span class="spot-badge" style="background:${isUnvisited ? "#d6362c" : CAT_META[s.category].color}">${isUnvisited ? "Not Visited" : CAT_META[s.category].label}</span>
+            <span class="spot-days">${isUnvisited ? CAT_META[s.category].label : `${s.days} ${s.days === 1 ? "day" : "days"}`}</span>
           </div>
           <h3 class="spot-name">${s.name}</h3>
           <div class="spot-area">${s.area}</div>
           <p class="spot-desc">${desc}</p>
-          <p class="spot-dates">${s.dates}</p>
+          ${isUnvisited ? '<span class="unvisited-status-pill" style="align-self:flex-start;margin-bottom:0.25rem">Not Visited Yet</span>' : `<p class="spot-dates">${s.dates}</p>`}
           <div class="spot-actions">
             <button type="button" class="spot-locate">Show on Map &rarr;</button>
             <a href="${gmapsUrl}" target="_blank" rel="noopener noreferrer" class="spot-gmaps">Google Maps &#8599;</a>
