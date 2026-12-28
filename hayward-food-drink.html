@@ -130,9 +130,15 @@
       color: var(--text-muted);
     }
     .spot-dates {
-      font-size: 0.82rem;
-      color: var(--text-secondary);
+      font-size: 0.78rem;
+      color: var(--text-muted);
       margin: 0;
+    }
+    .spot-desc {
+      font-size: 0.85rem;
+      line-height: 1.45;
+      color: var(--text-secondary);
+      margin: 0.2rem 0 0.3rem;
     }
     .spot-actions {
       display: flex;
@@ -211,31 +217,31 @@
   <script>
     const SPOTS = [
       // Bars & Breweries
-      { name: "Angler's Bar & Grill", category: "bar", area: "Downtown Hayward", lat: 46.01399, lng: -91.48447, days: 4, dates: "Dec 2023 – Jul 2026" },
-      { name: "Moccasin Bar", category: "bar", area: "Downtown Hayward", lat: 46.01327, lng: -91.48458, days: 2, dates: "May 2023, Jul 2026" },
-      { name: "Sawmill Saloon", category: "bar", area: "Seeley (US-63)", lat: 46.12116, lng: -91.36133, days: 2, dates: "Sep 2019, May 2024" },
-      { name: "Angry Minnow Brewery", category: "bar", area: "Downtown Hayward", lat: 46.01055, lng: -91.48884, days: 1, dates: "May 2021" },
-      { name: "Somewhere Else", category: "bar", area: "Bass Lake / Hwy 27", lat: 45.98110, lng: -91.49971, days: 1, dates: "May 2024" },
+      { name: "Angler's Bar & Grill", category: "bar", area: "Downtown Hayward", lat: 46.01399, lng: -91.48447, days: 4, dates: "Dec 2023 – Jul 2026", description: "Classic Main Street tavern and grill in downtown Hayward with burgers, Friday fish fry, and lively Northwoods atmosphere." },
+      { name: "Moccasin Bar", category: "bar", area: "Downtown Hayward", lat: 46.01327, lng: -91.48458, days: 2, dates: "May 2023, Jul 2026", description: "Iconic Hayward landmark tavern packed with historic Northwoods taxidermy, trophy muskies, and classic Wisconsin bar charm." },
+      { name: "Sawmill Saloon", category: "bar", area: "Seeley (US-63)", lat: 46.12116, lng: -91.36133, days: 2, dates: "Sep 2019, May 2024", description: "Popular Birkie-country saloon and eatery along US-63 in Seeley — great post-trail stop for burgers, sandwiches, and cold drinks." },
+      { name: "Angry Minnow Brewery", category: "bar", area: "Downtown Hayward", lat: 46.01055, lng: -91.48884, days: 1, dates: "May 2021", description: "Local Hayward craft brewpub housed in a historic 1889 lumber-company building, pouring small-batch beers alongside pub fare." },
+      { name: "Somewhere Else", category: "bar", area: "Bass Lake / Hwy 27", lat: 45.98110, lng: -91.49971, days: 1, dates: "May 2024", description: "Laid-back Northwoods roadhouse bar south of Hayward on Highway 27 near Bass Lake." },
 
       // Lakeside Resorts & Bars
-      { name: "DJ's Dockside Resort (Nelson Lake Landing)", category: "lakeside", area: "Nelson Lake", lat: 46.10076, lng: -91.51165, days: 4, dates: "Sep 2021 – Aug 2025" },
-      { name: "Lost Land Lake Lodge", category: "lakeside", area: "Lost Land Lake / Spider Lake", lat: 46.09267, lng: -91.16049, days: 2, dates: "Aug 2023, Sep 2026" },
-      { name: "Trail's End Resort", category: "lakeside", area: "Lac Courte Oreilles", lat: 45.92712, lng: -91.37886, days: 1, dates: "Sep 3, 2026", placeId: "ChIJyWApMyrwq1IRQgDfz6HHC2M" },
-      { name: "Sevenwinds Casino / Ho-Wah! Buffet", category: "lakeside", area: "County Rd B (East of Hayward)", lat: 45.99590, lng: -91.38212, days: 1, dates: "Aug 2022" },
+      { name: "DJ's Dockside Resort (Nelson Lake Landing)", category: "lakeside", area: "Nelson Lake", lat: 46.10076, lng: -91.51165, days: 4, dates: "Sep 2021 – Aug 2025", description: "Waterfront bar, restaurant, and four-season resort on the north shore of Nelson Lake with lakeside views and direct ATV/snowmobile trail access." },
+      { name: "Lost Land Lake Lodge", category: "lakeside", area: "Lost Land Lake / Spider Lake", lat: 46.09267, lng: -91.16049, days: 2, dates: "Aug 2023, Sep 2026", description: "Historic 1923 Northwoods log lodge, full-service bar, and dining room on Brandt's Bay of quiet Lost Land Lake." },
+      { name: "Trail's End Resort", category: "lakeside", area: "Lac Courte Oreilles", lat: 45.92712, lng: -91.37886, days: 1, dates: "Sep 3, 2026", placeId: "ChIJyWApMyrwq1IRQgDfz6HHC2M", description: "Lakeside resort bar and grill overlooking the clear waters of Lac Courte Oreilles — a classic boat-in or drive-in Northwoods stop." },
+      { name: "Sevenwinds Casino / Ho-Wah! Buffet", category: "lakeside", area: "County Rd B (East of Hayward)", lat: 45.99590, lng: -91.38212, days: 1, dates: "Aug 2022", description: "Lodge, casino, and buffet dining east of Hayward along County Road B on the way toward the Chippewa Flowage." },
 
       // Restaurants & Supper Clubs
-      { name: "Riverstreet Family Restaurant", category: "restaurant", area: "Hayward", lat: 46.01613, lng: -91.47882, days: 3, dates: "Jul 2014, Jul 2025, Jul 2026" },
-      { name: "Coop's Pizza", category: "restaurant", area: "Downtown Hayward", lat: 46.01564, lng: -91.48160, days: 1, dates: "May 2018" },
-      { name: "Flat Creek Eatery", category: "restaurant", area: "South Hayward", lat: 46.00264, lng: -91.48395, days: 1, dates: "Dec 2023" },
-      { name: "Trailways Supper Club", category: "restaurant", area: "Stone Lake / Hwy 27", lat: 45.91410, lng: -91.49680, days: 1, dates: "May 2024" },
-      { name: "The Ranch", category: "restaurant", area: "Hayward", lat: 46.01610, lng: -91.46674, days: 1, dates: "Oct 2024" },
-      { name: "Lakewood Cafe", category: "restaurant", area: "Hayward", lat: 46.01691, lng: -91.47581, days: 1, dates: "Jun 2014" },
+      { name: "Riverstreet Family Restaurant", category: "restaurant", area: "Hayward", lat: 46.01613, lng: -91.47882, days: 3, dates: "Jul 2014, Jul 2025, Jul 2026", description: "Warm, welcoming Hayward diner known for hearty Northwoods breakfasts, homemade pies, and classic comfort food." },
+      { name: "Coop's Pizza", category: "restaurant", area: "Downtown Hayward", lat: 46.01564, lng: -91.48160, days: 1, dates: "May 2018", description: "Longtime Hayward favorite serving thin-crust tavern-style pizzas, subs, and cold beer right off Main Street." },
+      { name: "Flat Creek Eatery", category: "restaurant", area: "South Hayward", lat: 46.00264, lng: -91.48395, days: 1, dates: "Dec 2023", description: "Northwoods lodge restaurant and saloon on the south edge of Hayward serving steaks, walleye, burgers, and hearty dinners." },
+      { name: "Trailways Supper Club", category: "restaurant", area: "Stone Lake / Hwy 27", lat: 45.91410, lng: -91.49680, days: 1, dates: "May 2024", description: "Traditional Wisconsin supper club south of Hayward near Stone Lake — classic Old Fashioneds, prime rib, and Friday fish fry." },
+      { name: "The Ranch", category: "restaurant", area: "Hayward", lat: 46.01610, lng: -91.46674, days: 1, dates: "Oct 2024", description: "Casual Hayward supper club and restaurant known for broasted chicken, steaks, and Northwoods hospitality." },
+      { name: "Lakewood Cafe", category: "restaurant", area: "Hayward", lat: 46.01691, lng: -91.47581, days: 1, dates: "Jun 2014", description: "Cozy local Hayward cafe for classic homestyle breakfasts and lunch." },
 
       // Coffee, Ice Cream & Quick Bites
-      { name: "McDonald's", category: "coffee", area: "Hayward", lat: 46.01239, lng: -91.48328, days: 6, dates: "May 2019 – Aug 2025" },
-      { name: "Backroads Coffee", category: "coffee", area: "Downtown Hayward", lat: 46.01352, lng: -91.48499, days: 4, dates: "Aug 2014 – Sep 2026" },
-      { name: "West's Hayward Dairy", category: "coffee", area: "Downtown Hayward", lat: 46.01402, lng: -91.48555, days: 2, dates: "Aug 2024, Jul 2025" },
-      { name: "Tremblay's Homemade Fudge", category: "coffee", area: "Downtown Hayward", lat: 46.01463, lng: -91.48526, days: 1, dates: "Aug 2025" },
+      { name: "McDonald's", category: "coffee", area: "Hayward", lat: 46.01239, lng: -91.48328, days: 6, dates: "May 2019 – Aug 2025", description: "Quick road-trip coffee and drive-thru stop right on Highway 63 in Hayward." },
+      { name: "Backroads Coffee", category: "coffee", area: "Downtown Hayward", lat: 46.01352, lng: -91.48499, days: 4, dates: "Aug 2014 – Sep 2026", description: "Hayward's beloved local roastery and coffeehouse on Main Street — fresh-roasted beans, espresso drinks, and bakery treats." },
+      { name: "West's Hayward Dairy", category: "coffee", area: "Downtown Hayward", lat: 46.01402, lng: -91.48555, days: 2, dates: "Aug 2024, Jul 2025", description: "Classic 1930s Wisconsin ice cream parlor scooping rich homemade ice cream cones and malts in downtown Hayward." },
+      { name: "Tremblay's Homemade Fudge", category: "coffee", area: "Downtown Hayward", lat: 46.01463, lng: -91.48526, days: 1, dates: "Aug 2025", description: "Longstanding Main Street sweet shop hand-paddling fresh fudge, caramel apples, and handmade chocolates." },
 
       // Unidentified Timeline Visits (click Google Maps link to see exact business name)
       { name: "Unidentified — Downtown Hayward (Hwy 27)", category: "unknown", area: "Downtown Hayward", lat: 46.01256, lng: -91.48466, days: 7, dates: "Jul 2017 – May 2021", placeId: "ChIJ4WB0BegQrFIR5atDulGJ9Qw" },
@@ -356,11 +362,13 @@
           popupAnchor: [0, -26],
         });
         const marker = L.marker([s.lat, s.lng], { icon, title: s.name });
+        const desc = s.description || "Recorded in Google Timeline — click Google Maps ↗ to view this exact location.";
         marker.bindPopup(`
-          <div class="popup-body" style="min-width:210px">
+          <div class="popup-body" style="min-width:230px">
             <div class="popup-region">${s.area}</div>
             <h3 class="popup-title" style="margin:0.15rem 0 0.35rem">${s.name}</h3>
-            <p class="popup-summary" style="margin:0 0 0.6rem">Visited ${s.days} ${s.days === 1 ? "day" : "days"} (${s.dates})</p>
+            <p class="popup-summary" style="margin:0 0 0.45rem">${desc}</p>
+            <p class="popup-summary" style="margin:0 0 0.6rem;font-size:0.78rem;opacity:0.8">Visited ${s.days} ${s.days === 1 ? "day" : "days"} (${s.dates})</p>
             <div class="popup-footer">
               <span class="popup-counts">${CAT_META[s.category].label}</span>
               <a href="${gmapsUrl}" target="_blank" rel="noopener noreferrer" class="popup-open-btn" style="text-decoration:none">Google Maps &#8599;</a>
@@ -379,6 +387,7 @@
           </div>
           <h3 class="spot-name">${s.name}</h3>
           <div class="spot-area">${s.area}</div>
+          <p class="spot-desc">${desc}</p>
           <p class="spot-dates">${s.dates}</p>
           <div class="spot-actions">
             <button type="button" class="spot-locate">Show on Map &rarr;</button>
