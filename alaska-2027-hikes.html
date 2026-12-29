@@ -249,9 +249,47 @@
       text-decoration: none;
       color: var(--accent-wisconsin, #2e6b47);
     }
-    .spot-link.alltrails { color: #2d6a4f; }
-    .spot-link.gmaps { color: #0d7c8a; }
+    .spot-link.alltrails { color: #1b5e3a; }
+    .spot-link.find-trail { color: #2c4a52; }
+    .spot-link.gmaps { color: #0b5d69; }
     .spot-link:hover { text-decoration: underline; }
+    .leaflet-container a.popup-open-btn,
+    .leaflet-container a.popup-open-btn:link,
+    .leaflet-container a.popup-open-btn:visited,
+    .leaflet-container a.popup-open-btn:hover,
+    .leaflet-container a.popup-open-btn:active {
+      color: #ffffff !important;
+      text-decoration: none !important;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.25rem;
+      font-weight: 600;
+      line-height: 1.2;
+    }
+    .leaflet-container a.popup-btn-alltrails {
+      background: #1b5e3a !important;
+    }
+    .leaflet-container a.popup-btn-alltrails:hover {
+      background: #13442a !important;
+    }
+    .leaflet-container a.popup-btn-find {
+      background: #2c4a52 !important;
+    }
+    .leaflet-container a.popup-btn-find:hover {
+      background: #1d3339 !important;
+    }
+    .leaflet-container a.popup-btn-gmaps {
+      background: #0b5d69 !important;
+    }
+    .leaflet-container a.popup-btn-gmaps:hover {
+      background: #08454e !important;
+    }
+    .leaflet-container a.popup-btn-camp {
+      background: #1c242b !important;
+    }
+    .leaflet-container a.popup-btn-camp:hover {
+      background: #0f151a !important;
+    }
     .spot-locate {
       background: none;
       border: none;
@@ -299,7 +337,7 @@
       <div class="prep-strip">
         <div class="prep-card">
           <strong>1. Save to AllTrails List</strong>
-          Click <em>AllTrails ↗</em> on any card to open the exact trail search, check recent reviews, and save it to an <code>Alaska 2027</code> list.
+          Click <em>AllTrails Map ↗</em> to zoom straight onto the trailhead coordinates, or <em>Find Trail ↗</em> for the exact trail page, then save it to your <code>Alaska 2027</code> list.
         </div>
         <div class="prep-card">
           <strong>2. Offline Map Checkpoints</strong>
@@ -1124,8 +1162,18 @@
       } catch (_e) {}
     }
 
-    function alltrailsUrl(q) {
-      return "https://www.alltrails.com/search?q=" + encodeURIComponent(q).replace(/%20/g, "+");
+    function alltrailsMapUrl(lat, lng) {
+      const dlat = 0.055;
+      const dlng = Number((dlat / Math.cos((lat * Math.PI) / 180)).toFixed(4));
+      return (
+        "https://www.alltrails.com/explore" +
+        `?b_tl_lat=${(lat + dlat).toFixed(4)}&b_tl_lng=${(lng - dlng).toFixed(4)}` +
+        `&b_br_lat=${(lat - dlat).toFixed(4)}&b_br_lng=${(lng + dlng).toFixed(4)}`
+      );
+    }
+
+    function alltrailsFindUrl(q) {
+      return "https://www.google.com/search?q=" + encodeURIComponent(`site:alltrails.com/trail ${q}`).replace(/%20/g, "+");
     }
 
     function gmapsUrl(lat, lng) {
@@ -1176,7 +1224,7 @@
               <h3 class="popup-title" style="margin:0.15rem 0 0.3rem">${s.name}</h3>
               <p class="popup-summary" style="margin:0 0 0.35rem">${s.campground} (${s.nights} ${s.nights === 1 ? "night" : "nights"})</p>
               <p class="popup-summary" style="margin:0 0 0.55rem;font-size:0.76rem;opacity:0.85">${s.reservation}</p>
-              <a href="${gmapsUrl(s.lat, s.lng)}" target="_blank" rel="noopener noreferrer" class="popup-open-btn" style="text-decoration:none">Camp Maps &#8599;</a>
+              <a href="${gmapsUrl(s.lat, s.lng)}" target="_blank" rel="noopener noreferrer" class="popup-open-btn popup-btn-camp" style="color:#ffffff;text-decoration:none">Camp Maps &#8599;</a>
             </div>
           `)
           .addTo(campLayer);
@@ -1261,7 +1309,8 @@
 
       filtered.forEach((h) => {
         const isSaved = savedSet.has(h.id);
-        const atUrl = alltrailsUrl(h.query);
+        const atMapUrl = alltrailsMapUrl(h.lat, h.lng);
+        const atFindUrl = alltrailsFindUrl(h.query);
         const gmUrl = gmapsUrl(h.lat, h.lng);
         const icon = L.divIcon({
           className: "atlas-pin-wrapper",
@@ -1272,14 +1321,15 @@
         });
         const marker = L.marker([h.lat, h.lng], { icon, title: h.name, zIndexOffset: 250 });
         marker.bindPopup(`
-          <div class="popup-body" style="min-width:240px">
+          <div class="popup-body" style="min-width:260px">
             <div class="popup-region">Stop ${h.stopNum} · ${h.dates}</div>
             <h3 class="popup-title" style="margin:0.15rem 0 0.25rem">${h.name}</h3>
             <p class="popup-summary" style="margin:0 0 0.35rem;font-weight:600">${h.distance} RT · +${h.gain} · ${h.driveFromCamp}</p>
             <p class="popup-summary" style="margin:0 0 0.55rem">${h.notes}</p>
-            <div style="display:flex;gap:0.65rem;flex-wrap:wrap">
-              <a href="${atUrl}" target="_blank" rel="noopener noreferrer" class="popup-open-btn" style="text-decoration:none;background:#2d6a4f">AllTrails &#8599;</a>
-              <a href="${gmUrl}" target="_blank" rel="noopener noreferrer" class="popup-open-btn" style="text-decoration:none;background:#0d7c8a">Trailhead &#8599;</a>
+            <div style="display:flex;gap:0.45rem;flex-wrap:wrap">
+              <a href="${atMapUrl}" target="_blank" rel="noopener noreferrer" class="popup-open-btn popup-btn-alltrails" style="color:#ffffff;text-decoration:none">AllTrails Map &#8599;</a>
+              <a href="${atFindUrl}" target="_blank" rel="noopener noreferrer" class="popup-open-btn popup-btn-find" style="color:#ffffff;text-decoration:none">Find Trail &#8599;</a>
+              <a href="${gmUrl}" target="_blank" rel="noopener noreferrer" class="popup-open-btn popup-btn-gmaps" style="color:#ffffff;text-decoration:none">Trailhead &#8599;</a>
             </div>
           </div>
         `);
@@ -1307,7 +1357,8 @@
           <div class="spot-actions">
             <button type="button" class="spot-locate">Show on Map &rarr;</button>
             <div class="action-group">
-              <a href="${atUrl}" target="_blank" rel="noopener noreferrer" class="spot-link alltrails">AllTrails &#8599;</a>
+              <a href="${atMapUrl}" target="_blank" rel="noopener noreferrer" class="spot-link alltrails">AllTrails Map &#8599;</a>
+              <a href="${atFindUrl}" target="_blank" rel="noopener noreferrer" class="spot-link find-trail">Find Trail &#8599;</a>
               <a href="${gmUrl}" target="_blank" rel="noopener noreferrer" class="spot-link gmaps">Maps &#8599;</a>
             </div>
           </div>
