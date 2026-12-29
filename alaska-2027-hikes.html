@@ -1,0 +1,1340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alaska &amp; Canada 2027 — Day-Hike &amp; Trailhead Guide | Erik's Travel Atlas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
+  <link rel="stylesheet" href="styles/main.css" />
+  <style>
+    .hikes-header {
+      padding: 2rem 0 1.4rem;
+      border-bottom: 1px solid var(--border-light);
+      background: linear-gradient(180deg, #eef5f4 0%, var(--bg-page, #faf8f4) 100%);
+    }
+    .hikes-top-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      margin-bottom: 0.75rem;
+    }
+    .header-links {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 1rem;
+    }
+    .back-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--accent-wisconsin, #2e6b47);
+      text-decoration: none;
+    }
+    .back-link:hover { text-decoration: underline; }
+    .gpx-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0.38rem 0.85rem;
+      border-radius: var(--radius-pill, 999px);
+      background: var(--text-primary, #1c242b);
+      color: #ffffff;
+      font-size: 0.8rem;
+      font-weight: 600;
+      text-decoration: none;
+    }
+    .gpx-btn:hover { opacity: 0.9; }
+    .prep-strip {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 0.75rem;
+      margin: 1rem 0 1.4rem;
+    }
+    .prep-card {
+      background: var(--bg-surface, #ffffff);
+      border: 1px solid var(--border-light, #e7e1d6);
+      border-radius: var(--radius-md, 14px);
+      padding: 0.75rem 0.95rem;
+      font-size: 0.8rem;
+      color: var(--text-secondary, #52606d);
+    }
+    .prep-card strong {
+      display: block;
+      color: var(--text-primary, #1c242b);
+      font-size: 0.82rem;
+      margin-bottom: 0.15rem;
+    }
+    .filter-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+      margin: 1.1rem 0 1.35rem;
+    }
+    .filter-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.65rem;
+    }
+    .cat-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.42rem;
+    }
+    .cat-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0.38rem 0.82rem;
+      border-radius: var(--radius-pill, 999px);
+      border: 1px solid var(--border-strong, #d4cbbd);
+      background: var(--bg-surface, #ffffff);
+      color: var(--text-secondary, #52606d);
+      font-size: 0.8rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .cat-pill.active, .cat-pill:hover {
+      background: var(--text-primary, #1c242b);
+      color: #ffffff;
+      border-color: var(--text-primary, #1c242b);
+    }
+    .cat-dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      display: inline-block;
+    }
+    .dot-easy { background: #2d6a4f; }
+    .dot-moderate { background: #0d7c8a; }
+    .dot-big { background: #c25934; }
+    .dot-camp { background: #1f2933; }
+
+    .pin-easy { background: #2d6a4f; }
+    .pin-moderate { background: #0d7c8a; }
+    .pin-big { background: #c25934; }
+    .pin-camp {
+      background: #1f2933;
+      border: 2px solid #ffffff;
+      border-radius: 4px !important;
+      transform: rotate(45deg);
+    }
+    .pin-camp .atlas-pin-inner { display: none; }
+
+    .toggle-check {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--text-secondary, #52606d);
+      cursor: pointer;
+    }
+    .spot-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+      gap: 1rem;
+      margin-bottom: 3rem;
+    }
+    .spot-card {
+      background: var(--bg-surface, #ffffff);
+      border: 1px solid var(--border-light, #e7e1d6);
+      border-radius: var(--radius-md, 14px);
+      padding: 1.05rem 1.15rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.42rem;
+      transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease;
+    }
+    .spot-card:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-md);
+      border-color: var(--border-strong, #d4cbbd);
+    }
+    .spot-card.is-saved {
+      border-color: rgba(45, 106, 79, 0.45);
+      background: linear-gradient(180deg, rgba(45, 106, 79, 0.04) 0%, #ffffff 100%);
+    }
+    .spot-card-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+    }
+    .spot-badge {
+      font-size: 0.67rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      padding: 0.2rem 0.55rem;
+      border-radius: var(--radius-pill, 999px);
+      color: #ffffff;
+    }
+    .spot-days {
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      color: var(--text-muted, #7b8794);
+    }
+    .spot-name {
+      font-family: var(--font-serif);
+      font-size: 1.14rem;
+      margin: 0.08rem 0 0;
+      color: var(--text-primary, #1c242b);
+      line-height: 1.25;
+    }
+    .spot-area {
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--text-muted, #7b8794);
+    }
+    .stat-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.55rem;
+      font-family: var(--font-mono);
+      font-size: 0.76rem;
+      color: var(--text-primary, #1c242b);
+      margin: 0.1rem 0;
+    }
+    .stat-chip {
+      background: var(--bg-subtle, #f2eee6);
+      padding: 0.16rem 0.48rem;
+      border-radius: 6px;
+    }
+    .spot-desc {
+      font-size: 0.84rem;
+      line-height: 1.45;
+      color: var(--text-secondary, #52606d);
+      margin: 0.15rem 0 0.2rem;
+    }
+    .saved-toggle {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.42rem;
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: #2d6a4f;
+      cursor: pointer;
+      user-select: none;
+      margin-top: 0.15rem;
+    }
+    .spot-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+      margin-top: auto;
+      padding-top: 0.65rem;
+      border-top: 1px solid var(--border-light, #e7e1d6);
+      font-size: 0.79rem;
+    }
+    .action-group {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+    .spot-link {
+      font-weight: 600;
+      text-decoration: none;
+      color: var(--accent-wisconsin, #2e6b47);
+    }
+    .spot-link.alltrails { color: #2d6a4f; }
+    .spot-link.gmaps { color: #0d7c8a; }
+    .spot-link:hover { text-decoration: underline; }
+    .spot-locate {
+      background: none;
+      border: none;
+      padding: 0;
+      color: var(--text-primary, #1c242b);
+      font-weight: 600;
+      cursor: pointer;
+      font-size: 0.79rem;
+    }
+    .spot-locate:hover { text-decoration: underline; }
+    .progress-pill {
+      font-family: var(--font-mono);
+      font-size: 0.76rem;
+      font-weight: 600;
+      padding: 0.3rem 0.7rem;
+      border-radius: var(--radius-pill, 999px);
+      background: #e7f3ec;
+      color: #2d6a4f;
+    }
+  </style>
+</head>
+<body>
+  <header class="hikes-header">
+    <div class="container">
+      <div class="hikes-top-row">
+        <div class="header-links">
+          <a href="index.html" class="back-link">&larr; Back to Travel Atlas</a>
+          <a href="alaska-2027-hikes.md" class="back-link">Markdown Guide</a>
+        </div>
+        <div class="header-links">
+          <span class="progress-pill" id="saved-progress">0 / 45 saved to AllTrails</span>
+          <a href="alaska-2027-trailheads.gpx" download class="gpx-btn">Download GPX (60 pins)</a>
+        </div>
+      </div>
+      <div class="hero-eyebrow">June 11 – July 30, 2027 · 2019 Toyota RAV4 Adventure</div>
+      <h1 class="hero-title" style="margin-bottom:0.4rem">Alaska &amp; Canada Day-Hike &amp; Trailhead Guide</h1>
+      <p class="hero-description" style="margin:0;max-width:78ch">
+        45 curated day hikes across 15 basecamps synced to your RV LIFE Trip Wizard schedule — easing in with 2–9 mi warm-ups outbound and opening up optional 10–12+ mi alpine classics in Yukon, Alaska, North Cascades, Oregon Cascades, and the Sawtooths.
+      </p>
+    </div>
+  </header>
+
+  <main class="main-content" style="padding-top:1.35rem">
+    <div class="container">
+      <div class="prep-strip">
+        <div class="prep-card">
+          <strong>1. Save to AllTrails List</strong>
+          Click <em>AllTrails ↗</em> on any card to open the exact trail search, check recent reviews, and save it to an <code>Alaska 2027</code> list.
+        </div>
+        <div class="prep-card">
+          <strong>2. Offline Map Checkpoints</strong>
+          Download offline maps on Wi-Fi in <strong>Whitehorse</strong> (Kluane/AK/Haines), <strong>Ketchikan</strong> (Tongass), and <strong>Bellingham</strong> (Cascades/OR/Sawtooths).
+        </div>
+        <div class="prep-card">
+          <strong>3. GPX Backup Import</strong>
+          Upload <code>alaska-2027-trailheads.gpx</code> into AllTrails Custom Maps, Gaia GPS, Garmin, or Google My Maps for all 15 camps + 45 trailheads.
+        </div>
+      </div>
+
+      <div class="map-shell" style="margin-bottom:1.25rem">
+        <div id="hikes-map" class="travel-map" style="height:540px"></div>
+        <div class="map-controls-top-right">
+          <div class="basemap-switcher" role="group" aria-label="Map style">
+            <button class="basemap-btn active" data-layer="atlas" type="button">Atlas</button>
+            <button class="basemap-btn" data-layer="osm" type="button">OSM</button>
+            <button class="basemap-btn" data-layer="satellite" type="button">Satellite</button>
+          </div>
+          <button class="map-icon-btn" id="fit-btn" type="button" title="Fit all visible pins">
+            <svg viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8">
+              <path d="M3 7V3h4M17 7V3h-4M3 13v4h4M17 13v4h-4" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </button>
+        </div>
+        <div class="map-legend">
+          <span class="legend-item"><span class="legend-dot dot-camp"></span>Basecamp</span>
+          <span class="legend-item"><span class="legend-dot dot-easy"></span>Easy / Warm-Up</span>
+          <span class="legend-item"><span class="legend-dot dot-moderate"></span>Moderate (4–9 mi)</span>
+          <span class="legend-item"><span class="legend-dot dot-big"></span>Big Day (10–18 mi)</span>
+          <span class="legend-divider"></span>
+          <label class="toggle-check"><input type="checkbox" id="toggle-camps" checked /> Camps &amp; Route</label>
+          <span class="legend-divider"></span>
+          <span class="legend-count" id="pin-count">45 hikes</span>
+        </div>
+      </div>
+
+      <div class="filter-stack">
+        <div class="filter-row">
+          <div class="cat-pills" id="phase-pills"></div>
+          <div class="cat-pills" id="saved-pills"></div>
+        </div>
+        <div class="filter-row">
+          <div class="cat-pills" id="tier-pills"></div>
+        </div>
+      </div>
+
+      <div class="spot-grid" id="spot-grid"></div>
+    </div>
+  </main>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+  <script>
+    const STOPS = [
+  {
+    "id": "itasca",
+    "phase": "p1",
+    "phaseLabel": "Phase 1 · Outbound & Warm-Up",
+    "num": 1,
+    "name": "Itasca State Park, MN",
+    "campground": "Itasca State Park (Park Rapids, MN)",
+    "dates": "Jun 11–12, 2027",
+    "nights": 1,
+    "reservation": "MN DNR 120-day window (opens Feb 11, 8:00 AM CST)",
+    "lat": 47.2397,
+    "lng": -95.2075,
+    "hikes": [
+      {
+        "name": "Mississippi Headwaters & Brower Trail Loop",
+        "tier": "moderate",
+        "distance": "4.5 mi",
+        "gain": "220 ft",
+        "lat": 47.2397,
+        "lng": -95.2075,
+        "driveFromCamp": "5 min from camp",
+        "query": "Brower Trail Itasca State Park",
+        "notes": "Easy warm-up past the Mississippi headwaters and old-growth red & white pines."
+      },
+      {
+        "name": "Dr. Roberts Nature Trail",
+        "tier": "easy",
+        "distance": "2.0 mi",
+        "gain": "100 ft",
+        "lat": 47.213,
+        "lng": -95.1972,
+        "driveFromCamp": "10 min from camp (Douglas Lodge)",
+        "query": "Dr Roberts Trail Itasca State Park",
+        "notes": "Short leg-stretcher after the Day 1 drive from Milwaukee."
+      }
+    ]
+  },
+  {
+    "id": "mt-robson",
+    "phase": "p1",
+    "phaseLabel": "Phase 1 · Outbound & Warm-Up",
+    "num": 2,
+    "name": "Mount Robson Provincial Park, BC",
+    "campground": "Robson River Campground",
+    "dates": "Jun 14–17, 2027",
+    "nights": 3,
+    "reservation": "BC Parks 3-mo rolling (opens Mar 14, 9:00 AM CDT)",
+    "lat": 53.0328,
+    "lng": -119.2448,
+    "hikes": [
+      {
+        "name": "Overlander Falls Trail",
+        "tier": "easy",
+        "distance": "1.2 mi",
+        "gain": "130 ft",
+        "lat": 53.0309,
+        "lng": -119.2055,
+        "driveFromCamp": "3 min E on Hwy 16",
+        "query": "Overlander Falls Mount Robson",
+        "notes": "Quick arrival-evening stroll to a roaring Fraser River waterfall."
+      },
+      {
+        "name": "Kinney Lake Trail (Berg Lake Section 1)",
+        "tier": "moderate",
+        "distance": "5.6 mi",
+        "gain": "500 ft",
+        "lat": 53.0378,
+        "lng": -119.2286,
+        "driveFromCamp": "2 min from camp",
+        "query": "Kinney Lake Trail Mount Robson",
+        "notes": "Typically snow-free by mid-June; turquoise glacial lake beneath Mt. Robson's west face."
+      },
+      {
+        "name": "White Falls / Valley of a Thousand Falls (Berg Lake Day Hike)",
+        "tier": "big",
+        "distance": "11.0 mi",
+        "gain": "1,700 ft",
+        "lat": 53.0378,
+        "lng": -119.2286,
+        "driveFromCamp": "2 min from camp",
+        "query": "Berg Lake Trail Mount Robson",
+        "notes": "No permit required for day hiking. Early start; turn around at White Falls if tired or check snow conditions past Emperor Falls."
+      }
+    ]
+  },
+  {
+    "id": "seeley-lake",
+    "phase": "p1",
+    "phaseLabel": "Phase 1 · Outbound & Warm-Up",
+    "num": 3,
+    "name": "Seeley Lake Provincial Park, BC",
+    "campground": "Seeley Lake Provincial Park",
+    "dates": "Jun 17–19, 2027",
+    "nights": 2,
+    "reservation": "First-come, first-served (no reservation)",
+    "lat": 55.1971,
+    "lng": -127.6885,
+    "hikes": [
+      {
+        "name": "Ancient Forest / Chun T'oh Whudujut Trail",
+        "tier": "easy",
+        "distance": "1.9 mi",
+        "gain": "150 ft",
+        "lat": 53.7647,
+        "lng": -121.2278,
+        "driveFromCamp": "En route on Hwy 16 (1 hr E of Prince George)",
+        "query": "Ancient Forest Chun T'oh Whudujut",
+        "notes": "Rare inland temperate rainforest with 1,000-year-old western redcedars; great drive-day break between Mt. Robson and Seeley Lake."
+      },
+      {
+        "name": "Seeley Lake Nature Trail",
+        "tier": "easy",
+        "distance": "1.0 mi",
+        "gain": "80 ft",
+        "lat": 55.1971,
+        "lng": -127.6885,
+        "driveFromCamp": "Walk from camp",
+        "query": "Seeley Lake Trail British Columbia",
+        "notes": "Quiet lakeside forest walk right out of the campground."
+      },
+      {
+        "name": "Mission Point / Rocher Déboulé Foothills",
+        "tier": "moderate",
+        "distance": "4.5 mi",
+        "gain": "1,450 ft",
+        "lat": 55.2367,
+        "lng": -127.581,
+        "driveFromCamp": "15 min near New Hazelton",
+        "query": "Mission Point New Hazelton",
+        "notes": "Steady forest climb with Skeena Valley views; carry bear spray."
+      }
+    ]
+  },
+  {
+    "id": "boya-lake",
+    "phase": "p1",
+    "phaseLabel": "Phase 1 · Outbound & Warm-Up",
+    "num": 4,
+    "name": "Tā Ch’ilā Provincial Park (Boya Lake), BC",
+    "campground": "Tā Ch’ilā PP (Boya Lake)",
+    "dates": "Jun 19–21, 2027",
+    "nights": 2,
+    "reservation": "BC Parks 3-mo rolling (opens Mar 19, 9:00 AM CDT) + FCFS",
+    "lat": 59.3736,
+    "lng": -129.0825,
+    "hikes": [
+      {
+        "name": "Boya Lake Lakeshore & Beaver Lodge Trails",
+        "tier": "easy",
+        "distance": "4.5 mi",
+        "gain": "250 ft",
+        "lat": 59.3736,
+        "lng": -129.0825,
+        "driveFromCamp": "Walk from camp",
+        "query": "Boya Lake Trail British Columbia",
+        "notes": "Great recovery/paddle day halfway up the Stewart-Cassiar Hwy; crystal-clear turquoise lake and beaver ponds."
+      }
+    ]
+  },
+  {
+    "id": "whitehorse",
+    "phase": "p1",
+    "phaseLabel": "Phase 1 · Outbound & Warm-Up",
+    "num": 5,
+    "name": "Whitehorse, YT (Summer Solstice)",
+    "campground": "Whitehorse (hotel / local CG)",
+    "dates": "Jun 21–23, 2027",
+    "nights": 2,
+    "reservation": "Book anytime (download AllTrails offline maps here!)",
+    "lat": 60.7207,
+    "lng": -135.0531,
+    "hikes": [
+      {
+        "name": "Miles Canyon & Yukon River Loop",
+        "tier": "moderate",
+        "distance": "4.8 mi",
+        "gain": "400 ft",
+        "lat": 60.6644,
+        "lng": -135.0297,
+        "driveFromCamp": "10 min S of downtown",
+        "query": "Miles Canyon Loop Whitehorse",
+        "notes": "Suspension bridge over emerald basalt canyon and historic Canyon City ruins. Gorgeous in late Solstice evening light."
+      },
+      {
+        "name": "Grey Mountain Ridge Trail",
+        "tier": "moderate",
+        "distance": "7.5 mi",
+        "gain": "1,800 ft",
+        "lat": 60.6922,
+        "lng": -134.8639,
+        "driveFromCamp": "20 min E of downtown",
+        "query": "Grey Mountain Trail Whitehorse",
+        "notes": "Sweeping alpine ridge overlooking Whitehorse. RAV4 handles the lower viewpoint road; park before the rough tower track."
+      }
+    ]
+  },
+  {
+    "id": "kluane",
+    "phase": "p2",
+    "phaseLabel": "Phase 2 · Yukon & Interior Alaska",
+    "num": 6,
+    "name": "Kathleen Lake — Kluane NP, YT",
+    "campground": "Kathleen Lake Campground",
+    "dates": "Jun 23–27, 2027",
+    "nights": 4,
+    "reservation": "Parks Canada 2027 opens Jan 13, 9:00 AM CST (Sites 20–39 + FCFS)",
+    "lat": 60.5785,
+    "lng": -137.2161,
+    "hikes": [
+      {
+        "name": "St. Elias Lake Trail",
+        "tier": "easy",
+        "distance": "4.8 mi",
+        "gain": "400 ft",
+        "lat": 60.3408,
+        "lng": -137.0439,
+        "driveFromCamp": "25 min S on Haines Hwy",
+        "query": "St Elias Lake Trail Kluane",
+        "notes": "Gentle forest walk to a quiet alpine lake; great bear-aware warm-up on arrival or breezy weather day."
+      },
+      {
+        "name": "Auriol Trail Loop",
+        "tier": "moderate",
+        "distance": "9.3 mi",
+        "gain": "1,300 ft",
+        "lat": 60.7033,
+        "lng": -137.4606,
+        "driveFromCamp": "15 min N on Haines Hwy",
+        "query": "Auriol Trail Kluane",
+        "notes": "Classic sub-alpine bench loop with wildflowers and big Auriol Range views; prime grizzly habitat — carry bear spray."
+      },
+      {
+        "name": "King's Throne Trail (Seat / optional Summit)",
+        "tier": "big",
+        "distance": "6.2–9.5 mi",
+        "gain": "1,800–3,500 ft",
+        "lat": 60.5836,
+        "lng": -137.2186,
+        "driveFromCamp": "Walk from Kathleen Lake CG",
+        "query": "Kings Throne Trail Kluane",
+        "notes": "Iconic steep glacial amphitheater overlooking turquoise Kathleen Lake. Turn around at the 'Seat' or push to the summit."
+      },
+      {
+        "name": "Sheep Creek Trail (Tachal Dhal)",
+        "tier": "moderate",
+        "distance": "7.5 mi",
+        "gain": "2,100 ft",
+        "lat": 61.0169,
+        "lng": -138.5186,
+        "driveFromCamp": "1 hr N on Alaska Hwy (ideal on Jun 27 drive to AK)",
+        "query": "Sheep Creek Trail Kluane",
+        "notes": "Windy climb with huge Slims River valley & Kluane Lake vistas; frequent Dall sheep sightings."
+      }
+    ]
+  },
+  {
+    "id": "kendesnii",
+    "phase": "p2",
+    "phaseLabel": "Phase 2 · Yukon & Interior Alaska",
+    "num": 7,
+    "name": "Kendesnii CG — Wrangell-St. Elias, AK",
+    "campground": "Kendesnii CG (Nabesna Rd Mile 28)",
+    "dates": "Jun 27–Jul 1, 2027",
+    "nights": 4,
+    "reservation": "Free · First-come, first-served (10 sites)",
+    "lat": 62.5303,
+    "lng": -143.2583,
+    "hikes": [
+      {
+        "name": "Caribou Creek Trail",
+        "tier": "moderate",
+        "distance": "6.0 mi",
+        "gain": "1,050 ft",
+        "lat": 62.5892,
+        "lng": -143.5247,
+        "driveFromCamp": "15 min W at Mile 19 (no creek crossings)",
+        "query": "Caribou Creek Trail Wrangell St Elias",
+        "notes": "Accessible tundra/spruce hike with shallow creek hops and Mt. Sanford / Mt. Wrangell views."
+      },
+      {
+        "name": "Trail Creek Route (Out-and-Back)",
+        "tier": "moderate",
+        "distance": "6.0–12.0 mi",
+        "gain": "1,200–2,500 ft",
+        "lat": 62.5214,
+        "lng": -143.2189,
+        "driveFromCamp": "5 min E at Mile 29.8",
+        "query": "Trail Creek Wrangell St Elias",
+        "notes": "Unmaintained gravel-bar drainage route — turn around whenever you want. Bring water shoes; streams rise on warm afternoons."
+      },
+      {
+        "name": "Skookum Volcano Trail",
+        "tier": "big",
+        "distance": "5.2–8.0 mi",
+        "gain": "1,800–2,800 ft",
+        "lat": 62.4447,
+        "lng": -143.1333,
+        "driveFromCamp": "25 min E at Mile 36.8",
+        "query": "Skookum Volcano Trail Wrangell St Elias",
+        "notes": "Eroded extinct volcano with Dall sheep & big views. Check Trail Creek & Lost Creek water depth at the Slana Ranger Station before crossing in a RAV4."
+      },
+      {
+        "name": "Rambler Mine Trail",
+        "tier": "easy",
+        "distance": "1.8 mi",
+        "gain": "500 ft",
+        "lat": 62.3931,
+        "lng": -143.0058,
+        "driveFromCamp": "35 min E at Mile 42 (end of road)",
+        "query": "Rambler Mine Trail Nabesna",
+        "notes": "Historic 1940s gold mine overlook above the Nabesna River valley; creek levels permitting for RAV4 access."
+      }
+    ]
+  },
+  {
+    "id": "haines",
+    "phase": "p2",
+    "phaseLabel": "Phase 2 · Yukon & Interior Alaska",
+    "num": 8,
+    "name": "Chilkoot Lake SRS — Haines, AK",
+    "campground": "Chilkoot Lake SRS (+ Million Dollar Falls en route)",
+    "dates": "Jul 2–6, 2027",
+    "nights": 5,
+    "reservation": "First-come, first-served (32 sites) + AMHS ferry departure Jul 5/6",
+    "lat": 59.3359,
+    "lng": -135.5618,
+    "hikes": [
+      {
+        "name": "Battery Point Trail",
+        "tier": "easy",
+        "distance": "3.7 mi",
+        "gain": "180 ft",
+        "lat": 59.2225,
+        "lng": -135.4192,
+        "driveFromCamp": "20 min (end of Beach Rd)",
+        "query": "Battery Point Trail Haines",
+        "notes": "Coastal temperate rainforest ending at a beach on Chilkoot Inlet; watch for whales and sea lions."
+      },
+      {
+        "name": "Mount Riley Trail (Mud Bay Rd)",
+        "tier": "moderate",
+        "distance": "5.5 mi",
+        "gain": "1,850 ft",
+        "lat": 59.1972,
+        "lng": -135.4508,
+        "driveFromCamp": "25 min S on Mud Bay Rd",
+        "query": "Mount Riley Trail Haines",
+        "notes": "360-degree glacier, inlet, and Lynn Canal summit views; best bang-for-effort hike in Haines."
+      },
+      {
+        "name": "Mount Ripinski Trail (Skyline TH)",
+        "tier": "big",
+        "distance": "8.0–11.2 mi",
+        "gain": "3,250–3,900 ft",
+        "lat": 59.2478,
+        "lng": -135.475,
+        "driveFromCamp": "15 min from camp",
+        "query": "Mount Ripinski Trail Haines",
+        "notes": "Strenuous alpine ridge above Haines. Skyline TH is the smoothest ascent; extend to 7-Mile Saddle for an 11-mi day."
+      },
+      {
+        "name": "Seduction Point (Ayiklutu) Trail",
+        "tier": "big",
+        "distance": "7.0–14.0 mi",
+        "gain": "1,250 ft",
+        "lat": 59.1511,
+        "lng": -135.3519,
+        "driveFromCamp": "30 min S in Chilkat State Park",
+        "query": "Seduction Point Trail Haines",
+        "notes": "Rainforest + pocket beaches facing Davidson Glacier. Check tide tables — pinch points flood at extreme high tide. Turn around at any cove."
+      }
+    ]
+  },
+  {
+    "id": "ketchikan",
+    "phase": "p3",
+    "phaseLabel": "Phase 3 · Ketchikan (Friends)",
+    "num": 9,
+    "name": "Ketchikan, AK",
+    "campground": "Staying with friends (Jul 7–14 + 2n ferry)",
+    "dates": "Jul 7–16, 2027",
+    "nights": 9,
+    "reservation": "AMHS ferry tickets open late Jan / mid-Feb 2027",
+    "lat": 55.3421,
+    "lng": -131.6478,
+    "hikes": [
+      {
+        "name": "Rainbird Trail",
+        "tier": "easy",
+        "distance": "2.6 mi",
+        "gain": "450 ft",
+        "lat": 55.3492,
+        "lng": -131.6531,
+        "driveFromCamp": "5 min from downtown",
+        "query": "Rainbird Trail Ketchikan",
+        "notes": "Lush Tongass mossy boardwalks & Tongass Narrows overlooks right above town."
+      },
+      {
+        "name": "Carlanna Lake Trail",
+        "tier": "moderate",
+        "distance": "3.2 mi",
+        "gain": "850 ft",
+        "lat": 55.3672,
+        "lng": -131.6947,
+        "driveFromCamp": "10 min N of downtown",
+        "query": "Carlanna Lake Trail Ketchikan",
+        "notes": "Quiet, less-crowded lake trail tucked into the coastal rainforest."
+      },
+      {
+        "name": "Perseverance Lake Trail (Ward Lake)",
+        "tier": "moderate",
+        "distance": "4.6 mi",
+        "gain": "750 ft",
+        "lat": 55.4094,
+        "lng": -131.7161,
+        "driveFromCamp": "15 min N near Ward Lake",
+        "query": "Perseverance Lake Trail Ketchikan",
+        "notes": "Boardwalk and forest climb to a serene alpine lake; great rainy-day Tongass pick."
+      },
+      {
+        "name": "Deer Mountain Trail (Summit / John Mtn Ridge)",
+        "tier": "big",
+        "distance": "6.0–10.0 mi",
+        "gain": "2,700–3,400 ft",
+        "lat": 55.3458,
+        "lng": -131.6292,
+        "driveFromCamp": "5 min from downtown",
+        "query": "Deer Mountain Trail Ketchikan",
+        "notes": "Classic steep Ketchikan climb with island/fjord views. Push along the ridge toward John Mountain on a clear day."
+      }
+    ]
+  },
+  {
+    "id": "north-cascades",
+    "phase": "p4",
+    "phaseLabel": "Phase 4 · Peak PNW & Rockies",
+    "num": 10,
+    "name": "Colonial Creek CG — North Cascades NP, WA",
+    "campground": "Colonial Creek Campgrounds",
+    "dates": "Jul 16–19, 2027",
+    "nights": 3,
+    "reservation": "Recreation.gov 6-mo drop (opens Sat Jan 16, 9:00 AM CST)",
+    "lat": 48.6897,
+    "lng": -121.0942,
+    "hikes": [
+      {
+        "name": "Thunder Knob Trail",
+        "tier": "easy",
+        "distance": "3.6 mi",
+        "gain": "675 ft",
+        "lat": 48.6897,
+        "lng": -121.0942,
+        "driveFromCamp": "Walk from camp",
+        "query": "Thunder Knob Trail North Cascades",
+        "notes": "Perfect Friday-afternoon stretch after getting off the ferry in Bellingham — turquoise Diablo Lake overlook."
+      },
+      {
+        "name": "Blue Lake Trail",
+        "tier": "moderate",
+        "distance": "4.4 mi",
+        "gain": "1,050 ft",
+        "lat": 48.5147,
+        "lng": -120.6744,
+        "driveFromCamp": "45 min E on Hwy 20 near Washington Pass",
+        "query": "Blue Lake Trail North Cascades",
+        "notes": "Crystal alpine tarn framed by Liberty Bell spires; great morning hike before heading south toward Oregon."
+      },
+      {
+        "name": "Maple Pass Loop",
+        "tier": "moderate",
+        "distance": "7.2 mi",
+        "gain": "2,150 ft",
+        "lat": 48.5175,
+        "lng": -120.7353,
+        "driveFromCamp": "35 min E at Rainy Pass",
+        "query": "Maple Pass Loop North Cascades",
+        "notes": "Hike counter-clockwise for continuous ridge vistas over Lake Ann. Northwest Forest Pass or America the Beautiful Pass needed."
+      },
+      {
+        "name": "Cascade Pass & Sahale Arm",
+        "tier": "big",
+        "distance": "12.0 mi",
+        "gain": "4,000 ft",
+        "lat": 48.4658,
+        "lng": -121.0603,
+        "driveFromCamp": "1 hr 15 min via Marblemount",
+        "query": "Cascade Pass Sahale Arm",
+        "notes": "World-class high-alpine hike with marmots & mountain goats. Gravel Cascade River Rd is RAV4-friendly; arrive before 7 AM for parking."
+      }
+    ]
+  },
+  {
+    "id": "eugene-mckenzie",
+    "phase": "p4",
+    "phaseLabel": "Phase 4 · Peak PNW & Rockies",
+    "num": 11,
+    "name": "Paradise CG — McKenzie Bridge / Eugene, OR",
+    "campground": "Paradise Campground (Willamette NF, ~1 hr E of Eugene)",
+    "dates": "Jul 19–23, 2027",
+    "nights": 4,
+    "reservation": "Recreation.gov 6-mo drop (opens Tue Jan 19, 9:00 AM CST)",
+    "lat": 44.1872,
+    "lng": -122.0942,
+    "hikes": [
+      {
+        "name": "Proxy Falls Loop",
+        "tier": "easy",
+        "distance": "1.6 mi",
+        "gain": "200 ft",
+        "lat": 44.1656,
+        "lng": -121.9281,
+        "driveFromCamp": "15 min E on Hwy 242",
+        "query": "Proxy Falls Loop Oregon",
+        "notes": "Lava field walk to a dramatic 226-ft curtain waterfall off scenic McKenzie Pass (Hwy 242 opens mid-June)."
+      },
+      {
+        "name": "Spencer Butte Trail (South Eugene)",
+        "tier": "easy",
+        "distance": "2.0 mi",
+        "gain": "700 ft",
+        "lat": 43.9875,
+        "lng": -123.0956,
+        "driveFromCamp": "1 hr W in South Eugene",
+        "query": "Spencer Butte Trail Eugene Oregon",
+        "notes": "Short, punchy climb with 360-degree Willamette Valley & Cascade views — easy add-on when visiting Eugene."
+      },
+      {
+        "name": "Tamolitch Blue Pool (McKenzie River Trail)",
+        "tier": "moderate",
+        "distance": "4.0 mi",
+        "gain": "350 ft",
+        "lat": 44.2869,
+        "lng": -122.0233,
+        "driveFromCamp": "20 min N on Hwy 126",
+        "query": "Tamolitch Blue Pool Oregon",
+        "notes": "Mesmerizing 37°F turquoise pool where the McKenzie River re-emerges from underground lava tubes."
+      },
+      {
+        "name": "Trail of Ten Falls (Silver Falls State Park)",
+        "tier": "moderate",
+        "distance": "7.8 mi",
+        "gain": "1,100 ft",
+        "lat": 44.8778,
+        "lng": -122.6553,
+        "driveFromCamp": "1 hr 30 min NW (ideal en route from North Cascades on Jul 19)",
+        "query": "Trail of Ten Falls Silver Falls",
+        "notes": "Oregon's premier canyon waterfall loop — walk directly behind four thundering waterfalls."
+      },
+      {
+        "name": "McKenzie River Trail: Clear Lake → Sahalie & Koosah Falls → Blue Pool",
+        "tier": "big",
+        "distance": "9.5–12.0 mi",
+        "gain": "900 ft",
+        "lat": 44.36,
+        "lng": -121.9953,
+        "driveFromCamp": "25 min N on Hwy 126",
+        "query": "McKenzie River Trail Sahalie Falls",
+        "notes": "Lush old-growth Douglas firs, two huge waterfalls, lava flows, and turquoise rapids right near camp."
+      },
+      {
+        "name": "South Sister Summit (Devils Lake TH)",
+        "tier": "big",
+        "distance": "11.6 mi",
+        "gain": "4,900 ft",
+        "lat": 44.0369,
+        "lng": -121.7664,
+        "driveFromCamp": "1 hr 15 min E via Hwy 242 / Sisters",
+        "query": "South Sister Summit Trail Oregon",
+        "notes": "Oregon's 3rd-highest peak (10,358 ft). Requires a Central Cascades Wilderness Day-Use Permit on Recreation.gov (released 10 days & 2 days ahead)."
+      }
+    ]
+  },
+  {
+    "id": "stanley-sawtooths",
+    "phase": "p4",
+    "phaseLabel": "Phase 4 · Peak PNW & Rockies",
+    "num": 12,
+    "name": "Stanley Lake CG — Sawtooth Mountains, ID",
+    "campground": "Stanley Lake Campground (Sawtooth NRA)",
+    "dates": "Jul 23–24, 2027",
+    "nights": 1,
+    "reservation": "Recreation.gov 6-mo drop (opens Sat Jan 23, 9:00 AM CST)",
+    "lat": 44.2442,
+    "lng": -115.0594,
+    "hikes": [
+      {
+        "name": "Stanley Lake Creek & Lady Face Falls",
+        "tier": "moderate",
+        "distance": "4.5 mi",
+        "gain": "450 ft",
+        "lat": 44.2439,
+        "lng": -115.0606,
+        "driveFromCamp": "Walk from camp",
+        "query": "Stanley Lake Creek Falls Idaho",
+        "notes": "Jagged McGown Peak reflections and a scenic waterfall right out of camp — ideal evening or morning leg-stretcher."
+      },
+      {
+        "name": "Sawtooth Lake via Iron Creek",
+        "tier": "big",
+        "distance": "10.0 mi",
+        "gain": "1,850 ft",
+        "lat": 44.2194,
+        "lng": -115.0253,
+        "driveFromCamp": "10 min from camp",
+        "query": "Sawtooth Lake Iron Creek Trail",
+        "notes": "One of Idaho's premier alpine lakes beneath Mt. Regan — doable as an early-morning big hike before the 5-hr drive to Bozeman."
+      }
+    ]
+  },
+  {
+    "id": "battle-ridge",
+    "phase": "p4",
+    "phaseLabel": "Phase 4 · Peak PNW & Rockies",
+    "num": 13,
+    "name": "Battle Ridge CG — Bozeman, MT",
+    "campground": "Battle Ridge Campground (Bridger Range)",
+    "dates": "Jul 24–26, 2027",
+    "nights": 2,
+    "reservation": "First-come, first-served",
+    "lat": 45.8816,
+    "lng": -110.8802,
+    "hikes": [
+      {
+        "name": "Sacagawea Peak via Fairy Lake",
+        "tier": "moderate",
+        "distance": "4.2 mi",
+        "gain": "1,950 ft",
+        "lat": 45.9056,
+        "lng": -110.9553,
+        "driveFromCamp": "15 min (Fairy Lake Rd)",
+        "query": "Sacagawea Peak Fairy Lake",
+        "notes": "High point of the Bridger Range with mountain goats and 360-degree Montana views. Rough final miles on Fairy Lake Rd — take it slow in the RAV4."
+      },
+      {
+        "name": "Hardscrabble Peak (Bridger Ridge Extension)",
+        "tier": "big",
+        "distance": "8.5 mi",
+        "gain": "2,800 ft",
+        "lat": 45.9056,
+        "lng": -110.9553,
+        "driveFromCamp": "15 min (Fairy Lake TH)",
+        "query": "Hardscrabble Peak Bozeman",
+        "notes": "Dramatic knife-edge alpine ridge continuation north from Fairy Lake."
+      }
+    ]
+  },
+  {
+    "id": "reuter",
+    "phase": "p4",
+    "phaseLabel": "Phase 4 · Peak PNW & Rockies",
+    "num": 14,
+    "name": "Reuter CG — Sundance / Black Hills, WY & SD",
+    "campground": "Reuter Campground (Black Hills NF)",
+    "dates": "Jul 26–29, 2027",
+    "nights": 3,
+    "reservation": "Recreation.gov 6-mo drop (opens Tue Jan 26, 9:00 AM CST) + FCFS",
+    "lat": 44.4275,
+    "lng": -104.4239,
+    "hikes": [
+      {
+        "name": "Devils Tower — Tower Trail & Red Beds Loop",
+        "tier": "easy",
+        "distance": "1.3–4.3 mi",
+        "gain": "150–650 ft",
+        "lat": 44.5903,
+        "lng": -104.715,
+        "driveFromCamp": "30 min NW",
+        "query": "Devils Tower Red Beds Trail",
+        "notes": "Pair the paved Tower Trail right beneath the monolith with the quieter Red Beds outer loop for solitude and views."
+      },
+      {
+        "name": "Warren Peak / Bear Lodge Trails",
+        "tier": "moderate",
+        "distance": "4.5 mi",
+        "gain": "900 ft",
+        "lat": 44.4275,
+        "lng": -104.4239,
+        "driveFromCamp": "Walk from camp",
+        "query": "Warren Peak Sundance Wyoming",
+        "notes": "Quiet ponderosa pine forest trails right out of Reuter Campground."
+      },
+      {
+        "name": "Black Elk Peak Loop (Sylvan Lake & Little Devils Tower)",
+        "tier": "big",
+        "distance": "7.2–11.5 mi",
+        "gain": "1,500–2,300 ft",
+        "lat": 43.8453,
+        "lng": -103.5625,
+        "driveFromCamp": "1 hr 45 min SE (Custer SP, SD)",
+        "query": "Black Elk Peak Loop South Dakota",
+        "notes": "Highest peak east of the Rockies with historic stone fire tower & granite spires. Great final big-day hike of the trip!"
+      }
+    ]
+  },
+  {
+    "id": "blue-mounds",
+    "phase": "p4",
+    "phaseLabel": "Phase 4 · Peak PNW & Rockies",
+    "num": 15,
+    "name": "Blue Mounds State Park, MN",
+    "campground": "Blue Mounds State Park (Luverne, MN)",
+    "dates": "Jul 29–30, 2027",
+    "nights": 1,
+    "reservation": "MN DNR 120-day window (opens Wed Mar 31, 8:00 AM CDT)",
+    "lat": 43.7114,
+    "lng": -96.1917,
+    "hikes": [
+      {
+        "name": "Mound Trail & Bison Overlook Loop",
+        "tier": "easy",
+        "distance": "3.8 mi",
+        "gain": "150 ft",
+        "lat": 43.7114,
+        "lng": -96.1917,
+        "driveFromCamp": "Walk from camp",
+        "query": "Mound Trail Blue Mounds State Park",
+        "notes": "Pink Sioux quartzite cliffs, sweeping prairie sunset, and the resident bison herd — ideal victory lap before driving home to Milwaukee."
+      }
+    ]
+  }
+];
+    const STORAGE_KEY = "alaska2027_alltrails_saved";
+
+    const PHASE_META = [
+      { id: "all", label: "All Phases" },
+      { id: "p1", label: "Phase 1 · Outbound" },
+      { id: "p2", label: "Phase 2 · Yukon & AK" },
+      { id: "p3", label: "Phase 3 · Ketchikan" },
+      { id: "p4", label: "Phase 4 · PNW & Rockies" },
+    ];
+
+    const TIER_META = {
+      all: { label: "All Distances", color: "#1c242b" },
+      easy: { label: "Easy / Warm-Up", color: "#2d6a4f" },
+      moderate: { label: "Moderate (4–9 mi)", color: "#0d7c8a" },
+      big: { label: "Big Day (10–18 mi)", color: "#c25934" },
+    };
+
+    const ALL_HIKES = [];
+    STOPS.forEach((s) => {
+      s.hikes.forEach((h, idx) => {
+        ALL_HIKES.push({
+          ...h,
+          id: `${s.id}-${idx}`,
+          stopNum: s.num,
+          stopId: s.id,
+          stopName: s.name,
+          campground: s.campground,
+          dates: s.dates,
+          nights: s.nights,
+          reservation: s.reservation,
+          phase: s.phase,
+        });
+      });
+    });
+
+    function loadSaved() {
+      try {
+        return new Set(JSON.parse(localStorage.getItem(STORAGE_KEY) || "[]"));
+      } catch (_e) {
+        return new Set();
+      }
+    }
+
+    function persistSaved(set) {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(Array.from(set)));
+      } catch (_e) {}
+    }
+
+    function alltrailsUrl(q) {
+      return "https://www.alltrails.com/search?q=" + encodeURIComponent(q).replace(/%20/g, "+");
+    }
+
+    function gmapsUrl(lat, lng) {
+      return `https://www.google.com/maps/search/?api=1&query=${lat.toFixed(4)},${lng.toFixed(4)}`;
+    }
+
+    const savedSet = loadSaved();
+    let currentPhase = "all";
+    let currentTier = "all";
+    let currentSavedFilter = "all"; // 'all' | 'unsaved' | 'saved'
+
+    const BASEMAPS = {
+      atlas: L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}", { attribution: "Tiles &copy; Esri", maxZoom: 19 }),
+      osm: L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", { attribution: "&copy; OpenStreetMap contributors", maxZoom: 19 }),
+      satellite: L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}", { attribution: "Tiles &copy; Esri", maxZoom: 18 }),
+    };
+
+    const map = L.map("hikes-map", { center: [54.5, -121.0], zoom: 4, scrollWheelZoom: true });
+    let activeLayer = BASEMAPS.atlas.addTo(map);
+    const campLayer = L.layerGroup().addTo(map);
+    const trailLayer = L.layerGroup().addTo(map);
+
+    document.querySelectorAll(".basemap-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".basemap-btn").forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        map.removeLayer(activeLayer);
+        activeLayer = BASEMAPS[btn.dataset.layer].addTo(map);
+      });
+    });
+
+    function drawCampsAndRoute() {
+      campLayer.clearLayers();
+      const coords = STOPS.map((s) => [s.lat, s.lng]);
+      L.polyline(coords, { color: "#1f2933", weight: 2, opacity: 0.35, dashArray: "6 6" }).addTo(campLayer);
+      STOPS.forEach((s) => {
+        const icon = L.divIcon({
+          className: "atlas-pin-wrapper",
+          html: `<div class="atlas-pin pin-camp" style="width:14px;height:14px"></div>`,
+          iconSize: [14, 14],
+          iconAnchor: [7, 7],
+          popupAnchor: [0, -8],
+        });
+        L.marker([s.lat, s.lng], { icon, zIndexOffset: 100 })
+          .bindPopup(`
+            <div class="popup-body" style="min-width:220px">
+              <div class="popup-region">Basecamp ${s.num} · ${s.dates}</div>
+              <h3 class="popup-title" style="margin:0.15rem 0 0.3rem">${s.name}</h3>
+              <p class="popup-summary" style="margin:0 0 0.35rem">${s.campground} (${s.nights} ${s.nights === 1 ? "night" : "nights"})</p>
+              <p class="popup-summary" style="margin:0 0 0.55rem;font-size:0.76rem;opacity:0.85">${s.reservation}</p>
+              <a href="${gmapsUrl(s.lat, s.lng)}" target="_blank" rel="noopener noreferrer" class="popup-open-btn" style="text-decoration:none">Camp Maps &#8599;</a>
+            </div>
+          `)
+          .addTo(campLayer);
+      });
+    }
+
+    drawCampsAndRoute();
+
+    document.getElementById("toggle-camps").addEventListener("change", (e) => {
+      if (e.target.checked) campLayer.addTo(map);
+      else map.removeLayer(campLayer);
+    });
+
+    function getFiltered() {
+      return ALL_HIKES.filter((h) => {
+        if (currentPhase !== "all" && h.phase !== currentPhase) return false;
+        if (currentTier !== "all" && h.tier !== currentTier) return false;
+        const isSaved = savedSet.has(h.id);
+        if (currentSavedFilter === "saved" && !isSaved) return false;
+        if (currentSavedFilter === "unsaved" && isSaved) return false;
+        return true;
+      });
+    }
+
+    function renderPills() {
+      const pWrap = document.getElementById("phase-pills");
+      pWrap.innerHTML = "";
+      PHASE_META.forEach((p) => {
+        const cnt = p.id === "all" ? ALL_HIKES.length : ALL_HIKES.filter((h) => h.phase === p.id).length;
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = `cat-pill ${currentPhase === p.id ? "active" : ""}`;
+        btn.textContent = `${p.label} (${cnt})`;
+        btn.addEventListener("click", () => { currentPhase = p.id; render(); });
+        pWrap.appendChild(btn);
+      });
+
+      const tWrap = document.getElementById("tier-pills");
+      tWrap.innerHTML = "";
+      const phasePool = currentPhase === "all" ? ALL_HIKES : ALL_HIKES.filter((h) => h.phase === currentPhase);
+      Object.entries(TIER_META).forEach(([key, meta]) => {
+        const cnt = key === "all" ? phasePool.length : phasePool.filter((h) => h.tier === key).length;
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = `cat-pill ${currentTier === key ? "active" : ""}`;
+        btn.innerHTML = `${key !== "all" ? `<span class="cat-dot dot-${key}"></span>` : ""}${meta.label} (${cnt})`;
+        btn.addEventListener("click", () => { currentTier = key; render(); });
+        tWrap.appendChild(btn);
+      });
+
+      const sWrap = document.getElementById("saved-pills");
+      sWrap.innerHTML = "";
+      const savedCnt = ALL_HIKES.filter((h) => savedSet.has(h.id)).length;
+      [
+        ["all", `All (${ALL_HIKES.length})`],
+        ["unsaved", `Not Yet Saved (${ALL_HIKES.length - savedCnt})`],
+        ["saved", `Saved (${savedCnt})`],
+      ].forEach(([key, label]) => {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = `cat-pill ${currentSavedFilter === key ? "active" : ""}`;
+        btn.textContent = label;
+        btn.addEventListener("click", () => { currentSavedFilter = key; render(); });
+        sWrap.appendChild(btn);
+      });
+
+      document.getElementById("saved-progress").textContent = `${savedCnt} / ${ALL_HIKES.length} saved to AllTrails`;
+    }
+
+    function fitVisible(list) {
+      if (!list.length) return;
+      const bounds = L.latLngBounds(list.map((h) => [h.lat, h.lng]));
+      map.flyToBounds(bounds, { padding: [50, 50], maxZoom: 11, duration: 0.6 });
+    }
+
+    function render() {
+      renderPills();
+      const filtered = getFiltered();
+      trailLayer.clearLayers();
+      const grid = document.getElementById("spot-grid");
+      grid.innerHTML = "";
+
+      filtered.forEach((h) => {
+        const isSaved = savedSet.has(h.id);
+        const atUrl = alltrailsUrl(h.query);
+        const gmUrl = gmapsUrl(h.lat, h.lng);
+        const icon = L.divIcon({
+          className: "atlas-pin-wrapper",
+          html: `<div class="atlas-pin pin-${h.tier}"><span class="atlas-pin-inner"></span></div>`,
+          iconSize: [24, 24],
+          iconAnchor: [12, 24],
+          popupAnchor: [0, -24],
+        });
+        const marker = L.marker([h.lat, h.lng], { icon, title: h.name, zIndexOffset: 250 });
+        marker.bindPopup(`
+          <div class="popup-body" style="min-width:240px">
+            <div class="popup-region">Stop ${h.stopNum} · ${h.dates}</div>
+            <h3 class="popup-title" style="margin:0.15rem 0 0.25rem">${h.name}</h3>
+            <p class="popup-summary" style="margin:0 0 0.35rem;font-weight:600">${h.distance} RT · +${h.gain} · ${h.driveFromCamp}</p>
+            <p class="popup-summary" style="margin:0 0 0.55rem">${h.notes}</p>
+            <div style="display:flex;gap:0.65rem;flex-wrap:wrap">
+              <a href="${atUrl}" target="_blank" rel="noopener noreferrer" class="popup-open-btn" style="text-decoration:none;background:#2d6a4f">AllTrails &#8599;</a>
+              <a href="${gmUrl}" target="_blank" rel="noopener noreferrer" class="popup-open-btn" style="text-decoration:none;background:#0d7c8a">Trailhead &#8599;</a>
+            </div>
+          </div>
+        `);
+        marker.addTo(trailLayer);
+
+        const card = document.createElement("article");
+        card.className = `spot-card ${isSaved ? "is-saved" : ""}`;
+        card.innerHTML = `
+          <div class="spot-card-top">
+            <span class="spot-badge" style="background:${TIER_META[h.tier].color}">${TIER_META[h.tier].label}</span>
+            <span class="spot-days">Stop ${h.stopNum} · ${h.dates.replace(", 2027", "")}</span>
+          </div>
+          <h3 class="spot-name">${h.name}</h3>
+          <div class="spot-area">${h.stopName} · ${h.driveFromCamp}</div>
+          <div class="stat-row">
+            <span class="stat-chip">${h.distance} RT</span>
+            <span class="stat-chip">+${h.gain}</span>
+            <span class="stat-chip">${h.lat.toFixed(3)}, ${h.lng.toFixed(3)}</span>
+          </div>
+          <p class="spot-desc">${h.notes}</p>
+          <label class="saved-toggle">
+            <input type="checkbox" ${isSaved ? "checked" : ""} />
+            Saved in AllTrails
+          </label>
+          <div class="spot-actions">
+            <button type="button" class="spot-locate">Show on Map &rarr;</button>
+            <div class="action-group">
+              <a href="${atUrl}" target="_blank" rel="noopener noreferrer" class="spot-link alltrails">AllTrails &#8599;</a>
+              <a href="${gmUrl}" target="_blank" rel="noopener noreferrer" class="spot-link gmaps">Maps &#8599;</a>
+            </div>
+          </div>
+        `;
+        card.querySelector('input[type="checkbox"]').addEventListener("change", (ev) => {
+          if (ev.target.checked) savedSet.add(h.id);
+          else savedSet.delete(h.id);
+          persistSaved(savedSet);
+          render();
+        });
+        card.querySelector(".spot-locate").addEventListener("click", () => {
+          document.getElementById("hikes-map").scrollIntoView({ behavior: "smooth", block: "center" });
+          map.flyTo([h.lat, h.lng], 11, { duration: 0.7 });
+          setTimeout(() => marker.openPopup(), 450);
+        });
+        grid.appendChild(card);
+      });
+
+      document.getElementById("pin-count").textContent = `${filtered.length} ${filtered.length === 1 ? "hike" : "hikes"}`;
+      fitVisible(filtered);
+    }
+
+    document.getElementById("fit-btn").addEventListener("click", () => {
+      fitVisible(getFiltered());
+    });
+
+    render();
+  </script>
+</body>
+</html>

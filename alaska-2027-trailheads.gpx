@@ -1,0 +1,548 @@
+<?xml version="1.0" encoding="utf-8"?>
+<gpx xmlns="http://www.topografix.com/GPX/1/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="1.1" creator="Erik's Travel Atlas — Alaska 2027 Hike Guide" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd">
+  <metadata>
+    <name>Alaska &amp; Canada 2027 — Campgrounds &amp; Day-Hike Trailheads</name>
+    <desc>15 basecamp stops and 45 curated day-hike trailheads for June 11 – July 30, 2027 (2019 Toyota RAV4 Adventure).</desc>
+    <time>2026-12-29T15:45:00Z</time>
+  </metadata>
+  <wpt lat="47.2397" lon="-95.2075">
+    <name>CAMP 01: Itasca State Park (Park Rapids, MN)</name>
+    <desc>Itasca State Park, MN | Jun 11–12, 2027 (1n) | MN DNR 120-day window (opens Feb 11, 8:00 AM CST)</desc>
+    <type>Campground</type>
+    <sym>Campground</sym>
+    <link href="https://www.google.com/maps/search/?api=1&amp;query=47.2397,-95.2075">
+      <text>Google Maps</text>
+    </link>
+  </wpt>
+  <wpt lat="47.2397" lon="-95.2075">
+    <name>TH: Mississippi Headwaters &amp; Brower Trail Loop</name>
+    <desc>Moderate (4–9 mi) | 4.5 mi RT | +220 ft | Stop 1: Itasca State Park, MN (Jun 11–12, 2027) | 5 min from camp | Easy warm-up past the Mississippi headwaters and old-growth red &amp; white pines.</desc>
+    <type>Trailhead</type>
+    <sym>Trail Head</sym>
+    <link href="https://www.alltrails.com/search?q=Brower+Trail+Itasca+State+Park">
+      <text>Search on AllTrails</text>
+    </link>
+  </wpt>
+  <wpt lat="47.2130" lon="-95.1972">
+    <name>TH: Dr. Roberts Nature Trail</name>
+    <desc>Easy / Warm-Up | 2.0 mi RT | +100 ft | Stop 1: Itasca State Park, MN (Jun 11–12, 2027) | 10 min from camp (Douglas Lodge) | Short leg-stretcher after the Day 1 drive from Milwaukee.</desc>
+    <type>Trailhead</type>
+    <sym>Trail Head</sym>
+    <link href="https://www.alltrails.com/search?q=Dr+Roberts+Trail+Itasca+State+Park">
+      <text>Search on AllTrails</text>
+    </link>
+  </wpt>
+  <wpt lat="53.0328" lon="-119.2448">
+    <name>CAMP 02: Robson River Campground</name>
+    <desc>Mount Robson Provincial Park, BC | Jun 14–17, 2027 (3n) | BC Parks 3-mo rolling (opens Mar 14, 9:00 AM CDT)</desc>
+    <type>Campground</type>
+    <sym>Campground</sym>
+    <link href="https://www.google.com/maps/search/?api=1&amp;query=53.0328,-119.2448">
+      <text>Google Maps</text>
+    </link>
+  </wpt>
+  <wpt lat="53.0309" lon="-119.2055">
+    <name>TH: Overlander Falls Trail</name>
+    <desc>Easy / Warm-Up | 1.2 mi RT | +130 ft | Stop 2: Mount Robson Provincial Park, BC (Jun 14–17, 2027) | 3 min E on Hwy 16 | Quick arrival-evening stroll to a roaring Fraser River waterfall.</desc>
+    <type>Trailhead</type>
+    <sym>Trail Head</sym>
+    <link href="https://www.alltrails.com/search?q=Overlander+Falls+Mount+Robson">
+      <text>Search on AllTrails</text>
+    </link>
+  </wpt>
+  <wpt lat="53.0378" lon="-119.2286">
+    <name>TH: Kinney Lake Trail (Berg Lake Section 1)</name>
+    <desc>Moderate (4–9 mi) | 5.6 mi RT | +500 ft | Stop 2: Mount Robson Provincial Park, BC (Jun 14–17, 2027) | 2 min from camp | Typically snow-free by mid-June; turquoise glacial lake beneath Mt. Robson's west face.</desc>
+    <type>Trailhead</type>
+    <sym>Trail Head</sym>
+    <link href="https://www.alltrails.com/search?q=Kinney+Lake+Trail+Mount+Robson">
+      <text>Search on AllTrails</text>
+    </link>
+  </wpt>
+  <wpt lat="53.0378" lon="-119.2286">
+    <name>TH: White Falls / Valley of a Thousand Falls (Berg Lake Day Hike)</name>
+    <desc>Big Day (10–18 mi / Big Vert) | 11.0 mi RT | +1,700 ft | Stop 2: Mount Robson Provincial Park, BC (Jun 14–17, 2027) | 2 min from camp | No permit required for day hiking. Early start; turn around at White Falls if tired or check snow conditions past Emperor Falls.</desc>
+    <type>Trailhead</type>
+    <sym>Trail Head</sym>
+    <link href="https://www.alltrails.com/search?q=Berg+Lake+Trail+Mount+Robson">
+      <text>Search on AllTrails</text>
+    </link>
+  </wpt>
+  <wpt lat="55.1971" lon="-127.6885">
+    <name>CAMP 03: Seeley Lake Provincial Park</name>
+    <desc>Seeley Lake Provincial Park, BC | Jun 17–19, 2027 (2n) | First-come, first-served (no reservation)</desc>
+    <type>Campground</type>
+    <sym>Campground</sym>
+    <link href="https://www.google.com/maps/search/?api=1&amp;query=55.1971,-127.6885">
+      <text>Google Maps</text>
+    </link>
+  </wpt>
+  <wpt lat="53.7647" lon="-121.2278">
+    <name>TH: Ancient Forest / Chun T'oh Whudujut Trail</name>
+    <desc>Easy / Warm-Up | 1.9 mi RT | +150 ft | Stop 3: Seeley Lake Provincial Park, BC (Jun 17–19, 2027) | En route on Hwy 16 (1 hr E of Prince George) | Rare inland temperate rainforest with 1,000-year-old western redcedars; great drive-day break between Mt. Robson and Seeley Lake.</desc>
+    <type>Trailhead</type>
+    <sym>Trail Head</sym>
+    <link href="https://www.alltrails.com/search?q=Ancient+Forest+Chun+T%27oh+Whudujut">
+      <text>Search on AllTrails</text>
+    </link>
+  </wpt>
+  <wpt lat="55.1971" lon="-127.6885">
+    <name>TH: Seeley Lake Nature Trail</name>
+    <desc>Easy / Warm-Up | 1.0 mi RT | +80 ft | Stop 3: Seeley Lake Provincial Park, BC (Jun 17–19, 2027) | Walk from camp | Quiet lakeside forest walk right out of the campground.</desc>
+    <type>Trailhead</type>
+    <sym>Trail Head</sym>
+    <link href="https://www.alltrails.com/search?q=Seeley+Lake+Trail+British+Columbia">
+      <text>Search on AllTrails</text>
+    </link>
+  </wpt>
+  <wpt lat="55.2367" lon="-127.5810">
+    <name>TH: Mission Point / Rocher Déboulé Foothills</name>
+    <desc>Moderate (4–9 mi) | 4.5 mi RT | +1,450 ft | Stop 3: Seeley Lake Provincial Park, BC (Jun 17–19, 2027) | 15 min near New Hazelton | Steady forest climb with Skeena Valley views; carry bear spray.</desc>
+    <type>Trailhead</type>
+    <sym>Trail Head</sym>
+    <link href="https://www.alltrails.com/search?q=Mission+Point+New+Hazelton">
+      <text>Search on AllTrails</text>
+    </link>
+  </wpt>
+  <wpt lat="59.3736" lon="-129.0825">
+    <name>CAMP 04: Tā Ch’ilā PP (Boya Lake)</name>
+    <desc>Tā Ch’ilā Provincial Park (Boya Lake), BC | Jun 19–21, 2027 (2n) | BC Parks 3-mo rolling (opens Mar 19, 9:00 AM CDT) + FCFS</desc>
+    <type>Campground</type>
+    <sym>Campground</sym>
+    <link href="https://www.google.com/maps/search/?api=1&amp;query=59.3736,-129.0825">
+      <text>Google Maps</text>
+    </link>
+  </wpt>
+  <wpt lat="59.3736" lon="-129.0825">
+    <name>TH: Boya Lake Lakeshore &amp; Beaver Lodge Trails</name>
+    <desc>Easy / Warm-Up | 4.5 mi RT | +250 ft | Stop 4: Tā Ch’ilā Provincial Park (Boya Lake), BC (Jun 19–21, 2027) | Walk from camp | Great recovery/paddle day halfway up the Stewart-Cassiar Hwy; crystal-clear turquoise lake and beaver ponds.</desc>
+    <type>Trailhead</type>
+    <sym>Trail Head</sym>
+    <link href="https://www.alltrails.com/search?q=Boya+Lake+Trail+British+Columbia">
+      <text>Search on AllTrails</text>
+    </link>
+  </wpt>
+  <wpt lat="60.7207" lon="-135.0531">
+    <name>CAMP 05: Whitehorse (hotel / local CG)</name>
+    <desc>Whitehorse, YT (Summer Solstice) | Jun 21–23, 2027 (2n) | Book anytime (download AllTrails offline maps here!)</desc>
+    <type>Campground</type>
+    <sym>Campground</sym>
+    <link href="https://www.google.com/maps/search/?api=1&amp;query=60.7207,-135.0531">
+      <text>Google Maps</text>
+    </link>
+  </wpt>
+  <wpt lat="60.6644" lon="-135.0297">
+    <name>TH: Miles Canyon &amp; Yukon River Loop</name>
+    <desc>Moderate (4–9 mi) | 4.8 mi RT | +400 ft | Stop 5: Whitehorse, YT (Summer Solstice) (Jun 21–23, 2027) | 10 min S of downtown | Suspension bridge over emerald basalt canyon and historic Canyon City ruins. Gorgeous in late Solstice evening light.</desc>
+    <type>Trailhead</type>
+    <sym>Trail Head</sym>
+    <link href="https://www.alltrails.com/search?q=Miles+Canyon+Loop+Whitehorse">
+      <text>Search on AllTrails</text>
+    </link>
+  </wpt>
+  <wpt lat="60.6922" lon="-134.8639">
+    <name>TH: Grey Mountain Ridge Trail</name>
+    <desc>Moderate (4–9 mi) | 7.5 mi RT | +1,800 ft | Stop 5: Whitehorse, YT (Summer Solstice) (Jun 21–23, 2027) | 20 min E of downtown | Sweeping alpine ridge overlooking Whitehorse. RAV4 handles the lower viewpoint road; park before the rough tower track.</desc>
+    <type>Trailhead</type>
+    <sym>Trail Head</sym>
+    <link href="https://www.alltrails.com/search?q=Grey+Mountain+Trail+Whitehorse">
+      <text>Search on AllTrails</text>
+    </link>
+  </wpt>
+  <wpt lat="60.5785" lon="-137.2161">
+    <name>CAMP 06: Kathleen Lake Campground</name>
+    <desc>Kathleen Lake — Kluane NP, YT | Jun 23–27, 2027 (4n) | Parks Canada 2027 opens Jan 13, 9:00 AM CST (Sites 20–39 + FCFS)</desc>
+    <type>Campground</type>
+    <sym>Campground</sym>
+    <link href="https://www.google.com/maps/search/?api=1&amp;query=60.5785,-137.2161">
+      <text>Google Maps</text>
+    </link>
+  </wpt>
+  <wpt lat="60.3408" lon="-137.0439">
+    <name>TH: St. Elias Lake Trail</name>
+    <desc>Easy / Warm-Up | 4.8 mi RT | +400 ft | Stop 6: Kathleen Lake — Kluane NP, YT (Jun 23–27, 2027) | 25 min S on Haines Hwy | Gentle forest walk to a quiet alpine lake; great bear-aware warm-up on arrival or breezy weather day.</desc>
+    <type>Trailhead</type>
+    <sym>Trail Head</sym>
+    <link href="https://www.alltrails.com/search?q=St+Elias+Lake+Trail+Kluane">
+      <text>Search on AllTrails</text>
+    </link>
+  </wpt>
+  <wpt lat="60.7033" lon="-137.4606">
+    <name>TH: Auriol Trail Loop</name>
+    <desc>Moderate (4–9 mi) | 9.3 mi RT | +1,300 ft | Stop 6: Kathleen Lake — Kluane NP, YT (Jun 23–27, 2027) | 15 min N on Haines Hwy | Classic sub-alpine bench loop with wildflowers and big Auriol Range views; prime grizzly habitat — carry bear spray.</desc>
+    <type>Trailhead</type>
+    <sym>Trail Head</sym>
+    <link href="https://www.alltrails.com/search?q=Auriol+Trail+Kluane">
+      <text>Search on AllTrails</text>
+    </link>
+  </wpt>
+  <wpt lat="60.5836" lon="-137.2186">
+    <name>TH: King's Throne Trail (Seat / optional Summit)</name>
+    <desc>Big Day (10–18 mi / Big Vert) | 6.2–9.5 mi RT | +1,800–3,500 ft | Stop 6: Kathleen Lake — Kluane NP, YT (Jun 23–27, 2027) | Walk from Kathleen Lake CG | Iconic steep glacial amphitheater overlooking turquoise Kathleen Lake. Turn around at the 'Seat' or push to the summit.</desc>
+    <type>Trailhead</type>
+    <sym>Trail Head</sym>
+    <link href="https://www.alltrails.com/search?q=Kings+Throne+Trail+Kluane">
+      <text>Search on AllTrails</text>
+    </link>
+  </wpt>
+  <wpt lat="61.0169" lon="-138.5186">
+    <name>TH: Sheep Creek Trail (Tachal Dhal)</name>
+    <desc>Moderate (4–9 mi) | 7.5 mi RT | +2,100 ft | Stop 6: Kathleen Lake — Kluane NP, YT (Jun 23–27, 2027) | 1 hr N on Alaska Hwy (ideal on Jun 27 drive to AK) | Windy climb with huge Slims River valley &amp; Kluane Lake vistas; frequent Dall sheep sightings.</desc>
+    <type>Trailhead</type>
+    <sym>Trail Head</sym>
+    <link href="https://www.alltrails.com/search?q=Sheep+Creek+Trail+Kluane">
+      <text>Search on AllTrails</text>
+    </link>
+  </wpt>
+  <wpt lat="62.5303" lon="-143.2583">
+    <name>CAMP 07: Kendesnii CG (Nabesna Rd Mile 28)</name>
+    <desc>Kendesnii CG — Wrangell-St. Elias, AK | Jun 27–Jul 1, 2027 (4n) | Free · First-come, first-served (10 sites)</desc>
+    <type>Campground</type>
+    <sym>Campground</sym>
+    <link href="https://www.google.com/maps/search/?api=1&amp;query=62.5303,-143.2583">
+      <text>Google Maps</text>
+    </link>
+  </wpt>
+  <wpt lat="62.5892" lon="-143.5247">
+    <name>TH: Caribou Creek Trail</name>
+    <desc>Moderate (4–9 mi) | 6.0 mi RT | +1,050 ft | Stop 7: Kendesnii CG — Wrangell-St. Elias, AK (Jun 27–Jul 1, 2027) | 15 min W at Mile 19 (no creek crossings) | Accessible tundra/spruce hike with shallow creek hops and Mt. Sanford / Mt. Wrangell views.</desc>
+    <type>Trailhead</type>
+    <sym>Trail Head</sym>
+    <link href="https://www.alltrails.com/search?q=Caribou+Creek+Trail+Wrangell+St+Elias">
+      <text>Search on AllTrails</text>
+    </link>
+  </wpt>
+  <wpt lat="62.5214" lon="-143.2189">
+    <name>TH: Trail Creek Route (Out-and-Back)</name>
+    <desc>Moderate (4–9 mi) | 6.0–12.0 mi RT | +1,200–2,500 ft | Stop 7: Kendesnii CG — Wrangell-St. Elias, AK (Jun 27–Jul 1, 2027) | 5 min E at Mile 29.8 | Unmaintained gravel-bar drainage route — turn around whenever you want. Bring water shoes; streams rise on warm afternoons.</desc>
+    <type>Trailhead</type>
+    <sym>Trail Head</sym>
+    <link href="https://www.alltrails.com/search?q=Trail+Creek+Wrangell+St+Elias">
+      <text>Search on AllTrails</text>
+    </link>
+  </wpt>
+  <wpt lat="62.4447" lon="-143.1333">
+    <name>TH: Skookum Volcano Trail</name>
+    <desc>Big Day (10–18 mi / Big Vert) | 5.2–8.0 mi RT | +1,800–2,800 ft | Stop 7: Kendesnii CG — Wrangell-St. Elias, AK (Jun 27–Jul 1, 2027) | 25 min E at Mile 36.8 | Eroded extinct volcano with Dall sheep &amp; big views. Check Trail Creek &amp; Lost Creek water depth at the Slana Ranger Station before crossing in a RAV4.</desc>
+    <type>Trailhead</type>
+    <sym>Trail Head</sym>
+    <link href="https://www.alltrails.com/search?q=Skookum+Volcano+Trail+Wrangell+St+Elias">
+      <text>Search on AllTrails</text>
+    </link>
+  </wpt>
+  <wpt lat="62.3931" lon="-143.0058">
+    <name>TH: Rambler Mine Trail</name>
+    <desc>Easy / Warm-Up | 1.8 mi RT | +500 ft | Stop 7: Kendesnii CG — Wrangell-St. Elias, AK (Jun 27–Jul 1, 2027) | 35 min E at Mile 42 (end of road) | Historic 1940s gold mine overlook above the Nabesna River valley; creek levels permitting for RAV4 access.</desc>
+    <type>Trailhead</type>
+    <sym>Trail Head</sym>
+    <link href="https://www.alltrails.com/search?q=Rambler+Mine+Trail+Nabesna">
+      <text>Search on AllTrails</text>
+    </link>
+  </wpt>
+  <wpt lat="59.3359" lon="-135.5618">
+    <name>CAMP 08: Chilkoot Lake SRS (+ Million Dollar Falls en route)</name>
+    <desc>Chilkoot Lake SRS — Haines, AK | Jul 2–6, 2027 (5n) | First-come, first-served (32 sites) + AMHS ferry departure Jul 5/6</desc>
+    <type>Campground</type>
+    <sym>Campground</sym>
+    <link href="https://www.google.com/maps/search/?api=1&amp;query=59.3359,-135.5618">
+      <text>Google Maps</text>
+    </link>
+  </wpt>
+  <wpt lat="59.2225" lon="-135.4192">
+    <name>TH: Battery Point Trail</name>
+    <desc>Easy / Warm-Up | 3.7 mi RT | +180 ft | Stop 8: Chilkoot Lake SRS — Haines, AK (Jul 2–6, 2027) | 20 min (end of Beach Rd) | Coastal temperate rainforest ending at a beach on Chilkoot Inlet; watch for whales and sea lions.</desc>
+    <type>Trailhead</type>
+    <sym>Trail Head</sym>
+    <link href="https://www.alltrails.com/search?q=Battery+Point+Trail+Haines">
+      <text>Search on AllTrails</text>
+    </link>
+  </wpt>
+  <wpt lat="59.1972" lon="-135.4508">
+    <name>TH: Mount Riley Trail (Mud Bay Rd)</name>
+    <desc>Moderate (4–9 mi) | 5.5 mi RT | +1,850 ft | Stop 8: Chilkoot Lake SRS — Haines, AK (Jul 2–6, 2027) | 25 min S on Mud Bay Rd | 360-degree glacier, inlet, and Lynn Canal summit views; best bang-for-effort hike in Haines.</desc>
+    <type>Trailhead</type>
+    <sym>Trail Head</sym>
+    <link href="https://www.alltrails.com/search?q=Mount+Riley+Trail+Haines">
+      <text>Search on AllTrails</text>
+    </link>
+  </wpt>
+  <wpt lat="59.2478" lon="-135.4750">
+    <name>TH: Mount Ripinski Trail (Skyline TH)</name>
+    <desc>Big Day (10–18 mi / Big Vert) | 8.0–11.2 mi RT | +3,250–3,900 ft | Stop 8: Chilkoot Lake SRS — Haines, AK (Jul 2–6, 2027) | 15 min from camp | Strenuous alpine ridge above Haines. Skyline TH is the smoothest ascent; extend to 7-Mile Saddle for an 11-mi day.</desc>
+    <type>Trailhead</type>
+    <sym>Trail Head</sym>
+    <link href="https://www.alltrails.com/search?q=Mount+Ripinski+Trail+Haines">
+      <text>Search on AllTrails</text>
+    </link>
+  </wpt>
+  <wpt lat="59.1511" lon="-135.3519">
+    <name>TH: Seduction Point (Ayiklutu) Trail</name>
+    <desc>Big Day (10–18 mi / Big Vert) | 7.0–14.0 mi RT | +1,250 ft | Stop 8: Chilkoot Lake SRS — Haines, AK (Jul 2–6, 2027) | 30 min S in Chilkat State Park | Rainforest + pocket beaches facing Davidson Glacier. Check tide tables — pinch points flood at extreme high tide. Turn around at any cove.</desc>
+    <type>Trailhead</type>
+    <sym>Trail Head</sym>
+    <link href="https://www.alltrails.com/search?q=Seduction+Point+Trail+Haines">
+      <text>Search on AllTrails</text>
+    </link>
+  </wpt>
+  <wpt lat="55.3421" lon="-131.6478">
+    <name>CAMP 09: Staying with friends (Jul 7–14 + 2n ferry)</name>
+    <desc>Ketchikan, AK | Jul 7–16, 2027 (9n) | AMHS ferry tickets open late Jan / mid-Feb 2027</desc>
+    <type>Campground</type>
+    <sym>Campground</sym>
+    <link href="https://www.google.com/maps/search/?api=1&amp;query=55.3421,-131.6478">
+      <text>Google Maps</text>
+    </link>
+  </wpt>
+  <wpt lat="55.3492" lon="-131.6531">
+    <name>TH: Rainbird Trail</name>
+    <desc>Easy / Warm-Up | 2.6 mi RT | +450 ft | Stop 9: Ketchikan, AK (Jul 7–16, 2027) | 5 min from downtown | Lush Tongass mossy boardwalks &amp; Tongass Narrows overlooks right above town.</desc>
+    <type>Trailhead</type>
+    <sym>Trail Head</sym>
+    <link href="https://www.alltrails.com/search?q=Rainbird+Trail+Ketchikan">
+      <text>Search on AllTrails</text>
+    </link>
+  </wpt>
+  <wpt lat="55.3672" lon="-131.6947">
+    <name>TH: Carlanna Lake Trail</name>
+    <desc>Moderate (4–9 mi) | 3.2 mi RT | +850 ft | Stop 9: Ketchikan, AK (Jul 7–16, 2027) | 10 min N of downtown | Quiet, less-crowded lake trail tucked into the coastal rainforest.</desc>
+    <type>Trailhead</type>
+    <sym>Trail Head</sym>
+    <link href="https://www.alltrails.com/search?q=Carlanna+Lake+Trail+Ketchikan">
+      <text>Search on AllTrails</text>
+    </link>
+  </wpt>
+  <wpt lat="55.4094" lon="-131.7161">
+    <name>TH: Perseverance Lake Trail (Ward Lake)</name>
+    <desc>Moderate (4–9 mi) | 4.6 mi RT | +750 ft | Stop 9: Ketchikan, AK (Jul 7–16, 2027) | 15 min N near Ward Lake | Boardwalk and forest climb to a serene alpine lake; great rainy-day Tongass pick.</desc>
+    <type>Trailhead</type>
+    <sym>Trail Head</sym>
+    <link href="https://www.alltrails.com/search?q=Perseverance+Lake+Trail+Ketchikan">
+      <text>Search on AllTrails</text>
+    </link>
+  </wpt>
+  <wpt lat="55.3458" lon="-131.6292">
+    <name>TH: Deer Mountain Trail (Summit / John Mtn Ridge)</name>
+    <desc>Big Day (10–18 mi / Big Vert) | 6.0–10.0 mi RT | +2,700–3,400 ft | Stop 9: Ketchikan, AK (Jul 7–16, 2027) | 5 min from downtown | Classic steep Ketchikan climb with island/fjord views. Push along the ridge toward John Mountain on a clear day.</desc>
+    <type>Trailhead</type>
+    <sym>Trail Head</sym>
+    <link href="https://www.alltrails.com/search?q=Deer+Mountain+Trail+Ketchikan">
+      <text>Search on AllTrails</text>
+    </link>
+  </wpt>
+  <wpt lat="48.6897" lon="-121.0942">
+    <name>CAMP 10: Colonial Creek Campgrounds</name>
+    <desc>Colonial Creek CG — North Cascades NP, WA | Jul 16–19, 2027 (3n) | Recreation.gov 6-mo drop (opens Sat Jan 16, 9:00 AM CST)</desc>
+    <type>Campground</type>
+    <sym>Campground</sym>
+    <link href="https://www.google.com/maps/search/?api=1&amp;query=48.6897,-121.0942">
+      <text>Google Maps</text>
+    </link>
+  </wpt>
+  <wpt lat="48.6897" lon="-121.0942">
+    <name>TH: Thunder Knob Trail</name>
+    <desc>Easy / Warm-Up | 3.6 mi RT | +675 ft | Stop 10: Colonial Creek CG — North Cascades NP, WA (Jul 16–19, 2027) | Walk from camp | Perfect Friday-afternoon stretch after getting off the ferry in Bellingham — turquoise Diablo Lake overlook.</desc>
+    <type>Trailhead</type>
+    <sym>Trail Head</sym>
+    <link href="https://www.alltrails.com/search?q=Thunder+Knob+Trail+North+Cascades">
+      <text>Search on AllTrails</text>
+    </link>
+  </wpt>
+  <wpt lat="48.5147" lon="-120.6744">
+    <name>TH: Blue Lake Trail</name>
+    <desc>Moderate (4–9 mi) | 4.4 mi RT | +1,050 ft | Stop 10: Colonial Creek CG — North Cascades NP, WA (Jul 16–19, 2027) | 45 min E on Hwy 20 near Washington Pass | Crystal alpine tarn framed by Liberty Bell spires; great morning hike before heading south toward Oregon.</desc>
+    <type>Trailhead</type>
+    <sym>Trail Head</sym>
+    <link href="https://www.alltrails.com/search?q=Blue+Lake+Trail+North+Cascades">
+      <text>Search on AllTrails</text>
+    </link>
+  </wpt>
+  <wpt lat="48.5175" lon="-120.7353">
+    <name>TH: Maple Pass Loop</name>
+    <desc>Moderate (4–9 mi) | 7.2 mi RT | +2,150 ft | Stop 10: Colonial Creek CG — North Cascades NP, WA (Jul 16–19, 2027) | 35 min E at Rainy Pass | Hike counter-clockwise for continuous ridge vistas over Lake Ann. Northwest Forest Pass or America the Beautiful Pass needed.</desc>
+    <type>Trailhead</type>
+    <sym>Trail Head</sym>
+    <link href="https://www.alltrails.com/search?q=Maple+Pass+Loop+North+Cascades">
+      <text>Search on AllTrails</text>
+    </link>
+  </wpt>
+  <wpt lat="48.4658" lon="-121.0603">
+    <name>TH: Cascade Pass &amp; Sahale Arm</name>
+    <desc>Big Day (10–18 mi / Big Vert) | 12.0 mi RT | +4,000 ft | Stop 10: Colonial Creek CG — North Cascades NP, WA (Jul 16–19, 2027) | 1 hr 15 min via Marblemount | World-class high-alpine hike with marmots &amp; mountain goats. Gravel Cascade River Rd is RAV4-friendly; arrive before 7 AM for parking.</desc>
+    <type>Trailhead</type>
+    <sym>Trail Head</sym>
+    <link href="https://www.alltrails.com/search?q=Cascade+Pass+Sahale+Arm">
+      <text>Search on AllTrails</text>
+    </link>
+  </wpt>
+  <wpt lat="44.1872" lon="-122.0942">
+    <name>CAMP 11: Paradise Campground (Willamette NF, ~1 hr E of Eugene)</name>
+    <desc>Paradise CG — McKenzie Bridge / Eugene, OR | Jul 19–23, 2027 (4n) | Recreation.gov 6-mo drop (opens Tue Jan 19, 9:00 AM CST)</desc>
+    <type>Campground</type>
+    <sym>Campground</sym>
+    <link href="https://www.google.com/maps/search/?api=1&amp;query=44.1872,-122.0942">
+      <text>Google Maps</text>
+    </link>
+  </wpt>
+  <wpt lat="44.1656" lon="-121.9281">
+    <name>TH: Proxy Falls Loop</name>
+    <desc>Easy / Warm-Up | 1.6 mi RT | +200 ft | Stop 11: Paradise CG — McKenzie Bridge / Eugene, OR (Jul 19–23, 2027) | 15 min E on Hwy 242 | Lava field walk to a dramatic 226-ft curtain waterfall off scenic McKenzie Pass (Hwy 242 opens mid-June).</desc>
+    <type>Trailhead</type>
+    <sym>Trail Head</sym>
+    <link href="https://www.alltrails.com/search?q=Proxy+Falls+Loop+Oregon">
+      <text>Search on AllTrails</text>
+    </link>
+  </wpt>
+  <wpt lat="43.9875" lon="-123.0956">
+    <name>TH: Spencer Butte Trail (South Eugene)</name>
+    <desc>Easy / Warm-Up | 2.0 mi RT | +700 ft | Stop 11: Paradise CG — McKenzie Bridge / Eugene, OR (Jul 19–23, 2027) | 1 hr W in South Eugene | Short, punchy climb with 360-degree Willamette Valley &amp; Cascade views — easy add-on when visiting Eugene.</desc>
+    <type>Trailhead</type>
+    <sym>Trail Head</sym>
+    <link href="https://www.alltrails.com/search?q=Spencer+Butte+Trail+Eugene+Oregon">
+      <text>Search on AllTrails</text>
+    </link>
+  </wpt>
+  <wpt lat="44.2869" lon="-122.0233">
+    <name>TH: Tamolitch Blue Pool (McKenzie River Trail)</name>
+    <desc>Moderate (4–9 mi) | 4.0 mi RT | +350 ft | Stop 11: Paradise CG — McKenzie Bridge / Eugene, OR (Jul 19–23, 2027) | 20 min N on Hwy 126 | Mesmerizing 37°F turquoise pool where the McKenzie River re-emerges from underground lava tubes.</desc>
+    <type>Trailhead</type>
+    <sym>Trail Head</sym>
+    <link href="https://www.alltrails.com/search?q=Tamolitch+Blue+Pool+Oregon">
+      <text>Search on AllTrails</text>
+    </link>
+  </wpt>
+  <wpt lat="44.8778" lon="-122.6553">
+    <name>TH: Trail of Ten Falls (Silver Falls State Park)</name>
+    <desc>Moderate (4–9 mi) | 7.8 mi RT | +1,100 ft | Stop 11: Paradise CG — McKenzie Bridge / Eugene, OR (Jul 19–23, 2027) | 1 hr 30 min NW (ideal en route from North Cascades on Jul 19) | Oregon's premier canyon waterfall loop — walk directly behind four thundering waterfalls.</desc>
+    <type>Trailhead</type>
+    <sym>Trail Head</sym>
+    <link href="https://www.alltrails.com/search?q=Trail+of+Ten+Falls+Silver+Falls">
+      <text>Search on AllTrails</text>
+    </link>
+  </wpt>
+  <wpt lat="44.3600" lon="-121.9953">
+    <name>TH: McKenzie River Trail: Clear Lake → Sahalie &amp; Koosah Falls → Blue Pool</name>
+    <desc>Big Day (10–18 mi / Big Vert) | 9.5–12.0 mi RT | +900 ft | Stop 11: Paradise CG — McKenzie Bridge / Eugene, OR (Jul 19–23, 2027) | 25 min N on Hwy 126 | Lush old-growth Douglas firs, two huge waterfalls, lava flows, and turquoise rapids right near camp.</desc>
+    <type>Trailhead</type>
+    <sym>Trail Head</sym>
+    <link href="https://www.alltrails.com/search?q=McKenzie+River+Trail+Sahalie+Falls">
+      <text>Search on AllTrails</text>
+    </link>
+  </wpt>
+  <wpt lat="44.0369" lon="-121.7664">
+    <name>TH: South Sister Summit (Devils Lake TH)</name>
+    <desc>Big Day (10–18 mi / Big Vert) | 11.6 mi RT | +4,900 ft | Stop 11: Paradise CG — McKenzie Bridge / Eugene, OR (Jul 19–23, 2027) | 1 hr 15 min E via Hwy 242 / Sisters | Oregon's 3rd-highest peak (10,358 ft). Requires a Central Cascades Wilderness Day-Use Permit on Recreation.gov (released 10 days &amp; 2 days ahead).</desc>
+    <type>Trailhead</type>
+    <sym>Trail Head</sym>
+    <link href="https://www.alltrails.com/search?q=South+Sister+Summit+Trail+Oregon">
+      <text>Search on AllTrails</text>
+    </link>
+  </wpt>
+  <wpt lat="44.2442" lon="-115.0594">
+    <name>CAMP 12: Stanley Lake Campground (Sawtooth NRA)</name>
+    <desc>Stanley Lake CG — Sawtooth Mountains, ID | Jul 23–24, 2027 (1n) | Recreation.gov 6-mo drop (opens Sat Jan 23, 9:00 AM CST)</desc>
+    <type>Campground</type>
+    <sym>Campground</sym>
+    <link href="https://www.google.com/maps/search/?api=1&amp;query=44.2442,-115.0594">
+      <text>Google Maps</text>
+    </link>
+  </wpt>
+  <wpt lat="44.2439" lon="-115.0606">
+    <name>TH: Stanley Lake Creek &amp; Lady Face Falls</name>
+    <desc>Moderate (4–9 mi) | 4.5 mi RT | +450 ft | Stop 12: Stanley Lake CG — Sawtooth Mountains, ID (Jul 23–24, 2027) | Walk from camp | Jagged McGown Peak reflections and a scenic waterfall right out of camp — ideal evening or morning leg-stretcher.</desc>
+    <type>Trailhead</type>
+    <sym>Trail Head</sym>
+    <link href="https://www.alltrails.com/search?q=Stanley+Lake+Creek+Falls+Idaho">
+      <text>Search on AllTrails</text>
+    </link>
+  </wpt>
+  <wpt lat="44.2194" lon="-115.0253">
+    <name>TH: Sawtooth Lake via Iron Creek</name>
+    <desc>Big Day (10–18 mi / Big Vert) | 10.0 mi RT | +1,850 ft | Stop 12: Stanley Lake CG — Sawtooth Mountains, ID (Jul 23–24, 2027) | 10 min from camp | One of Idaho's premier alpine lakes beneath Mt. Regan — doable as an early-morning big hike before the 5-hr drive to Bozeman.</desc>
+    <type>Trailhead</type>
+    <sym>Trail Head</sym>
+    <link href="https://www.alltrails.com/search?q=Sawtooth+Lake+Iron+Creek+Trail">
+      <text>Search on AllTrails</text>
+    </link>
+  </wpt>
+  <wpt lat="45.8816" lon="-110.8802">
+    <name>CAMP 13: Battle Ridge Campground (Bridger Range)</name>
+    <desc>Battle Ridge CG — Bozeman, MT | Jul 24–26, 2027 (2n) | First-come, first-served</desc>
+    <type>Campground</type>
+    <sym>Campground</sym>
+    <link href="https://www.google.com/maps/search/?api=1&amp;query=45.8816,-110.8802">
+      <text>Google Maps</text>
+    </link>
+  </wpt>
+  <wpt lat="45.9056" lon="-110.9553">
+    <name>TH: Sacagawea Peak via Fairy Lake</name>
+    <desc>Moderate (4–9 mi) | 4.2 mi RT | +1,950 ft | Stop 13: Battle Ridge CG — Bozeman, MT (Jul 24–26, 2027) | 15 min (Fairy Lake Rd) | High point of the Bridger Range with mountain goats and 360-degree Montana views. Rough final miles on Fairy Lake Rd — take it slow in the RAV4.</desc>
+    <type>Trailhead</type>
+    <sym>Trail Head</sym>
+    <link href="https://www.alltrails.com/search?q=Sacagawea+Peak+Fairy+Lake">
+      <text>Search on AllTrails</text>
+    </link>
+  </wpt>
+  <wpt lat="45.9056" lon="-110.9553">
+    <name>TH: Hardscrabble Peak (Bridger Ridge Extension)</name>
+    <desc>Big Day (10–18 mi / Big Vert) | 8.5 mi RT | +2,800 ft | Stop 13: Battle Ridge CG — Bozeman, MT (Jul 24–26, 2027) | 15 min (Fairy Lake TH) | Dramatic knife-edge alpine ridge continuation north from Fairy Lake.</desc>
+    <type>Trailhead</type>
+    <sym>Trail Head</sym>
+    <link href="https://www.alltrails.com/search?q=Hardscrabble+Peak+Bozeman">
+      <text>Search on AllTrails</text>
+    </link>
+  </wpt>
+  <wpt lat="44.4275" lon="-104.4239">
+    <name>CAMP 14: Reuter Campground (Black Hills NF)</name>
+    <desc>Reuter CG — Sundance / Black Hills, WY &amp; SD | Jul 26–29, 2027 (3n) | Recreation.gov 6-mo drop (opens Tue Jan 26, 9:00 AM CST) + FCFS</desc>
+    <type>Campground</type>
+    <sym>Campground</sym>
+    <link href="https://www.google.com/maps/search/?api=1&amp;query=44.4275,-104.4239">
+      <text>Google Maps</text>
+    </link>
+  </wpt>
+  <wpt lat="44.5903" lon="-104.7150">
+    <name>TH: Devils Tower — Tower Trail &amp; Red Beds Loop</name>
+    <desc>Easy / Warm-Up | 1.3–4.3 mi RT | +150–650 ft | Stop 14: Reuter CG — Sundance / Black Hills, WY &amp; SD (Jul 26–29, 2027) | 30 min NW | Pair the paved Tower Trail right beneath the monolith with the quieter Red Beds outer loop for solitude and views.</desc>
+    <type>Trailhead</type>
+    <sym>Trail Head</sym>
+    <link href="https://www.alltrails.com/search?q=Devils+Tower+Red+Beds+Trail">
+      <text>Search on AllTrails</text>
+    </link>
+  </wpt>
+  <wpt lat="44.4275" lon="-104.4239">
+    <name>TH: Warren Peak / Bear Lodge Trails</name>
+    <desc>Moderate (4–9 mi) | 4.5 mi RT | +900 ft | Stop 14: Reuter CG — Sundance / Black Hills, WY &amp; SD (Jul 26–29, 2027) | Walk from camp | Quiet ponderosa pine forest trails right out of Reuter Campground.</desc>
+    <type>Trailhead</type>
+    <sym>Trail Head</sym>
+    <link href="https://www.alltrails.com/search?q=Warren+Peak+Sundance+Wyoming">
+      <text>Search on AllTrails</text>
+    </link>
+  </wpt>
+  <wpt lat="43.8453" lon="-103.5625">
+    <name>TH: Black Elk Peak Loop (Sylvan Lake &amp; Little Devils Tower)</name>
+    <desc>Big Day (10–18 mi / Big Vert) | 7.2–11.5 mi RT | +1,500–2,300 ft | Stop 14: Reuter CG — Sundance / Black Hills, WY &amp; SD (Jul 26–29, 2027) | 1 hr 45 min SE (Custer SP, SD) | Highest peak east of the Rockies with historic stone fire tower &amp; granite spires. Great final big-day hike of the trip!</desc>
+    <type>Trailhead</type>
+    <sym>Trail Head</sym>
+    <link href="https://www.alltrails.com/search?q=Black+Elk+Peak+Loop+South+Dakota">
+      <text>Search on AllTrails</text>
+    </link>
+  </wpt>
+  <wpt lat="43.7114" lon="-96.1917">
+    <name>CAMP 15: Blue Mounds State Park (Luverne, MN)</name>
+    <desc>Blue Mounds State Park, MN | Jul 29–30, 2027 (1n) | MN DNR 120-day window (opens Wed Mar 31, 8:00 AM CDT)</desc>
+    <type>Campground</type>
+    <sym>Campground</sym>
+    <link href="https://www.google.com/maps/search/?api=1&amp;query=43.7114,-96.1917">
+      <text>Google Maps</text>
+    </link>
+  </wpt>
+  <wpt lat="43.7114" lon="-96.1917">
+    <name>TH: Mound Trail &amp; Bison Overlook Loop</name>
+    <desc>Easy / Warm-Up | 3.8 mi RT | +150 ft | Stop 15: Blue Mounds State Park, MN (Jul 29–30, 2027) | Walk from camp | Pink Sioux quartzite cliffs, sweeping prairie sunset, and the resident bison herd — ideal victory lap before driving home to Milwaukee.</desc>
+    <type>Trailhead</type>
+    <sym>Trail Head</sym>
+    <link href="https://www.alltrails.com/search?q=Mound+Trail+Blue+Mounds+State+Park">
+      <text>Search on AllTrails</text>
+    </link>
+  </wpt>
+</gpx>

@@ -1,0 +1,2161 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx xmlns="http://www.topografix.com/GPX/1/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:wptx1="http://www.garmin.com/xmlschemas/WaypointExtension/v1" xmlns:gpxtrx="http://www.garmin.com/xmlschemas/GpxExtensions/v3" xmlns:gpxtpx="http://www.garmin.com/xmlschemas/TrackPointExtension/v1" xmlns:gpxx="http://www.garmin.com/xmlschemas/GpxExtensions/v3" xmlns:trp="http://www.garmin.com/xmlschemas/TripExtensions/v1" xmlns:adv="http://www.garmin.com/xmlschemas/AdventuresExtensions/v1" xmlns:prs="http://www.garmin.com/xmlschemas/PressureExtension/v1" xmlns:tmd="http://www.garmin.com/xmlschemas/TripMetaDataExtensions/v1" xmlns:vptm="http://www.garmin.com/xmlschemas/ViaPointTransportationModeExtensions/v1" xmlns:ctx="http://www.garmin.com/xmlschemas/CreationTimeExtension/v1" xmlns:gpxacc="http://www.garmin.com/xmlschemas/AccelerationExtension/v1" xmlns:gpxpx="http://www.garmin.com/xmlschemas/PowerExtension/v1" xmlns:vidx1="http://www.garmin.com/xmlschemas/VideoExtension/v1" creator="Garmin Desktop App" version="1.1" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd http://www.garmin.com/xmlschemas/WaypointExtension/v1 http://www8.garmin.com/xmlschemas/WaypointExtensionv1.xsd http://www.garmin.com/xmlschemas/TrackPointExtension/v1 http://www.garmin.com/xmlschemas/TrackPointExtensionv1.xsd http://www.garmin.com/xmlschemas/GpxExtensions/v3 http://www8.garmin.com/xmlschemas/GpxExtensionsv3.xsd http://www.garmin.com/xmlschemas/ActivityExtension/v1 http://www8.garmin.com/xmlschemas/ActivityExtensionv1.xsd http://www.garmin.com/xmlschemas/AdventuresExtensions/v1 http://www8.garmin.com/xmlschemas/AdventuresExtensionv1.xsd http://www.garmin.com/xmlschemas/PressureExtension/v1 http://www.garmin.com/xmlschemas/PressureExtensionv1.xsd http://www.garmin.com/xmlschemas/TripExtensions/v1 http://www.garmin.com/xmlschemas/TripExtensionsv1.xsd http://www.garmin.com/xmlschemas/TripMetaDataExtensions/v1 http://www.garmin.com/xmlschemas/TripMetaDataExtensionsv1.xsd http://www.garmin.com/xmlschemas/ViaPointTransportationModeExtensions/v1 http://www.garmin.com/xmlschemas/ViaPointTransportationModeExtensionsv1.xsd http://www.garmin.com/xmlschemas/CreationTimeExtension/v1 http://www.garmin.com/xmlschemas/CreationTimeExtensionsv1.xsd http://www.garmin.com/xmlschemas/AccelerationExtension/v1 http://www.garmin.com/xmlschemas/AccelerationExtensionv1.xsd http://www.garmin.com/xmlschemas/PowerExtension/v1 http://www.garmin.com/xmlschemas/PowerExtensionv1.xsd http://www.garmin.com/xmlschemas/VideoExtension/v1 http://www.garmin.com/xmlschemas/VideoExtensionv1.xsd">
+  <metadata>
+    <link href="http://www.garmin.com">
+      <text>Garmin International</text>
+    </link>
+    <time>2026-12-29T14:49:46.733Z</time>
+    <bounds maxlat="63.33566" maxlon="-87.89931" minlat="43.03555" minlon="-143.98766"/>
+  </metadata>
+  <wpt lat="43.04329" lon="-87.89948">
+    <name>1. N Prospect Ave, Milwaukee, WI 53202, United States</name>
+  </wpt>
+  <wpt lat="46.08251" lon="-91.49349">
+    <name>2. Hayward, Wisconsin</name>
+  </wpt>
+  <wpt lat="49.31977" lon="-96.93887">
+    <name>3. St. Malo Provincial Park</name>
+  </wpt>
+  <wpt lat="49.89953" lon="-97.14113">
+    <name>4. Winnipeg, MB, Canada</name>
+  </wpt>
+  <wpt lat="51.79044" lon="-106.41862">
+    <name>5. Blackstrap Provincial Park</name>
+  </wpt>
+  <wpt lat="53.03277" lon="-119.24477">
+    <name>6. Mount Robson Provincial Park - Robson River Campground</name>
+  </wpt>
+  <wpt lat="55.19707" lon="-127.68854">
+    <name>7. Seeley Lake Provincial Park</name>
+  </wpt>
+  <wpt lat="60.72066" lon="-135.05308">
+    <name>8. Whitehorse, YT, Canada</name>
+  </wpt>
+  <wpt lat="60.57852" lon="-137.21605">
+    <name>9. Kathleen Lake</name>
+  </wpt>
+  <wpt lat="62.53034" lon="-143.25831">
+    <name>10. Kendesnii Campground</name>
+  </wpt>
+  <wpt lat="59.33594" lon="-135.56178">
+    <name>11. Chilkoot Lake State Recreation Site</name>
+  </wpt>
+  <wpt lat="55.3421" lon="-131.64784">
+    <name>12. Ketchikan, AK, United States</name>
+  </wpt>
+  <wpt lat="53.03277" lon="-119.24477">
+    <name>13. Mount Robson Provincial Park - Robson River Campground</name>
+  </wpt>
+  <wpt lat="51.36467" lon="-114.98673">
+    <name>14. Waiparous Creek Provincial Rec Area</name>
+  </wpt>
+  <wpt lat="45.8816" lon="-110.88023">
+    <name>15. Battle Ridge Campground</name>
+  </wpt>
+  <wpt lat="44.42753" lon="-104.4239">
+    <name>16. Reuters Campground</name>
+  </wpt>
+  <wpt lat="43.04329" lon="-87.89948">
+    <name>17. N Prospect Ave, Milwaukee, WI 53202, United States</name>
+  </wpt>
+  <rte>
+    <name>1. From N Prospect Ave, Milwaukee, WI 53202, United States to Hayward, Wisconsin</name>
+    <extensions>
+      <gpxx:RouteExtension>
+        <gpxx:IsAutoNamed>true</gpxx:IsAutoNamed>
+        <gpxx:DisplayColor>Magenta</gpxx:DisplayColor>
+      </gpxx:RouteExtension>
+      <trp:Trip>
+        <trp:TransportationMode>RV</trp:TransportationMode>
+      </trp:Trip>
+    </extensions>
+    <rtept lat="43.04329" lon="-87.89948">
+      <name>1. N Prospect Ave, Milwaukee, WI 53202, United States</name>
+      <extensions>
+        <trp:ViaPoint>
+          <trp:CalculationMode>FasterTime</trp:CalculationMode>
+          <trp:ElevationMode>Standard</trp:ElevationMode>
+        </trp:ViaPoint>
+      </extensions>
+    </rtept>
+    <rtept lat="43.04315" lon="-87.89948">
+      <name>Head south on N Astor St. Go for 49 ft.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="43.04255" lon="-87.89939">
+      <name>Continue on N Prospect Ave (WI-32 N). Go for 0.1 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="43.0395" lon="-87.89955">
+      <name>Continue on N Prospect Ave. Go for 0.2 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="43.03891" lon="-87.90292">
+      <name>Continue on E Wisconsin Ave. Go for 0.2 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="43.03678" lon="-87.90373">
+      <name>Turn left onto N Jackson St. Go for 0.2 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="43.03575" lon="-87.92776">
+      <name>Turn slightly right and take ramp onto I-794 W (MD-206 S) toward I-43/I-94. Go for 1.3 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="43.03574" lon="-87.92975">
+      <name>Continue on Marquette Intr. Go for 0.1 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="43.03574" lon="-87.93244">
+      <name>Continue toward I-94 W. Go for 0.1 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="43.10384" lon="-89.274">
+      <name>Continue on I-94 W. Go for 69.5 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="43.47958" lon="-89.49209">
+      <name>Take the exit toward Wis Dells/Eau Claire onto I-39 N/I-90 W/I-94 W. Go for 29.1 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="43.98494" lon="-90.43651">
+      <name>Continue on I-90 W/I-94 W toward Wis Dells. Go for 63.6 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="44.76687" lon="-91.41307">
+      <name>Continue on I-94 W toward Eau Claire/St Paul. Go for 76.1 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="44.78199" lon="-91.44317">
+      <name>Take exit 70 toward Eau Claire/Superior onto US-53 N (S Hastings Way). Go for 2.0 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="45.89285" lon="-91.82758">
+      <name>Keep left onto US-53 N. Go for 85.6 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="45.89695" lon="-91.82566">
+      <name>Take ramp toward US-63 N/CR-E/Hayward. Go for 0.3 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="46.01814" lon="-91.47656">
+      <name>Take the 1st exit from roundabout onto US-63 N. Go for 21.3 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="46.04731" lon="-91.48856">
+      <name>Turn left onto State Hwy 27/77 (WI-27/WI-77). Go for 2.3 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="46.04871" lon="-91.48349">
+      <name>Turn right onto N County Road T (CR-T). Go for 0.3 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="46.07911" lon="-91.49735">
+      <name>Turn left onto N County Road T (CR-T). Go for 2.7 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="46.08242" lon="-91.49388">
+      <name>Turn right onto Four Seasons Rd. Go for 0.3 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="46.08246" lon="-91.49346">
+      <name>Arrive at Four Seasons Rd. Your destination is on the left.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="46.08251" lon="-91.49349">
+      <name>Hayward, Wisconsin</name>
+      <extensions>
+        <trp:ViaPoint>
+          <trp:CalculationMode>FasterTime</trp:CalculationMode>
+          <trp:ElevationMode>Standard</trp:ElevationMode>
+        </trp:ViaPoint>
+      </extensions>
+    </rtept>
+  </rte>
+  <rte>
+    <name>2. From Hayward, Wisconsin to St. Malo Provincial Park</name>
+    <extensions>
+      <gpxx:RouteExtension>
+        <gpxx:IsAutoNamed>true</gpxx:IsAutoNamed>
+        <gpxx:DisplayColor>Magenta</gpxx:DisplayColor>
+      </gpxx:RouteExtension>
+      <trp:Trip>
+        <trp:TransportationMode>RV</trp:TransportationMode>
+      </trp:Trip>
+    </extensions>
+    <rtept lat="46.08251" lon="-91.49349">
+      <name>2. Hayward, Wisconsin</name>
+      <extensions>
+        <trp:ViaPoint>
+          <trp:CalculationMode>FasterTime</trp:CalculationMode>
+          <trp:ElevationMode>Standard</trp:ElevationMode>
+        </trp:ViaPoint>
+      </extensions>
+    </rtept>
+    <rtept lat="46.08012" lon="-91.49667">
+      <name>Head toward Ubasic Ln on Four Seasons Rd. Go for 0.3 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="46.10018" lon="-91.51507">
+      <name>Turn right onto N County Road T (CR-T). Go for 2.0 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="46.05705" lon="-91.50977">
+      <name>Turn left onto N State Road 27 (WI-27). Go for 3.1 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="46.07132" lon="-91.66977">
+      <name>Turn right onto W State Road 77 (WI-77) toward Minong. Go for 8.3 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="46.09979" lon="-91.80879">
+      <name>Continue on Highway 77 (WI-77). Go for 8.0 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="46.10039" lon="-91.82653">
+      <name>Continue on E 5th Ave (WI-77). Go for 0.6 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="46.10532" lon="-91.82785">
+      <name>Turn right onto US-53-Br. Go for 0.5 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="46.1075" lon="-91.82982">
+      <name>Turn right toward US-53 N. Go for 0.3 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="46.31262" lon="-91.81181">
+      <name>Continue on Highway 53 (US-53 N). Go for 14.6 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="46.73378" lon="-92.09353">
+      <name>Keep left onto US-53 N. Go for 34.5 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="46.74747" lon="-92.09981">
+      <name>Take ramp onto I-535 N (John A Blatnik Brg) toward US-53 N/Duluth. Go for 1.2 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="46.7642" lon="-92.11837">
+      <name>Continue on I-535 N (John A Blatnik Brg). Go for 1.4 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="46.73359" lon="-92.19867">
+      <name>Take the left exit onto I-35 S (Lake Superior Circle Tour). Go for 5.0 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="46.73217" lon="-92.2026">
+      <name>Take exit 250 toward US-2 W/Proctor/Grand Ranid. Go for 525 ft.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="46.78246" lon="-92.27954">
+      <name>Continue on US-2 W. Go for 5.2 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="46.80373" lon="-92.36322">
+      <name>Continue on Highway 2 (US-2). Go for 4.4 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="46.84629" lon="-92.41718">
+      <name>Continue on Highway 2 (US-2). Go for 3.9 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="47.08665" lon="-93.19417">
+      <name>Take the 3rd exit from roundabout onto Highway 2 (US-2 W). Go for 43.9 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="47.2356" lon="-93.51905">
+      <name>Take the 2nd exit from roundabout onto US Highway 2 (US-2 W) toward Grand Rapids. Go for 18.9 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="47.4834" lon="-94.91938">
+      <name>Turn left onto 4th St NE (US-2/US-169). Go for 72.3 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="47.65971" lon="-95.97754">
+      <name>Keep left onto US-2 W. Go for 53.9 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="47.66161" lon="-95.98257">
+      <name>Take ramp toward US-59/Mahnomen/Thief River Falls. Go for 0.2 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="48.01928" lon="-96.05489">
+      <name>Turn right onto US Highway 59 SE (US-59). Go for 25.4 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="48.12234" lon="-96.20754">
+      <name>Pass 3 roundabouts and continue on 3rd St W (US-59 N). Go for 10.8 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="48.73551" lon="-96.66761">
+      <name>Take the 1st exit from roundabout onto US Highway 59 NE (US-59). Go for 48.1 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="48.99993" lon="-96.80098">
+      <name>Keep left onto US Highway 59 (US-59). Go for 20.5 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="49.31565" lon="-96.94749">
+      <name>Continue on 29 E (HWY-59). Go for 25.4 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="49.31942" lon="-96.93944">
+      <name>Turn right onto Beach Rd. Go for 0.5 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="49.31977" lon="-96.93885">
+      <name>Turn left onto Beach Rd. Go for 46 ft.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="49.31977" lon="-96.93885">
+      <name>Arrive at Beach Rd. Your destination is on the left.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="49.31977" lon="-96.93887">
+      <name>St. Malo Provincial Park</name>
+      <extensions>
+        <trp:ViaPoint>
+          <trp:CalculationMode>FasterTime</trp:CalculationMode>
+          <trp:ElevationMode>Standard</trp:ElevationMode>
+        </trp:ViaPoint>
+      </extensions>
+    </rtept>
+  </rte>
+  <rte>
+    <name>3. From St. Malo Provincial Park to Winnipeg, MB, Canada</name>
+    <extensions>
+      <gpxx:RouteExtension>
+        <gpxx:IsAutoNamed>true</gpxx:IsAutoNamed>
+        <gpxx:DisplayColor>Magenta</gpxx:DisplayColor>
+      </gpxx:RouteExtension>
+      <trp:Trip>
+        <trp:TransportationMode>RV</trp:TransportationMode>
+      </trp:Trip>
+    </extensions>
+    <rtept lat="49.31977" lon="-96.93887">
+      <name>3. St. Malo Provincial Park</name>
+      <extensions>
+        <trp:ViaPoint>
+          <trp:CalculationMode>FasterTime</trp:CalculationMode>
+          <trp:ElevationMode>Standard</trp:ElevationMode>
+        </trp:ViaPoint>
+      </extensions>
+    </rtept>
+    <rtept lat="49.31964" lon="-96.93886">
+      <name>Head south on Beach Rd. Go for 46 ft.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="49.31725" lon="-96.9474">
+      <name>Turn right onto Beach Rd. Go for 0.5 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="49.85532" lon="-97.04946">
+      <name>Turn right onto HWY-59 N. Go for 38.5 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="49.85628" lon="-97.10245">
+      <name>Turn left onto Fermor Ave (HWY-1 W). Go for 2.5 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="49.8641" lon="-97.11066">
+      <name>Turn right onto St Anne&apos;s Rd (HWY-1 W). Go for 0.7 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="49.88309" lon="-97.13045">
+      <name>Turn right onto St Mary&apos;s Rd (HWY-1 W). Go for 1.7 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="49.89706" lon="-97.13876">
+      <name>Keep right onto Main St (HWY-1 W). Go for 1.1 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="49.89797" lon="-97.14044">
+      <name>Turn left onto Bannatyne Ave. Go for 0.1 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="49.89886" lon="-97.14061">
+      <name>Turn right onto King St (RTE-42 N). Go for 427 ft.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="49.89942" lon="-97.14077">
+      <name>Turn left onto William Ave. Go for 217 ft.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="49.89953" lon="-97.14113">
+      <name>Arrive at William Ave.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="49.89953" lon="-97.14113">
+      <name>Winnipeg, MB, Canada</name>
+      <extensions>
+        <trp:ViaPoint>
+          <trp:CalculationMode>FasterTime</trp:CalculationMode>
+          <trp:ElevationMode>Standard</trp:ElevationMode>
+        </trp:ViaPoint>
+      </extensions>
+    </rtept>
+  </rte>
+  <rte>
+    <name>4. From Winnipeg, MB, Canada to Blackstrap Provincial Park</name>
+    <extensions>
+      <gpxx:RouteExtension>
+        <gpxx:IsAutoNamed>true</gpxx:IsAutoNamed>
+        <gpxx:DisplayColor>Magenta</gpxx:DisplayColor>
+      </gpxx:RouteExtension>
+      <trp:Trip>
+        <trp:TransportationMode>RV</trp:TransportationMode>
+      </trp:Trip>
+    </extensions>
+    <rtept lat="49.89953" lon="-97.14113">
+      <name>4. Winnipeg, MB, Canada</name>
+      <extensions>
+        <trp:ViaPoint>
+          <trp:CalculationMode>FasterTime</trp:CalculationMode>
+          <trp:ElevationMode>Standard</trp:ElevationMode>
+        </trp:ViaPoint>
+      </extensions>
+    </rtept>
+    <rtept lat="49.8996" lon="-97.14136">
+      <name>Head toward Princess St on William Ave. Go for 59 ft.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="49.89701" lon="-97.1433">
+      <name>Turn left onto Princess St (RTE-42 S). Go for 0.2 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="49.8942" lon="-97.14381">
+      <name>Continue on Donald St (RTE-42 S). Go for 0.2 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="49.8814" lon="-97.19546">
+      <name>Turn right onto Portage Ave (RTE-85 W). Go for 2.5 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="50.05718" lon="-101.44442">
+      <name>Continue on Portage Ave (HWY-1 W). Go for 204 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="50.44782" lon="-104.47948">
+      <name>Continue on Trans Canada Hwy (HWY-1 W). Go for 145 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="50.44722" lon="-104.55886">
+      <name>Keep right onto Victoria Ave E toward West Regina/Victoria Avenue. Go for 3.5 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="50.48673" lon="-104.60678">
+      <name>Take ramp onto HWY-6 N (Ring Rd) toward Saskatoon/Ring Road/HWY-11 N. Go for 3.8 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="50.49075" lon="-104.61816">
+      <name>Take ramp onto Albert St N (HWY-6 N). Go for 0.8 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="50.84865" lon="-105.56283">
+      <name>Take ramp onto Louis Riel Trl (HWY-11A N) toward Lumsden/Saskatoon. Go for 51.4 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="51.80842" lon="-106.49419">
+      <name>Continue on Louis Riel Trl (HWY-11). Go for 80.4 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="51.80901" lon="-106.43611">
+      <name>Turn right onto HWY-211. Go for 2.6 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="51.79687" lon="-106.41983">
+      <name>Continue on HWY-211. Go for 1.4 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="51.79206" lon="-106.41647">
+      <name>Turn right. Go for 0.3 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="51.79066" lon="-106.41836">
+      <name>Continue straight ahead. Go for 308 ft.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="51.79042" lon="-106.41853">
+      <name>Arrive at your destination on the right.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="51.79044" lon="-106.41862">
+      <name>Blackstrap Provincial Park</name>
+      <extensions>
+        <trp:ViaPoint>
+          <trp:CalculationMode>FasterTime</trp:CalculationMode>
+          <trp:ElevationMode>Standard</trp:ElevationMode>
+        </trp:ViaPoint>
+      </extensions>
+    </rtept>
+  </rte>
+  <rte>
+    <name>5. From Blackstrap Provincial Park to Mount Robson Provincial Park - Robson River Campground</name>
+    <extensions>
+      <gpxx:RouteExtension>
+        <gpxx:IsAutoNamed>true</gpxx:IsAutoNamed>
+        <gpxx:DisplayColor>Magenta</gpxx:DisplayColor>
+      </gpxx:RouteExtension>
+      <trp:Trip>
+        <trp:TransportationMode>RV</trp:TransportationMode>
+      </trp:Trip>
+    </extensions>
+    <rtept lat="51.79044" lon="-106.41862">
+      <name>5. Blackstrap Provincial Park</name>
+      <extensions>
+        <trp:ViaPoint>
+          <trp:CalculationMode>FasterTime</trp:CalculationMode>
+          <trp:ElevationMode>Standard</trp:ElevationMode>
+        </trp:ViaPoint>
+      </extensions>
+    </rtept>
+    <rtept lat="51.79448" lon="-106.41491">
+      <name>Head toward Lindberg Rd. Go for 0.4 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="51.80898" lon="-106.49026">
+      <name>Turn left onto HWY-211. Go for 4.0 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="52.08959" lon="-106.60447">
+      <name>Turn right onto Louis Riel Trl (HWY-11 N). Go for 20.1 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="52.15796" lon="-106.66825">
+      <name>Continue on HWY-16 W (Circle Dr). Go for 6.8 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="52.17643" lon="-106.67011">
+      <name>Turn right and take ramp onto Idylwyld Dr N (HWY-11 N/HWY-16 W) toward Trans Canada Hwy West/HWY-12 N/Idylwyld Dr. Go for 1.4 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="52.7573" lon="-108.27147">
+      <name>Take left ramp onto Trans Canada Hwy (HWY-16 W) toward Trans Canada Hwy West/Yellowhead Hwy/The Battlefords. Go for 80.8 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="53.27808" lon="-110.00498">
+      <name>Turn slightly left onto Trans Canada Hwy (HWY-16/HWY-40). Go for 87.1 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="53.57356" lon="-113.64862">
+      <name>Continue on 44 St (HWY-16 W). Go for 161 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="52.88234" lon="-118.44597">
+      <name>Continue on HWY-16 W (Trans Canada Hwy). Go for 234 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="53.03293" lon="-119.24007">
+      <name>Continue on Trans Canada Hwy (HWY-16). Go for 38.1 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="53.03301" lon="-119.24217">
+      <name>Turn right onto Robson Fronting. Go for 121 ft.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="53.0327" lon="-119.24475">
+      <name>Turn left. Go for 0.1 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="53.0327" lon="-119.24475">
+      <name>Arrive at your destination on the right.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="53.03277" lon="-119.24477">
+      <name>Mount Robson Provincial Park - Robson River Campground</name>
+      <extensions>
+        <trp:ViaPoint>
+          <trp:CalculationMode>FasterTime</trp:CalculationMode>
+          <trp:ElevationMode>Standard</trp:ElevationMode>
+        </trp:ViaPoint>
+      </extensions>
+    </rtept>
+  </rte>
+  <rte>
+    <name>6. From Mount Robson Provincial Park - Robson River Campground to Seeley Lake Provincial Park</name>
+    <extensions>
+      <gpxx:RouteExtension>
+        <gpxx:IsAutoNamed>true</gpxx:IsAutoNamed>
+        <gpxx:DisplayColor>Magenta</gpxx:DisplayColor>
+      </gpxx:RouteExtension>
+      <trp:Trip>
+        <trp:TransportationMode>RV</trp:TransportationMode>
+      </trp:Trip>
+    </extensions>
+    <rtept lat="53.03277" lon="-119.24477">
+      <name>6. Mount Robson Provincial Park - Robson River Campground</name>
+      <extensions>
+        <trp:ViaPoint>
+          <trp:CalculationMode>FasterTime</trp:CalculationMode>
+          <trp:ElevationMode>Standard</trp:ElevationMode>
+        </trp:ViaPoint>
+      </extensions>
+    </rtept>
+    <rtept lat="53.03301" lon="-119.24217">
+      <name>Head toward Robson Frontage Rd. Go for 0.1 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="53.03269" lon="-119.24203">
+      <name>Turn right onto Robson Fronting. Go for 121 ft.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="52.97592" lon="-119.42212">
+      <name>Turn right onto Trans Canada Hwy (HWY-16). Go for 9.6 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="53.9196" lon="-122.74653">
+      <name>Turn right onto Trans Canada Hwy (HWY-16 W) toward Trans Canada Hwy West/Yellowhead Hwy West/McBride/Prince George. Go for 169 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="53.90665" lon="-122.75515">
+      <name>Turn left onto Victoria St (HWY-16). Go for 1.0 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="53.90559" lon="-122.75581">
+      <name>Keep right toward 20th Ave/HWY-16. Go for 476 ft.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="53.90541" lon="-122.75925">
+      <name>Continue on 20th Ave (HWY-16). Go for 0.2 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="55.1973" lon="-127.68816">
+      <name>Keep left onto Trans Canada Hwy (HWY-16 W). Go for 279 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="55.19707" lon="-127.68851">
+      <name>Turn left onto Recreation Rd. Go for 56 ft.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="55.19707" lon="-127.68851">
+      <name>Arrive at Recreation Rd. Your destination is on the right.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="55.19707" lon="-127.68854">
+      <name>Seeley Lake Provincial Park</name>
+      <extensions>
+        <trp:ViaPoint>
+          <trp:CalculationMode>FasterTime</trp:CalculationMode>
+          <trp:ElevationMode>Standard</trp:ElevationMode>
+        </trp:ViaPoint>
+      </extensions>
+    </rtept>
+  </rte>
+  <rte>
+    <name>7. From Seeley Lake Provincial Park to Whitehorse, YT, Canada</name>
+    <extensions>
+      <gpxx:RouteExtension>
+        <gpxx:IsAutoNamed>true</gpxx:IsAutoNamed>
+        <gpxx:DisplayColor>Magenta</gpxx:DisplayColor>
+      </gpxx:RouteExtension>
+      <trp:Trip>
+        <trp:TransportationMode>RV</trp:TransportationMode>
+      </trp:Trip>
+    </extensions>
+    <rtept lat="55.19707" lon="-127.68854">
+      <name>7. Seeley Lake Provincial Park</name>
+      <extensions>
+        <trp:ViaPoint>
+          <trp:CalculationMode>FasterTime</trp:CalculationMode>
+          <trp:ElevationMode>Standard</trp:ElevationMode>
+        </trp:ViaPoint>
+      </extensions>
+    </rtept>
+    <rtept lat="55.19722" lon="-127.68856">
+      <name>Head toward Trans Canada Hwy on Recreation Rd. Go for 56 ft.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="55.09565" lon="-128.07406">
+      <name>Turn left onto Trans Canada Hwy (HWY-16). Go for 20.7 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="56.09755" lon="-129.30654">
+      <name>Turn right onto Stewart-Cassiar Hwy (HWY-37). Go for 97.3 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="59.99755" lon="-129.05432">
+      <name>Turn right onto Stewart-Cassiar Hwy (HWY-37). Go for 350 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="60.02642" lon="-129.05997">
+      <name>Continue on Stewart Cassiar Hwy (HWY-37). Go for 2.0 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="60.00057" lon="-131.19244">
+      <name>Turn left onto Alaska Hwy (HWY-1). Go for 83.2 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="59.99892" lon="-132.11682">
+      <name>Continue on Alaska Hwy (HWY-97). Go for 39.9 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="60.68347" lon="-135.05886">
+      <name>Continue on Alaska Hwy (HWY-1). Go for 133 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="60.68482" lon="-135.05866">
+      <name>Turn slightly right toward Robert Service Way. Go for 0.1 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="60.7123" lon="-135.051">
+      <name>Continue on Robert Service Way. Go for 2.4 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="60.71434" lon="-135.04886">
+      <name>Take the 3rd exit from roundabout onto Robert Service Way. Go for 0.2 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="60.72027" lon="-135.0528">
+      <name>Turn left onto 2nd Ave. Go for 0.4 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="60.72066" lon="-135.0531">
+      <name>Arrive at 2nd Ave. Your destination is on the right.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="60.72066" lon="-135.05308">
+      <name>Whitehorse, YT, Canada</name>
+      <extensions>
+        <trp:ViaPoint>
+          <trp:CalculationMode>FasterTime</trp:CalculationMode>
+          <trp:ElevationMode>Standard</trp:ElevationMode>
+        </trp:ViaPoint>
+      </extensions>
+    </rtept>
+  </rte>
+  <rte>
+    <name>8. From Whitehorse, YT, Canada to Kathleen Lake</name>
+    <extensions>
+      <gpxx:RouteExtension>
+        <gpxx:IsAutoNamed>true</gpxx:IsAutoNamed>
+        <gpxx:DisplayColor>Magenta</gpxx:DisplayColor>
+      </gpxx:RouteExtension>
+      <trp:Trip>
+        <trp:TransportationMode>RV</trp:TransportationMode>
+      </trp:Trip>
+    </extensions>
+    <rtept lat="60.72066" lon="-135.05308">
+      <name>8. Whitehorse, YT, Canada</name>
+      <extensions>
+        <trp:ViaPoint>
+          <trp:CalculationMode>FasterTime</trp:CalculationMode>
+          <trp:ElevationMode>Standard</trp:ElevationMode>
+        </trp:ViaPoint>
+      </extensions>
+    </rtept>
+    <rtept lat="60.72894" lon="-135.06546">
+      <name>Head toward Wood St on 2nd Ave. Go for 0.9 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="60.7342" lon="-135.09164">
+      <name>Turn right onto Two Mile Hill Rd. Go for 1.0 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="60.73401" lon="-135.09384">
+      <name>Keep right toward Alaska Hwy/HWY-1 N/HWY-2 N. Go for 407 ft.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="60.75316" lon="-137.51054">
+      <name>Continue on Alaska Hwy (HWY-1 N/HWY-2 N). Go for 95.1 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="60.58499" lon="-137.21326">
+      <name>Continue on Haines Rd (HWY-3). Go for 16.4 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="60.5816" lon="-137.21527">
+      <name>Turn right. Go for 0.5 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="60.57856" lon="-137.21605">
+      <name>Arrive at your destination on the left.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="60.57852" lon="-137.21605">
+      <name>Kathleen Lake</name>
+      <extensions>
+        <trp:ViaPoint>
+          <trp:CalculationMode>FasterTime</trp:CalculationMode>
+          <trp:ElevationMode>Standard</trp:ElevationMode>
+        </trp:ViaPoint>
+      </extensions>
+    </rtept>
+  </rte>
+  <rte>
+    <name>9. From Kathleen Lake to Kendesnii Campground</name>
+    <extensions>
+      <gpxx:RouteExtension>
+        <gpxx:IsAutoNamed>true</gpxx:IsAutoNamed>
+        <gpxx:DisplayColor>Magenta</gpxx:DisplayColor>
+      </gpxx:RouteExtension>
+      <trp:Trip>
+        <trp:TransportationMode>RV</trp:TransportationMode>
+      </trp:Trip>
+    </extensions>
+    <rtept lat="60.57852" lon="-137.21605">
+      <name>9. Kathleen Lake</name>
+      <extensions>
+        <trp:ViaPoint>
+          <trp:CalculationMode>FasterTime</trp:CalculationMode>
+          <trp:ElevationMode>Standard</trp:ElevationMode>
+        </trp:ViaPoint>
+      </extensions>
+    </rtept>
+    <rtept lat="60.58291" lon="-137.21053">
+      <name>Head toward Haines Rd. Go for 0.5 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="60.75118" lon="-137.50911">
+      <name>Turn left onto Haines Rd (HWY-3). Go for 16.4 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="62.615" lon="-141.00088">
+      <name>Turn left onto Alaska Hwy (HWY-1). Go for 201 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="63.33566" lon="-142.98372">
+      <name>Continue on Alaska Hwy (I-A1). Go for 89.9 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="62.71428" lon="-143.98605">
+      <name>Turn left onto Tok Cutoff Hwy (I-A1) toward AK-1 W. Go for 63.4 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="62.53126" lon="-143.26251">
+      <name>Turn left onto Nabesna Rd toward Nabesna/Slana. Go for 27.5 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="62.53114" lon="-143.25759">
+      <name>Arrive at Nabesna Rd. Your destination is on the right.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="62.53034" lon="-143.25831">
+      <name>Kendesnii Campground</name>
+      <extensions>
+        <trp:ViaPoint>
+          <trp:CalculationMode>FasterTime</trp:CalculationMode>
+          <trp:ElevationMode>Standard</trp:ElevationMode>
+        </trp:ViaPoint>
+      </extensions>
+    </rtept>
+  </rte>
+  <rte>
+    <name>10. From Kendesnii Campground to Chilkoot Lake State Recreation Site</name>
+    <extensions>
+      <gpxx:RouteExtension>
+        <gpxx:IsAutoNamed>true</gpxx:IsAutoNamed>
+        <gpxx:DisplayColor>Magenta</gpxx:DisplayColor>
+      </gpxx:RouteExtension>
+      <trp:Trip>
+        <trp:TransportationMode>RV</trp:TransportationMode>
+      </trp:Trip>
+    </extensions>
+    <rtept lat="62.53034" lon="-143.25831">
+      <name>10. Kendesnii Campground</name>
+      <extensions>
+        <trp:ViaPoint>
+          <trp:CalculationMode>FasterTime</trp:CalculationMode>
+          <trp:ElevationMode>Standard</trp:ElevationMode>
+        </trp:ViaPoint>
+      </extensions>
+    </rtept>
+    <rtept lat="62.71269" lon="-143.98766">
+      <name>Head toward Jack Lake Rd on Nabesna Rd. Go for 27.5 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="63.33523" lon="-142.98816">
+      <name>Turn right onto Tok Cutoff Hwy (I-A1). Go for 63.4 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="62.61621" lon="-141.00281">
+      <name>Turn right onto Alaska Hwy (I-A1) toward Canadian Border. Go for 89.9 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="60.75229" lon="-137.51187">
+      <name>Continue on Alaska Hwy (HWY-1). Go for 201 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="60.00312" lon="-136.84978">
+      <name>Turn right onto Haines Rd (HWY-3). Go for 62.2 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="59.45015" lon="-136.36005">
+      <name>Continue on Haines Rd (HWY-3). Go for 46.2 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="59.23501" lon="-135.44537">
+      <name>Continue on Haines Hwy (AK-7). Go for 39.6 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="59.24072" lon="-135.43581">
+      <name>Turn left onto Front St. Go for 0.5 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="59.28097" lon="-135.46371">
+      <name>Turn right onto Lutak Rd. Go for 3.7 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="59.31611" lon="-135.55425">
+      <name>Continue on Lutak Rd. Go for 4.2 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="59.32229" lon="-135.55867">
+      <name>Keep right onto Lutak Rd. Go for 0.5 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="59.3356" lon="-135.56085">
+      <name>Continue on Lutak Rd. Go for 1.1 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="59.33593" lon="-135.56179">
+      <name>Arrive at Lutak Rd.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="59.33594" lon="-135.56178">
+      <name>Chilkoot Lake State Recreation Site</name>
+      <extensions>
+        <trp:ViaPoint>
+          <trp:CalculationMode>FasterTime</trp:CalculationMode>
+          <trp:ElevationMode>Standard</trp:ElevationMode>
+        </trp:ViaPoint>
+      </extensions>
+    </rtept>
+  </rte>
+  <rte>
+    <name>11. From Chilkoot Lake State Recreation Site to Ketchikan, AK, United States</name>
+    <extensions>
+      <gpxx:RouteExtension>
+        <gpxx:IsAutoNamed>true</gpxx:IsAutoNamed>
+        <gpxx:DisplayColor>Magenta</gpxx:DisplayColor>
+      </gpxx:RouteExtension>
+      <trp:Trip>
+        <trp:TransportationMode>RV</trp:TransportationMode>
+      </trp:Trip>
+    </extensions>
+    <rtept lat="59.33594" lon="-135.56178">
+      <name>11. Chilkoot Lake State Recreation Site</name>
+      <extensions>
+        <trp:ViaPoint>
+          <trp:CalculationMode>FasterTime</trp:CalculationMode>
+          <trp:ElevationMode>Standard</trp:ElevationMode>
+        </trp:ViaPoint>
+      </extensions>
+    </rtept>
+    <rtept lat="59.28276" lon="-135.46955">
+      <name>Head toward Chilkoot Lake Park on Lutak Rd. Go for 5.8 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="59.28132" lon="-135.46419">
+      <name>Turn left. Go for 0.2 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="59.28181" lon="-135.46176">
+      <name>Turn left. Go for 295 ft.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="58.37229" lon="-134.67394">
+      <name>Take the Alaska Marine Hwy Ferry. Stay on for 76.8 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="58.38196" lon="-134.68499">
+      <name>Head north. Go for 79 ft.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="58.38183" lon="-134.68468">
+      <name>Turn right. Go for 75 ft.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="55.35342" lon="-131.69611">
+      <name>Take the Alaska Marine Hwy Ferry. Stay on for 273 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="55.35489" lon="-131.69366">
+      <name>Head north. Go for 0.1 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="55.34515" lon="-131.65688">
+      <name>Turn right onto Tongass Ave (AK-7). Go for 1.7 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="55.3427" lon="-131.64926">
+      <name>Turn slightly right onto Water St (AK-7). Go for 0.4 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="55.34262" lon="-131.64849">
+      <name>Turn right onto Front St (AK-7). Go for 282 ft.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="55.3421" lon="-131.64784">
+      <name>Arrive at Front St (AK-7).</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="55.3421" lon="-131.64784">
+      <name>Ketchikan, AK, United States</name>
+      <extensions>
+        <trp:ViaPoint>
+          <trp:CalculationMode>FasterTime</trp:CalculationMode>
+          <trp:ElevationMode>Standard</trp:ElevationMode>
+        </trp:ViaPoint>
+      </extensions>
+    </rtept>
+  </rte>
+  <rte>
+    <name>12. From Ketchikan, AK, United States to Mount Robson Provincial Park - Robson River Campground</name>
+    <extensions>
+      <gpxx:RouteExtension>
+        <gpxx:IsAutoNamed>true</gpxx:IsAutoNamed>
+        <gpxx:DisplayColor>Magenta</gpxx:DisplayColor>
+      </gpxx:RouteExtension>
+      <trp:Trip>
+        <trp:TransportationMode>RV</trp:TransportationMode>
+      </trp:Trip>
+    </extensions>
+    <rtept lat="55.3421" lon="-131.64784">
+      <name>12. Ketchikan, AK, United States</name>
+      <extensions>
+        <trp:ViaPoint>
+          <trp:CalculationMode>FasterTime</trp:CalculationMode>
+          <trp:ElevationMode>Standard</trp:ElevationMode>
+        </trp:ViaPoint>
+      </extensions>
+    </rtept>
+    <rtept lat="55.34238" lon="-131.64816">
+      <name>Head toward Pioneer Aly on Front St (AK-7). Go for 282 ft.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="55.34519" lon="-131.65636">
+      <name>Continue on Water St (AK-7 N). Go for 0.4 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="55.35287" lon="-131.68631">
+      <name>Turn slightly left onto Tongass Ave (AK-7). Go for 1.4 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="55.35516" lon="-131.69202">
+      <name>Turn slightly right onto Tongass Ave (AK-7). Go for 0.3 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="55.35489" lon="-131.69366">
+      <name>Turn left. Go for 0.1 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="54.29621" lon="-130.35423">
+      <name>Take the Alaska Marine Hwy Ferry. Stay on for 94.5 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="54.29344" lon="-130.35355">
+      <name>Head southeast. Go for 0.2 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="54.3149" lon="-130.32332">
+      <name>Turn right onto Park Ave (HWY-16). Go for 2.1 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="54.31547" lon="-130.32216">
+      <name>Continue toward McBride St/HWY-16. Go for 105 ft.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="54.51585" lon="-128.59804">
+      <name>Take the 1st exit from roundabout onto McBride St (HWY-16). Go for 89.7 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="54.51377" lon="-128.59655">
+      <name>Turn right onto Sande Opas (HWY-16). Go for 0.2 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="54.51174" lon="-128.56072">
+      <name>Turn left onto Keith Ave (HWY-16). Go for 1.5 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="54.51165" lon="-128.55841">
+      <name>Keep left toward Trans Canada Hwy/HWY-16 E. Go for 246 ft.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="55.09592" lon="-128.07824">
+      <name>Take the 2nd exit from roundabout onto Trans Canada Hwy (HWY-16/HWY-37). Go for 56.4 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="53.8686" lon="-122.7807">
+      <name>Continue on Trans Canada Hwy (HWY-16). Go for 297 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="53.90541" lon="-122.75792">
+      <name>Continue on Trans Canada Hwy (HWY-16 E). Go for 3.0 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="53.9054" lon="-122.75656">
+      <name>Continue on 20th Ave (HWY-16). Go for 308 ft.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="53.91923" lon="-122.74803">
+      <name>Turn left onto Victoria St (HWY-16). Go for 1.1 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="53.03241" lon="-119.24429">
+      <name>Turn right onto 1st Ave (HWY-16). Go for 179 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="53.03301" lon="-119.24217">
+      <name>Turn left onto Robson Fronting. Go for 121 ft.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="53.0327" lon="-119.24475">
+      <name>Turn left. Go for 0.1 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="53.0327" lon="-119.24475">
+      <name>Arrive at your destination on the right.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="53.03277" lon="-119.24477">
+      <name>Mount Robson Provincial Park - Robson River Campground</name>
+      <extensions>
+        <trp:ViaPoint>
+          <trp:CalculationMode>FasterTime</trp:CalculationMode>
+          <trp:ElevationMode>Standard</trp:ElevationMode>
+        </trp:ViaPoint>
+      </extensions>
+    </rtept>
+  </rte>
+  <rte>
+    <name>13. From Mount Robson Provincial Park - Robson River Campground to Waiparous Creek Provincial Rec Area</name>
+    <extensions>
+      <gpxx:RouteExtension>
+        <gpxx:IsAutoNamed>true</gpxx:IsAutoNamed>
+        <gpxx:DisplayColor>Magenta</gpxx:DisplayColor>
+      </gpxx:RouteExtension>
+      <trp:Trip>
+        <trp:TransportationMode>RV</trp:TransportationMode>
+      </trp:Trip>
+    </extensions>
+    <rtept lat="53.03277" lon="-119.24477">
+      <name>13. Mount Robson Provincial Park - Robson River Campground</name>
+      <extensions>
+        <trp:ViaPoint>
+          <trp:CalculationMode>FasterTime</trp:CalculationMode>
+          <trp:ElevationMode>Standard</trp:ElevationMode>
+        </trp:ViaPoint>
+      </extensions>
+    </rtept>
+    <rtept lat="53.03301" lon="-119.24217">
+      <name>Head toward Robson Frontage Rd. Go for 0.1 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="53.03269" lon="-119.24203">
+      <name>Turn right onto Robson Fronting. Go for 121 ft.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="52.88196" lon="-118.44925">
+      <name>Turn left onto Trans Canada Hwy (HWY-16). Go for 38.1 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="52.86615" lon="-118.09561">
+      <name>Continue on Trans Canada Hwy (HWY-16). Go for 15.4 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="53.58594" lon="-116.41523">
+      <name>Continue on Trans Canada Hwy (HWY-16). Go for 104 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="53.59161" lon="-115.00151">
+      <name>Keep right onto Trans Canada Hwy (HWY-16 E). Go for 59.5 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="53.58805" lon="-114.98515">
+      <name>Take ramp toward HWY-22 S. Go for 0.7 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="53.21034" lon="-114.86499">
+      <name>Turn left onto Cowboy Trail Hwy (HWY-22). Go for 34.2 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="53.20928" lon="-114.85515">
+      <name>Turn right toward Cowboy Trail Hwy/HWY-22. Go for 0.1 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="52.40552" lon="-114.93561">
+      <name>Continue on Cowboy Trail Hwy (HWY-22). Go for 56.7 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="52.31913" lon="-114.86311">
+      <name>Turn left onto Cowboy Trail Hwy (HWY-11 E/HWY-22 S). Go for 7.3 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="52.31884" lon="-114.85888">
+      <name>Turn right toward Cowboy Trail Hwy/HWY-22. Go for 0.1 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="52.09827" lon="-114.85837">
+      <name>Continue on Cowboy Trail Hwy (HWY-22). Go for 15.5 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="52.09359" lon="-114.68231">
+      <name>Turn left onto Cowboy Trail Hwy (HWY-22/HWY-54). Go for 8.1 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="51.7973" lon="-114.663">
+      <name>Turn right onto Cowboy Trail Hwy (HWY-22). Go for 20.8 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="51.79528" lon="-114.64898">
+      <name>Turn left onto Main Ave W (HWY-584). Go for 0.8 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="51.7877" lon="-114.48965">
+      <name>Pass 3 roundabouts and continue on Main Ave W (HWY-27/HWY-584). Go for 7.0 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="51.50917" lon="-114.49381">
+      <name>Turn right onto Cowboy Trail Hwy (HWY-22). Go for 19.7 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="51.51412" lon="-114.75056">
+      <name>Turn right onto Township Road 294 (HWY-579). Go for 11.6 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="51.50392" lon="-114.75159">
+      <name>Continue on HWY-579. Go for 1.0 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="51.49035" lon="-114.74725">
+      <name>Continue on Range Road 61A (HWY-579). Go for 0.7 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="51.47632" lon="-114.79903">
+      <name>Continue on Township Road 292A (HWY-579). Go for 2.9 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="51.46621" lon="-114.84331">
+      <name>Continue on Township Road 291A (HWY-579). Go for 2.6 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="51.47366" lon="-114.84895">
+      <name>Continue on Range Road 70A (HWY-579). Go for 0.6 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="51.4798" lon="-114.86291">
+      <name>Continue on Township Road 292A (HWY-579). Go for 0.9 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="51.46767" lon="-114.9625">
+      <name>Continue on Township Road 291A (HWY-579). Go for 4.5 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="51.46032" lon="-114.96561">
+      <name>Continue on Range Road 75A (HWY-579). Go for 0.5 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="51.46008" lon="-114.96717">
+      <name>Continue on Township Road 291 (HWY-579). Go for 0.1 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="51.45994" lon="-114.97634">
+      <name>Continue on Township Road 291A (HWY-579). Go for 0.3 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="51.45171" lon="-114.98513">
+      <name>Continue on Range Road 75A (HWY-579). Go for 0.9 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="51.44982" lon="-115.0359">
+      <name>Continue on Township Road 290A (HWY-579). Go for 3.7 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="51.36562" lon="-114.98747">
+      <name>Turn left onto Bighorn Hwy (HWY-40). Go for 6.6 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="51.36465" lon="-114.98672">
+      <name>Turn left. Go for 30 ft.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="51.36465" lon="-114.98672">
+      <name>Arrive at your destination.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="51.36467" lon="-114.98673">
+      <name>Waiparous Creek Provincial Rec Area</name>
+      <extensions>
+        <trp:ViaPoint>
+          <trp:CalculationMode>FasterTime</trp:CalculationMode>
+          <trp:ElevationMode>Standard</trp:ElevationMode>
+        </trp:ViaPoint>
+      </extensions>
+    </rtept>
+  </rte>
+  <rte>
+    <name>14. From Waiparous Creek Provincial Rec Area to Battle Ridge Campground</name>
+    <extensions>
+      <gpxx:RouteExtension>
+        <gpxx:IsAutoNamed>true</gpxx:IsAutoNamed>
+        <gpxx:DisplayColor>Magenta</gpxx:DisplayColor>
+      </gpxx:RouteExtension>
+      <trp:Trip>
+        <trp:TransportationMode>RV</trp:TransportationMode>
+      </trp:Trip>
+    </extensions>
+    <rtept lat="51.36467" lon="-114.98673">
+      <name>14. Waiparous Creek Provincial Rec Area</name>
+      <extensions>
+        <trp:ViaPoint>
+          <trp:CalculationMode>FasterTime</trp:CalculationMode>
+          <trp:ElevationMode>Standard</trp:ElevationMode>
+        </trp:ViaPoint>
+      </extensions>
+    </rtept>
+    <rtept lat="51.36463" lon="-114.98685">
+      <name>Head toward Bighorn Hwy. Go for 30 ft.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="51.22788" lon="-114.66187">
+      <name>Turn left onto Bighorn Hwy (HWY-40). Go for 22.0 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="51.20026" lon="-114.49101">
+      <name>Turn left onto Township Road 263 (HWY-1A). Go for 8.1 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="51.1996" lon="-114.48929">
+      <name>Keep right toward HWY-1A E. Go for 236 ft.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="51.19822" lon="-114.48591">
+      <name>Take the 1st exit from roundabout onto Bow Valley Trl (HWY-1A E). Go for 0.2 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="51.19759" lon="-114.48472">
+      <name>Keep right toward HWY-1A E/Calgary. Go for 233 ft.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="51.13619" lon="-114.24017">
+      <name>Take the 1st exit from roundabout onto Bow Valley Trl (HWY-1A E) toward Calgary. Go for 12.3 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="51.00954" lon="-114.18291">
+      <name>Take the exit toward HWY-201/Stoney Trail onto HWY-201 S (Stoney Trl). Go for 10.6 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="50.89243" lon="-114.06821">
+      <name>Continue on HWY-201 E (Stoney Trl). Go for 11.3 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="50.88753" lon="-114.0516">
+      <name>Take exit 5 toward HWY-2A S/MacLeod Trail onto MacLeod Trl SE. Go for 0.9 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="50.87943" lon="-114.04663">
+      <name>Continue on HWY-2A S (MacLeod Trl SE). Go for 0.6 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="50.81723" lon="-113.98978">
+      <name>Keep right onto MacLeod Trl SE (HWY-2A S). Go for 5.0 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="49.71658" lon="-113.44747">
+      <name>Take ramp onto HWY-2 S (Badlands Trl). Go for 83.4 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="49.71431" lon="-113.43574">
+      <name>Take left ramp toward HWY-2 S/Cardston/HWY-3 E/Fort MacLeod/Lethbridge. Go for 0.8 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="49.69815" lon="-112.7853">
+      <name>Continue on Crowsnest Hwy (HWY-2 S/HWY-3 E). Go for 34.4 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="49.69831" lon="-112.78156">
+      <name>Keep right onto 1 Ave S (HWY-512 E). Go for 0.2 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="49.67038" lon="-112.77951">
+      <name>Turn right onto 43 St S (HWY-4 S). Go for 2.0 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="49.66881" lon="-112.77929">
+      <name>Keep left toward 24 Ave S/HWY-4 S. Go for 499 ft.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="48.99997" lon="-111.96115">
+      <name>Turn slightly left onto 24 Ave S (HWY-4 S). Go for 62.0 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="48.99908" lon="-111.96124">
+      <name>Keep right. Go for 413 ft.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="48.99507" lon="-111.96021">
+      <name>Continue toward I-15 S. Go for 0.3 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="47.48462" lon="-111.34537">
+      <name>Continue on I-15 S. Go for 118 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="47.34944" lon="-110.89701">
+      <name>Take exit 278 toward US-89 S/MT-200 E/10th Ave South onto I-15-BR N (Country Club Blvd). Go for 26.0 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="46.56553" lon="-110.85663">
+      <name>Take the 1st exit from roundabout onto US Highway 89 (US-89). Go for 71.3 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="46.54818" lon="-110.90321">
+      <name>Turn right onto US Highway 12 E (US-12/US-89). Go for 2.9 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="46.42116" lon="-110.90533">
+      <name>Turn left onto 3rd Ave SW (US-12/US-89). Go for 8.9 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="46.01764" lon="-110.66806">
+      <name>Turn left onto US Highway 89 (US-89) toward Livingston. Go for 32.6 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="45.98879" lon="-110.79085">
+      <name>Turn right onto Flathead Creek Rd (MT-86). Go for 6.7 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="45.88312" lon="-110.88192">
+      <name>Continue on Bridger Canyon Rd (MT-86). Go for 10.1 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="45.88315" lon="-110.88009">
+      <name>Turn left onto Battle Ridge Campground Rd. Go for 0.1 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="45.8823" lon="-110.87981">
+      <name>Turn right onto Battle Ridge Campground Rd. Go for 0.1 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="45.8816" lon="-110.8802">
+      <name>Turn slightly left onto Battle Ridge Campground Rd. Go for 62 ft.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="45.8816" lon="-110.8802">
+      <name>Arrive at Battle Ridge Campground Rd. Your destination is on the right.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="45.8816" lon="-110.88023">
+      <name>Battle Ridge Campground</name>
+      <extensions>
+        <trp:ViaPoint>
+          <trp:CalculationMode>FasterTime</trp:CalculationMode>
+          <trp:ElevationMode>Standard</trp:ElevationMode>
+        </trp:ViaPoint>
+      </extensions>
+    </rtept>
+  </rte>
+  <rte>
+    <name>15. From Battle Ridge Campground to Reuters Campground</name>
+    <extensions>
+      <gpxx:RouteExtension>
+        <gpxx:IsAutoNamed>true</gpxx:IsAutoNamed>
+        <gpxx:DisplayColor>Magenta</gpxx:DisplayColor>
+      </gpxx:RouteExtension>
+      <trp:Trip>
+        <trp:TransportationMode>RV</trp:TransportationMode>
+      </trp:Trip>
+    </extensions>
+    <rtept lat="45.8816" lon="-110.88023">
+      <name>15. Battle Ridge Campground</name>
+      <extensions>
+        <trp:ViaPoint>
+          <trp:CalculationMode>FasterTime</trp:CalculationMode>
+          <trp:ElevationMode>Standard</trp:ElevationMode>
+        </trp:ViaPoint>
+      </extensions>
+    </rtept>
+    <rtept lat="45.88268" lon="-110.8797">
+      <name>Head north on Battle Ridge Campground Rd. Go for 0.1 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="45.88313" lon="-110.88053">
+      <name>Turn left onto Battle Ridge Campground Rd. Go for 0.1 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="45.98882" lon="-110.79308">
+      <name>Turn right onto Bridger Canyon Rd (MT-86). Go for 10.1 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="46.01123" lon="-110.66782">
+      <name>Continue on Flathead Creek Rd (MT-86). Go for 6.7 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="45.70707" lon="-110.45549">
+      <name>Turn right onto US Highway 89 N (US-89). Go for 24.1 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="45.8216" lon="-108.40345">
+      <name>Turn left and take ramp onto I-90 E toward Billings. Go for 116 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="45.00215" lon="-107.29856">
+      <name>Take exit 456 toward Sheridan onto I-90 E. Go for 97.7 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="44.38775" lon="-104.39988">
+      <name>Continue on I-90 E. Go for 188 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="44.39149" lon="-104.39713">
+      <name>Take exit 185 toward I-90-BL/US-14 W/Sundance/WY-116/Hospital. Go for 0.3 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="44.39235" lon="-104.40433">
+      <name>Turn left onto US Highway 14 (I-90-BL). Go for 1.0 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="44.42772" lon="-104.42097">
+      <name>Turn right onto Warren Peak Rd (CR-208). Go for 2.4 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="44.42814" lon="-104.42275">
+      <name>Continue on Warren Peak Rd (CR-208). Go for 0.1 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="44.42752" lon="-104.42392">
+      <name>Turn left. Go for 26 ft.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="44.42752" lon="-104.42392">
+      <name>Arrive at your destination on the left.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="44.42753" lon="-104.4239">
+      <name>Reuters Campground</name>
+      <extensions>
+        <trp:ViaPoint>
+          <trp:CalculationMode>FasterTime</trp:CalculationMode>
+          <trp:ElevationMode>Standard</trp:ElevationMode>
+        </trp:ViaPoint>
+      </extensions>
+    </rtept>
+  </rte>
+  <rte>
+    <name>16. From Reuters Campground to N Prospect Ave, Milwaukee, WI 53202, United States</name>
+    <extensions>
+      <gpxx:RouteExtension>
+        <gpxx:IsAutoNamed>true</gpxx:IsAutoNamed>
+        <gpxx:DisplayColor>Magenta</gpxx:DisplayColor>
+      </gpxx:RouteExtension>
+      <trp:Trip>
+        <trp:TransportationMode>RV</trp:TransportationMode>
+      </trp:Trip>
+    </extensions>
+    <rtept lat="44.42753" lon="-104.4239">
+      <name>16. Reuters Campground</name>
+      <extensions>
+        <trp:ViaPoint>
+          <trp:CalculationMode>FasterTime</trp:CalculationMode>
+          <trp:ElevationMode>Standard</trp:ElevationMode>
+        </trp:ViaPoint>
+      </extensions>
+    </rtept>
+    <rtept lat="44.42758" lon="-104.42397">
+      <name>Head toward Warren Peak Rd. Go for 26 ft.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="44.39993" lon="-104.4174">
+      <name>Turn right onto Warren Peak Rd (CR-208). Go for 2.5 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="44.39211" lon="-104.39831">
+      <name>Turn left onto US Highway 14 (US-14). Go for 1.0 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="44.54239" lon="-104.05966">
+      <name>Turn left and take ramp onto I-90 E toward Spearfish. Go for 21.3 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="43.6089" lon="-96.45584">
+      <name>Continue on I-90 E. Go for 413 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="43.85797" lon="-91.301">
+      <name>Continue on I-90 E. Go for 275 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="43.11252" lon="-89.28632">
+      <name>Continue on I-90 E. Go for 137 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="43.03555" lon="-87.93411">
+      <name>Take left exit 138A toward I-94/Milwaukee onto I-94 E. Go for 70.4 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="43.04092" lon="-87.91902">
+      <name>Take exit 310B toward I-43 N/Green Bay/Kilbourn Avenue onto WI-145 E (N 6th St). Go for 1.0 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="43.04115" lon="-87.90806">
+      <name>Turn left onto W Wells St (US-18 E). Go for 0.6 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="43.04158" lon="-87.89996">
+      <name>Continue on E Wells St (WI-32 N). Go for 0.4 mi.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="43.04198" lon="-87.89931">
+      <name>Turn left onto N Prospect Ave (WI-32 N). Go for 466 ft.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="43.04307" lon="-87.89947">
+      <name>Continue on N Astor St. Go for 141 ft.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="43.04329" lon="-87.8995">
+      <name>Arrive at N Astor St. Your destination is on the right.</name>
+      <extensions>
+        <trp:ShapingPoint/>
+      </extensions>
+    </rtept>
+    <rtept lat="43.04329" lon="-87.89948">
+      <name>N Prospect Ave, Milwaukee, WI 53202, United States</name>
+      <extensions>
+        <trp:ViaPoint>
+          <trp:CalculationMode>FasterTime</trp:CalculationMode>
+          <trp:ElevationMode>Standard</trp:ElevationMode>
+        </trp:ViaPoint>
+      </extensions>
+    </rtept>
+  </rte>
+</gpx>
